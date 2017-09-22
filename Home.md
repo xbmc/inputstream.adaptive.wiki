@@ -17,5 +17,5 @@ inputstream.adaptive is an official kodi binary addon and therefore either alrea
 
 ### Developer corner
 * Technical overview (tbd)
-* Playing multi bitrate stream from a python addon
-* Playing multi bitrate stream from a .strm file
+* [Playing multi bitrate stream from a python addon](https://github.com/peak3d/inputstream.adaptive/wiki/Playing-multi-bitrate-stream-from-a-python-addon)
+* [Playing multi bitrate stream from a .strm file](https://github.com/peak3d/inputstream.adaptive/wiki/Playing-multi-bitrate-stream-from-a-.strm-file)
