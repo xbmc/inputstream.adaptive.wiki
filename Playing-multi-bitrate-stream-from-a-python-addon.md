@@ -18,15 +18,16 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 #### Description
+___
 `listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')` [mandatory]  
 This property must be set to tell kodi to use inputstream.adaptive addon to handle the stream
-
+___
 `listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')` [mandatory for DRM encrypted media]  
 Specify which DRM system should be used, possible values are **com.widevine.alpha** and **com.microsoft.playready**
 
 _Note:_ the wvdecrypter DRM interface part of this addon supports **com.microsoft.playready** only on Android devices.  
 **com.widevine.alpha** requires libwidevine decryption library on all operating systems except Android
-
+___
 `listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')` [mandatory]  
 Specify the manifest type of the media stream. Possible values are **mpd** (MPEG-DASH), **ism** (SmoothStreamingMedia) and **hls** (HTTP Live Streaming).
 
