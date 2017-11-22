@@ -42,6 +42,6 @@ Specify the license_key for DRM decryption. This varies between the different DR
 inputstream.adaptive searches for the key **[licensetoken]** and handles the value as base64 encoded data.
 
 - com.microsoft.playready  
-**license_key** unsupported, because license-URL is part of the PlayReady WRM header.
+**license_key** is unsupported, because license-URL is part of the PlayReady WRM header.
 
 - HLS / AES-128 with key URL in playlist
