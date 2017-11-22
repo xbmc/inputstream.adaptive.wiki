@@ -33,3 +33,11 @@ Specify the manifest type of the media stream. Possible values are **mpd** (MPEG
 
 _Note:_ for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
 For HLS only unencrypted and AES-128 encrypted media is supported, SAMPLE-AES not.
+___
+`listitem.setProperty('inputstream.adaptive.license_key', licURL)` [mandatory for DRM encrypted media]
+Specify the license_key for DRM decryption. This varies between the different DRM schemes:
+- com.widevine.alpha  
+**license_key** must be a string template with 4 | separated fields: [license-server url]|[Header]|[Post-Data]|[Response] in which [license-server url] allows B{SSM} placeholder and [Post-Data] allows [b/B/R]{SSM} and [b/B/R]{SID} placeholders to transport the widevine challenge and if required the DRM SessionId in **b**ase64NonURLencoded, **B**ase64URLencoded or **R**aw format.
+
+- com.microsoft.playready
+- HLS / AES-128 with key URL in playlist
