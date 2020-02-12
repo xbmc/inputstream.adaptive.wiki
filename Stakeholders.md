@@ -1,3 +1,4 @@
+## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Amazon Prime](https://github.com/Sandmann79/xbmc/tree/master/plugin.video.amazon) -- @Sandmann79
 - [Catch up TV and More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore)
@@ -21,3 +22,6 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
 
 In case you have more add-ons to add, let us know.
+
+## Platforms
+- OSMC / Vero 4K -- @samnazarko
