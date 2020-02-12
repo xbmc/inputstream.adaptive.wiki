@@ -4,7 +4,7 @@
 - [[Troubleshooting]]
 
 **Developer Documentation**
-- [[Python examples|Playing multi bitrate stream from a python addon]]
+- [[Integration]]
 - [[.strm support|Playing multi bitrate stream from a .strm file]]
 
 **Development**
