@@ -3,7 +3,7 @@ To play multi bitrate streams from a python addon you'll provide a few listItem 
 - if the stream is DRM protected, how to handle the decryption
 
 #### Example
-```
+```python
 listitem = xbmcgui.ListItem(path=mpdURL)
 
 listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
