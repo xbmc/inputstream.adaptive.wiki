@@ -1,6 +1,6 @@
 # Welcome to the inputstream.adaptive wiki!
 
-inputstream.adaptive is a binary kodi addon wich acts as a demuxer for segmented, multi-bitrate internet streams.
+**inputstream.adaptive** is a binary kodi addon wich acts as a demuxer for segmented, multi-bitrate internet streams.
 
 ### Supported formats (VOD + LIVE):
 * MPEG Dash manifest (.mpd)
