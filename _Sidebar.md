@@ -1,6 +1,7 @@
 **User Documentation**
 - [[Bandwidth]]
 - [[DRM]]
+- [[Quality]]
 - [[Troubleshooting]]
 
 **Developer Documentation**
