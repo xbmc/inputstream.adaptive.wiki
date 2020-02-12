@@ -8,7 +8,6 @@ Report here your test results for upcoming release candidates.
 |Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
 |LibreELEC 9.2.0 / RPi 4B  |retrospect, vrt.nu, vtm.go, yelo,       |@peno64             |Works
 |                          |catch up tv and more                    |                    |
-|--------------------------|----------------------------------------|--------------------|-------------------
 
 ## Known issues
 - In **restrospect** (channel Vier/Vijf/Zes) playback jumps forward/backward.
