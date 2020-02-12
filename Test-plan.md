@@ -5,6 +5,7 @@ Before release we want to be sure everything is working as expected.
 - Platforms
   - Android
   - LibreELEC
+    - Raspberry Pi
   - OSMC (Vero 4K)
   - Raspbian
   - Windows
