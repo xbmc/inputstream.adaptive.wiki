@@ -1,6 +1,6 @@
 Report here your test results for upcoming release candidates.
 
-## Version 2.4.3 (0a07161)
+## Version 2.4.3 (0a07161) for Kodi v18 (Leia)
 |Platform                  |Add-on                                  |Users               |Remarks                        
 |--------------------------|----------------------------------------|--------------------|-------------------
 |Android 8.0 64bit         |netflix                                 |@CastagnaIT         |Works
