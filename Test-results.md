@@ -13,4 +13,4 @@ Report here your test results for upcoming release candidates.
 - When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
 - In **retrospect** (channel Vier/Vijf/Zes) playback jumps forward/backward.
 - In **vtm.go** playback stalls at the very start after first VTM GO ad. Pausing briefly helps to overcome this.
-- In **vtm.go** sound is lost for a few seconds at the start.
+- In **vtm.go** and **yelo** sound is lost for a few seconds at the start.
