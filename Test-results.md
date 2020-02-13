@@ -7,7 +7,7 @@ Report here your test results for upcoming release candidates.
 |LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go     |@dagwieers          |Works
 |LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
 |Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
-
+|Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
 
 ## Known issues
 - When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
