@@ -15,5 +15,7 @@ Report here your test results for upcoming release candidates.
 - When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
   - @peno64: I don't have this on rpi libreelec. Both addons almost immediately give sound after seeking backwards
 - In **retrospect** (channel Vier/Vijf/Zes) playback jumps forward/backward.
+  [retrospect#1089](https://github.com/retrospect-addon/plugin.video.retrospect/issues/1089)
+  - Using OMXPlayer in Kodi helps with audio sync issues, but doesn't solve it completely
 - In **vtm.go** playback stalls at the very start after first VTM GO ad. Pausing briefly helps to overcome this.
 - In **vtm.go** and **yelo** sound is lost for a few seconds at the start.
