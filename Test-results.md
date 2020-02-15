@@ -1,6 +1,7 @@
 Report here your test results for upcoming release candidates.
 
 ## Version 2.4.3 (0a07161) for Kodi v18 (Leia)
+**Download:** [Most platforms](https://jenkins.kodi.tv/blue/organizations/jenkins/peak3d%2Finputstream.adaptive/detail/Leia_backport/3/artifacts/) | [LibreELEC / RPi](http://users.telenet.be/peno/kodi/addons/inputstream.adaptive/)
 |Platform                  |Add-on                                  |Users               |Remarks                        
 |--------------------------|----------------------------------------|--------------------|-------------------
 |Android 8.0 64bit         |netflix                                 |@CastagnaIT         |Works
