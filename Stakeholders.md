@@ -1,3 +1,6 @@
+## Users
+The most important stakeholders in **inputstream.adaptive** are the Kodi users.
+
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Amazon Prime](https://github.com/Sandmann79/xbmc/tree/master/plugin.video.amazon) -- @Sandmann79
