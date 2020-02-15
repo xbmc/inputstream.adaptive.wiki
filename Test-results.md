@@ -6,6 +6,7 @@ Report here your test results for upcoming release candidates.
 |Android 8.0 64bit         |netflix                                 |@CastagnaIT         |Works
 |LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go     |@dagwieers          |Works
 |LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
+|macOSX x86_64             |N/A                                     |@enen92             |Library not signed?
 |Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
 
