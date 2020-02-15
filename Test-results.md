@@ -11,7 +11,8 @@ Report here your test results for upcoming release candidates.
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
 
 ## Known issues
-- When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**) (@peno64: I don't have this on rpi libreelec. Both addons almost immediately give sound after seeking backwards)
+- When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
+  - @peno64: I don't have this on rpi libreelec. Both addons almost immediately give sound after seeking backwards
 - In **retrospect** (channel Vier/Vijf/Zes) playback jumps forward/backward.
 - In **vtm.go** playback stalls at the very start after first VTM GO ad. Pausing briefly helps to overcome this.
 - In **vtm.go** and **yelo** sound is lost for a few seconds at the start.
