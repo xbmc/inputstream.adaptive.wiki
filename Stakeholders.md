@@ -17,6 +17,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [RTP Play](https://github.com/enen92/plugin.video.rtpplay) -- @enen92
 - [Sling.TV](https://github.com/Lunatixz/plugin.video.slingtv) -- @Lunatixz
 - [Steam Community](https://github.com/MrKrabat/plugin.video.steamcommunity) -- @MrKrabat
+- [Twitch](https://github.com/MrSprigster/Twitch-on-Kodi) -- @anxdpanic
 - [US TV Now](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.ustvnow) -- @Lunatixz
 - [Viaplay](https://github.com/emilsvennesson/kodi-viaplay) -- @emilsvennesson
 - [Video Mediaset Play](https://github.com/phate89/Mediaset-Play-plugin.video.videomediaset) -- @phate89
@@ -24,6 +25,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- @michaelarnauts
 - [Wakanim.tv](https://github.com/MrKrabat/plugin.video.wakanim) -- @MrKrabat
 - [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
+- [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 
 In case you have more add-ons to add, let us know.
 
