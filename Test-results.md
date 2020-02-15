@@ -10,6 +10,7 @@ Report here your test results for upcoming release candidates.
 |macOSX x86_64             |N/A                                     |@enen92             |Library not signed?
 |Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
+|Ubuntu 19.10 x64          |vtm.go                                  |@michaelarnauts     |Works
 
 ### Known issues
 - When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
