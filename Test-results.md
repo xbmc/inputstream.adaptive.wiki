@@ -19,4 +19,5 @@ Report here your test results for upcoming release candidates.
   [retrospect#1089](https://github.com/retrospect-addon/plugin.video.retrospect/issues/1089)
   - Using OMXPlayer in Kodi helps with audio sync issues, but doesn't solve it completely
 - In **vtm.go** playback stalls at the very start after first VTM GO ad. Pausing briefly helps to overcome this.
+  [#332](https://github.com/peak3d/inputstream.adaptive/issues/332)
 - In **vtm.go** and **yelo** sound is lost for a few seconds at the start.
