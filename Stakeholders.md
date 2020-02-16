@@ -23,6 +23,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Video Mediaset Play](https://github.com/phate89/Mediaset-Play-plugin.video.videomediaset) -- @phate89
 - [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- @michaelarnauts
+- [Waipu](https://github.com/flubshi/pvr.waipu) -- @flubshi
 - [Wakanim.tv](https://github.com/MrKrabat/plugin.video.wakanim) -- @MrKrabat
 - [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
