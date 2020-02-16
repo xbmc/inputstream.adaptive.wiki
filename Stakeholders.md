@@ -27,6 +27,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 - [Zatoo](https://github.com/rbuehlma/pvr.zattoo) -- @rbuehlma
+
 In case you have more add-ons to add, let us know.
 
 ## Platforms
