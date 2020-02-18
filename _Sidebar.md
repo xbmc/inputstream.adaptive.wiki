@@ -12,3 +12,4 @@
 - [[Stakeholders]]
 - [[Test plan]]
 - [[Test results]]
+- [[Translations]]
