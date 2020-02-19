@@ -5,6 +5,7 @@ Report here your test results for upcoming release candidates.
 |Platform                  |Add-on                                  |Users               |Remarks                        
 |--------------------------|----------------------------------------|--------------------|-------------------
 |Android 8.0 64bit         |netflix                                 |@CastagnaIT         |Works
+|Android 9.0 64bit         |netflix, dazn                           |@Uukrull            |Works
 |LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go     |@dagwieers          |Works
 |LibreELEC 9.2.0 / RPi 3B+ |hgo, netflix                            |@arvvoid            |Works
 |LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
