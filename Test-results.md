@@ -13,6 +13,7 @@ Report here your test results for upcoming release candidates.
 |macOSX x86_64             |N/A                                     |@enen92             |Library not signed?
 |macOSX x86_64             |hgo, netflix                            |@arvvoid            |Library not signed, no load since Kodi is signed. Works if Kodi not signed (removed signature for test).
 |Ubuntu 19.10 x64          |vtm.go                                  |@michaelarnauts     |Works
+|OSMC / Vero4K+            |vtm.go, netflix                         |@michaelarnauts     |Works
 |Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
 |Windows 10 x64            |hgo, netflix                            |@arvvoid            |Works
