@@ -9,11 +9,11 @@ Report here your test results for upcoming release candidates.
 |LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go, youtube |@dagwieers          |Works
 |LibreELEC 9.2.0 / RPi 3B+ |hgo, netflix                                 |@arvvoid            |Works
 |LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
-|OSMC / RPi 3B+            |hgo, netflix                                 |@arvvoid            |Works
 |macOSX x86_64             |N/A                                          |@enen92             |Unsigned*
 |macOSX x86_64             |hgo, netflix                                 |@arvvoid            |Unsigned*
-|Ubuntu 19.10 x64          |vtm.go                                       |@michaelarnauts     |Works
+|OSMC / RPi 3B+            |hgo, netflix                                 |@arvvoid            |Works
 |OSMC / Vero4K+            |vtm.go, netflix                              |@michaelarnauts     |Works
+|Ubuntu 19.10 x64          |vtm.go                                       |@michaelarnauts     |Works
 |Windows 10 x64            |netflix                                      |@CastagnaIT         |Works
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
 |Windows 10 x64            |hgo, netflix                                 |@arvvoid            |Works
