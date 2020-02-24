@@ -2,21 +2,21 @@ Report here your test results for upcoming release candidates.
 
 ## Version 2.4.3 (0a07161) for Kodi v18 (Leia)
 **Download:** [Most platforms](https://jenkins.kodi.tv/blue/organizations/jenkins/peak3d%2Finputstream.adaptive/detail/Leia_backport/3/artifacts/) | [LibreELEC / RPi](http://users.telenet.be/peno/kodi/addons/inputstream.adaptive/)
-|Platform                  |Add-on                                  |Users               |Remarks                        
-|--------------------------|----------------------------------------|--------------------|-------------------
-|Android 8.0 64bit         |netflix                                 |@CastagnaIT         |Works
-|Android 9.0 64bit         |netflix, dazn                           |@Uukrull            |Works
-|LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go     |@dagwieers          |Works
-|LibreELEC 9.2.0 / RPi 3B+ |hgo, netflix                            |@arvvoid            |Works
-|LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
-|OSMC / RPi 3B+            |hgo, netflix                            |@arvvoid            |Works
-|macOSX x86_64             |N/A                                     |@enen92             |Library not signed?
-|macOSX x86_64             |hgo, netflix                            |@arvvoid            |Library not signed, no load since Kodi is signed. Works if Kodi not signed (removed signature for test).
-|Ubuntu 19.10 x64          |vtm.go                                  |@michaelarnauts     |Works
-|OSMC / Vero4K+            |vtm.go, netflix                         |@michaelarnauts     |Works
-|Windows 10 x64            |netflix                                 |@CastagnaIT         |Works
-|Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo |@peno64             |Works
-|Windows 10 x64            |hgo, netflix                            |@arvvoid            |Works
+|Platform                  |Add-on                                       |Users               |Remarks                        
+|--------------------------|---------------------------------------------|--------------------|-------------------
+|Android 8.0 64bit         |netflix                                      |@CastagnaIT         |Works
+|Android 9.0 64bit         |netflix, dazn                                |@Uukrull            |Works
+|LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go, youtube |@dagwieers          |Works
+|LibreELEC 9.2.0 / RPi 3B+ |hgo, netflix                                 |@arvvoid            |Works
+|LibreELEC 9.2.0 / RPi 4B  |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
+|OSMC / RPi 3B+            |hgo, netflix                                 |@arvvoid            |Works
+|macOSX x86_64             |N/A                                          |@enen92             |Library not signed?
+|macOSX x86_64             |hgo, netflix                                 |@arvvoid            |Library not signed, no load since Kodi is signed. Works if Kodi not signed (removed signature for test).
+|Ubuntu 19.10 x64          |vtm.go                                       |@michaelarnauts     |Works
+|OSMC / Vero4K+            |vtm.go, netflix                              |@michaelarnauts     |Works
+|Windows 10 x64            |netflix                                      |@CastagnaIT         |Works
+|Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
+|Windows 10 x64            |hgo, netflix                                 |@arvvoid            |Works
 
 ### Known issues
 - When seeking (backwards) sound is lost for a few seconds (in **vrt.nu**, **vtm.go**)
