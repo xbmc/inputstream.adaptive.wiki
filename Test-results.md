@@ -26,5 +26,6 @@ Report here your test results for upcoming release candidates.
   - Using OMXPlayer in Kodi helps with audio sync issues, but doesn't solve it completely
 - In **vtm.go** playback stalls at the very start after first VTM GO ad.
   [#332](https://github.com/peak3d/inputstream.adaptive/issues/332)
+  [vtm.go#139](https://github.com/michaelarnauts/plugin.video.vtm.go/issues/139)
   - Pausing briefly helps to overcome this.
 - In **vtm.go** and **yelo** sound is lost for a few seconds at the start.
