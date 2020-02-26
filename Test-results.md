@@ -17,6 +17,8 @@ Report here your test results for upcoming release candidates.
 |Windows 10 x64            |netflix                                      |@CastagnaIT         |Works
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
 |Windows 10 x64            |hgo, netflix                                 |@arvvoid            |Works
+|Windows 10 x64            |amazon                                       |@Sandmann79         |Works
+|Android 8.0 armv7         |amazon                                       |@Sandmann79         |Works
 
 ### Known issues
 - On macOS the library is not signed, while Kodi is signed.
