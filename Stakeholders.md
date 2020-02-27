@@ -2,15 +2,16 @@
 The most important stakeholders in **inputstream.adaptive** are the Kodi users.
 
 ## Platforms
-|Distribution        |Contact            |Leia     |Matrix   |Link
-|--------------------|-------------------|---------|---------|----------------
-|Core (OSX, Windows) |@peak3d            |v2.4.3   |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
-|Debian              |@marillat          |?        |?        |
-|Fedora 31           |?                  |v2.4.2   |         |
-|LibreELEC v9.2      |?                  |v2.4.2.1 |         |
-|OpenELEC            |?                  |?        |         |
-|OSMC / Vero 4K      |@samnazarko        |?        |?        |
-|Ubuntu              |?                  |?        |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
+|Distribution           |Contact            |Release  |Link
+|-----------------------|-------------------|---------|----------------
+|Core Leia (OSX, Win)   |@peak3d            |v2.4.3   |[Website](https://mirrors.kodi.tv/addons/leia/)
+|Core Matrix (OSX, Win) |@peak3d            |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
+|Debian                 |@marillat          |?        |
+|Fedora 31              |?                  |v2.4.2   |
+|LibreELEC v9.2         |?                  |v2.4.2.1 |
+|OpenELEC               |?                  |?        | 
+|OSMC / Vero 4K         |@samnazarko        |?        |
+|Ubuntu                 |@peak3d            |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
 
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
