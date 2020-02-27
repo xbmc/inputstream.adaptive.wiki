@@ -2,21 +2,6 @@
 The most important stakeholders in **inputstream.adaptive** are the Kodi users.
 As a user you can have an impact by providing feedback, testing releases and helping others on GitHub.
 
-## Platforms
-|Distribution           |Contact            |Release  |Link
-|-----------------------|-------------------|---------|----------------
-|Core Leia (OSX, Win)   |@peak3d            |v2.4.3   |[Website](https://mirrors.kodi.tv/addons/leia/)
-|Core Matrix (OSX, Win) |@peak3d            |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
-|Debian                 |@marillat          |v2.4.3   |[Website](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
-|Fedora 31              |?                  |v2.4.2   |
-|LibreELEC v9.2         |?                  |v2.4.2.1 |
-|OpenELEC               |?                  |?        | 
-|OSMC / Vero 4K         |@samnazarko        |v2.4.2   |
-|Ubuntu Bionic          |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
-|Ubuntu Eoan            |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
-
-| NOTE: Please update the above matrix when it appears outdated.
-
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Amazon Prime](https://github.com/Sandmann79/xbmc/tree/master/plugin.video.amazon) -- @Sandmann79
@@ -45,4 +30,19 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 - [Zattoo](https://github.com/rbuehlma/pvr.zattoo) -- @rbuehlma
 
-In case you have more add-ons to add, let us know.
+# **NOTE:** In case you have more add-ons to add, let us know.
+
+## Platforms
+|Distribution           |Contact            |Release  |Website
+|-----------------------|-------------------|---------|----------------
+|Core Leia (OSX, Win)   |@peak3d            |v2.4.3   |[Packages](https://mirrors.kodi.tv/addons/leia/)
+|Core Matrix (OSX, Win) |@peak3d            |v2.5.4   |[Packages](https://mirrors.kodi.tv/addons/matrix/)
+|Debian                 |@marillat          |v2.4.3   |[Packages](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
+|Fedora 31              |?                  |v2.4.2   |
+|LibreELEC v9.2         |?                  |v2.4.2.1 |
+|OpenELEC               |?                  |?        | 
+|OSMC / Vero 4K         |@samnazarko        |v2.4.2   |
+|Ubuntu Bionic          |@peak3d            |v2.4.3   |[Packages](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu Eoan            |@peak3d            |v2.4.3   |[Packages](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+
+| **NOTE:** Please update the above matrix when it appears outdated.
