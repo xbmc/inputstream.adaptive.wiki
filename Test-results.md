@@ -5,6 +5,7 @@ Report here your test results for upcoming release candidates.
 |Platform                  |Add-on                                       |Users               |Remarks                        
 |--------------------------|---------------------------------------------|--------------------|----------------------
 |Android 8.0 64bit         |netflix                                      |@CastagnaIT         |Works
+|Android 8.0 armv7         |amazon                                       |@Sandmann79         |Works
 |Android 9.0 64bit         |netflix, dazn                                |@Uukrull            |Works
 |LibreELEC 9.2.0 / RPi 3B  |netflix, retrospect, vrt.nu, vtm.go, youtube |@dagwieers          |Works
 |LibreELEC 9.2.0 / RPi 3B+ |hgo, netflix                                 |@arvvoid            |Works
@@ -18,7 +19,6 @@ Report here your test results for upcoming release candidates.
 |Windows 10 x64            |cutam, retrospect, vrt.nu, vtm.go, yelo      |@peno64             |Works
 |Windows 10 x64            |hgo, netflix                                 |@arvvoid            |Works
 |Windows 10 x64            |amazon                                       |@Sandmann79         |Works
-|Android 8.0 armv7         |amazon                                       |@Sandmann79         |Works
 
 ### Known issues
 - On macOS the library is not signed, while Kodi is signed.
