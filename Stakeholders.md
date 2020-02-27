@@ -33,15 +33,15 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 > **NOTE:** In case you have more add-ons to add, let us know.
 
 ## Platforms
-|Distribution               |Contact            |Release  |Packages
-|---------------------------|-------------------|---------|----------------
-|Core (Leia) (macOS, Win)   |@peak3d            |v2.4.3   |[Link](https://mirrors.kodi.tv/addons/leia/)
-|Core (Matrix) (macOS, Win) |@peak3d            |v2.5.4   |[Link](https://mirrors.kodi.tv/addons/matrix/)
-|Debian Buster              |@marillat          |v2.4.3   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
-|Fedora 31                  |@dcrdev            |v2.4.2   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
-|LibreELEC v9.2             |?                  |v2.4.2.1 |
-|OSMC / Vero 4K             |@samnazarko        |v2.4.2   |
-|Ubuntu Bionic (LTS)        |@peak3d            |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
-|Ubuntu Eoan                |@peak3d            |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Distribution               |Contact                |Release  |Packages
+|---------------------------|-----------------------|---------|----------------
+|Core (Leia) (macOS, Win)   |@peak3d                |v2.4.3   |[Link](https://mirrors.kodi.tv/addons/leia/)
+|Core (Matrix) (macOS, Win) |@peak3d                |v2.5.4   |[Link](https://mirrors.kodi.tv/addons/matrix/)
+|Debian Buster              |@marillat              |v2.4.3   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
+|Fedora 31                  |@dcrdev                |v2.4.2   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|LibreELEC v9.2             |@MillhouseVH @HiassofT |v2.4.2.1 |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|OSMC / Vero 4K             |@samnazarko            |v2.4.2   |
+|Ubuntu Bionic (LTS)        |@peak3d                |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu Eoan                |@peak3d                |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 
 > **NOTE:** Please update the above matrix when it appears outdated.
