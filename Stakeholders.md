@@ -7,7 +7,7 @@ As a user you can have an impact by providing feedback, testing releases and hel
 |-----------------------|-------------------|---------|----------------
 |Core Leia (OSX, Win)   |@peak3d            |v2.4.3   |[Website](https://mirrors.kodi.tv/addons/leia/)
 |Core Matrix (OSX, Win) |@peak3d            |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
-|Debian                 |@marillat          |v2.4.3   |[Website](https://www.deb-multimedia.org/dists/unstable/main/binary-amd64/package/kodi-inputstream-adaptive)
+|Debian                 |@marillat          |v2.4.3   |[Website](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
 |Fedora 31              |?                  |v2.4.2   |
 |LibreELEC v9.2         |?                  |v2.4.2.1 |
 |OpenELEC               |?                  |?        | 
