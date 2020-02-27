@@ -32,4 +32,13 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 In case you have more add-ons to add, let us know.
 
 ## Platforms
-- OSMC / Vero 4K -- @samnazarko
+
+|Distribution        |Contact            |Leia     |Matrix   |Link
+|--------------------|-------------------|---------|---------|----------------
+|Core (OSX, Windows) |@peak3d            |v2.4.3   |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
+|Debian              |@marillat          |?        |?        |
+|Fedora              |?                  |?        |         |
+|LibreElec           |?                  |v2.4.2.1 |         |
+|OpenELEC            |?                  |?        |         |
+|OSMC / Vero 4K      |@samnazarko        |?        |?        |
+|Ubuntu              |?                  |?        |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
