@@ -30,7 +30,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 - [Zattoo](https://github.com/rbuehlma/pvr.zattoo) -- @rbuehlma
 
-# **NOTE:** In case you have more add-ons to add, let us know.
+| **NOTE:** In case you have more add-ons to add, let us know.
 
 ## Platforms
 |Distribution           |Contact            |Release  |Website
