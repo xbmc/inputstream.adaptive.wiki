@@ -15,6 +15,7 @@ As a user you can have an impact by providing feedback, testing releases and hel
 |Ubuntu Bionic          |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
 |Ubuntu Eoan            |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
 
+| NOTE: Please update the above matrix when it appears outdated.
 
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
