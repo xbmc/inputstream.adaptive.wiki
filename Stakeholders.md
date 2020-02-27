@@ -12,7 +12,9 @@ As a user you can have an impact by providing feedback, testing releases and hel
 |LibreELEC v9.2         |?                  |v2.4.2.1 |
 |OpenELEC               |?                  |?        | 
 |OSMC / Vero 4K         |@samnazarko        |?        |
-|Ubuntu                 |@peak3d            |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
+|Ubuntu Bionic          |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
+|Ubuntu Eoan            |@peak3d            |v2.4.3   |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
+
 
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
