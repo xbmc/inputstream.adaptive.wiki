@@ -1,5 +1,6 @@
 ## Users
 The most important stakeholders in **inputstream.adaptive** are the Kodi users.
+As a user you can have an impact by providing feedback, testing releases and helping others on GitHub.
 
 ## Platforms
 |Distribution           |Contact            |Release  |Link
