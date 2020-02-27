@@ -1,6 +1,17 @@
 ## Users
 The most important stakeholders in **inputstream.adaptive** are the Kodi users.
 
+## Platforms
+|Distribution        |Contact            |Leia     |Matrix   |Link
+|--------------------|-------------------|---------|---------|----------------
+|Core (OSX, Windows) |@peak3d            |v2.4.3   |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
+|Debian              |@marillat          |?        |?        |
+|Fedora 31           |?                  |v2.4.2   |         |
+|LibreELEC v9.2      |?                  |v2.4.2.1 |         |
+|OpenELEC            |?                  |?        |         |
+|OSMC / Vero 4K      |@samnazarko        |?        |?        |
+|Ubuntu              |?                  |?        |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
+
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Amazon Prime](https://github.com/Sandmann79/xbmc/tree/master/plugin.video.amazon) -- @Sandmann79
@@ -30,15 +41,3 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Zattoo](https://github.com/rbuehlma/pvr.zattoo) -- @rbuehlma
 
 In case you have more add-ons to add, let us know.
-
-## Platforms
-
-|Distribution        |Contact            |Leia     |Matrix   |Link
-|--------------------|-------------------|---------|---------|----------------
-|Core (OSX, Windows) |@peak3d            |v2.4.3   |v2.5.4   |[Website](https://mirrors.kodi.tv/addons/matrix/)
-|Debian              |@marillat          |?        |?        |
-|Fedora              |?                  |?        |         |
-|LibreElec           |?                  |v2.4.2.1 |         |
-|OpenELEC            |?                  |?        |         |
-|OSMC / Vero 4K      |@samnazarko        |?        |?        |
-|Ubuntu              |?                  |?        |?        |[Website](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)
