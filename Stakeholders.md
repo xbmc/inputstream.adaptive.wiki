@@ -41,7 +41,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |Debian Buster               |@marillat        |v2.4.3   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
 |Fedora 31     |@dcrdev @mooninite @melmorabity|v2.4.3   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
 |Gentoo                      |@candrews        |v2.4.3   |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
-|LibreELEC v9.2    |@MillhouseVH @HiassofT @CvH|v2.4.3    |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|LibreELEC v9.2    |@MillhouseVH @HiassofT @CvH|v2.4.3.1  |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |OSMC / Vero 4K              |@samnazarko      |v2.4.2   |
 |Ubuntu Bionic (LTS)         |@peak3d          |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 |Ubuntu Eoan                 |@peak3d          |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
