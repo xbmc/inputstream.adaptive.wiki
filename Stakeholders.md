@@ -38,7 +38,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |----------------------------|-----------------|---------|----------------
 |**Kodi Leia (macOS, Win)**  |@peak3d          |v2.4.3   |[Link](https://mirrors.kodi.tv/addons/leia/)
 |**Kodi Matrix (macOS, Win)**|@peak3d          |v2.5.4   |[Link](https://mirrors.kodi.tv/addons/matrix/)
-|Android TV (Play store)|androidsupport@kodi.tv|v2.4.2   |
+|Android TV (Play store)|androidsupport@kodi.tv|v2.4.2   |[Link](https://play.google.com/store/apps/details?id=org.xbmc.kodi&hl=en)
 |Arch Linux                  |@BlackIkeEagle   |v2.4.3   |[Link](https://www.archlinux.org/packages/community/x86_64/kodi-addon-inputstream-adaptive/)
 |CoreELEC v9.2               |@HiassofT        |v2.4.2   |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |Debian Buster               |@marillat        |v2.4.3   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
