@@ -38,11 +38,13 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |----------------------------|-----------------|---------|----------------
 |**Kodi Leia (macOS, Win)**  |@peak3d          |v2.4.3   |[Link](https://mirrors.kodi.tv/addons/leia/)
 |**Kodi Matrix (macOS, Win)**|@peak3d          |v2.5.4   |[Link](https://mirrors.kodi.tv/addons/matrix/)
+|Android TV (Play store)|androidsupport@kodi.tv|v2.4.2   |
 |Arch Linux                  |@BlackIkeEagle   |v2.4.3   |[Link](https://www.archlinux.org/packages/community/x86_64/kodi-addon-inputstream-adaptive/)
+|CoreELEC v9.2               |@HiassofT        |v2.4.2   |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |Debian Buster               |@marillat        |v2.4.3   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
 |Fedora 31     |@dcrdev @mooninite @melmorabity|v2.4.3   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
 |Gentoo                      |@candrews        |v2.4.3   |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
-|LibreELEC v9.2    |@MillhouseVH @HiassofT @CvH|v2.4.3.1  |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|LibreELEC v9.2              |@MillhouseVH @CvH|v2.4.3.1 |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |OSMC                        |@samnazarko      |v2.4.3   |
 |Ubuntu 18.04 LTS (Bionic)   |@peak3d          |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 |Ubuntu 19.10 (Eoan)         |@peak3d          |v2.4.3   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
