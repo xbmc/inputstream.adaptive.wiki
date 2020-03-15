@@ -1,4 +1,4 @@
-## Build on Windows
+## Build on Windows (64 bit)
 
 Prerequisites:
 
