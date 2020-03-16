@@ -4,6 +4,7 @@ Prerequisites:
 
 - Install [CMake](http://www.cmake.org/)
 - Install [Git for Windows](https://git-for-windows.github.io/)
+- Install [Visual Studio](https://visualstudio.microsoft.com/downloads/) (Optional)
 
 1) Make a new folder (e.g. C:\PROJECTS\)
 2) On the new folder, open the context menu and select `Git Bash Here` (or use CMD terminal, PowerShell)
