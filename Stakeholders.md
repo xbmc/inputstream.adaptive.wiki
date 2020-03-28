@@ -10,6 +10,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [C More](https://github.com/emilsvennesson/kodi-cmore) -- @emilsvennesson
 - [DAZN](https://github.com/herrnst/plugin.video.dazn) -- @herrnst
 - [HBO GO](https://github.com/arvvoid/plugin.video.hbogoeu) -- @arvvoid
+- [InputStream Helper](https://github.com/emilsvennesson/script.module.inputstreamhelper) -- @emilsvennesson
 - [Japanese Animated Film Classics](https://github.com/FraserChapman/plugin.video.jafc) -- @FraserChapman
 - [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- @CastagnaIT
 - [Pluto.TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) -- @Lunatixz
