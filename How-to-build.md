@@ -22,3 +22,26 @@ If needed modify the parameters in the command line and then run:
 cmake -T host=x64 -DADDONS_TO_BUILD=inputstream.adaptive -DCMAKE_BUILD_TYPE=Debug -DADDON_SRC_PREFIX=../.. -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons
 </pre>
 7) Run the build: `cmake --build . --config Debug --target inputstream.adaptive`
+
+## Build on raspbian for raspberry pi
+
+These instructions are to compile inputstream.adaptive for Leia (kodi 18). By selecting the Matrix branch this should work also for kodi 19.
+
+Prerequisites:
+
+- update tools: sudo apt install autoconf bison build-essential curl default-jdk gawk git gperf libcurl4-openssl-dev zlib1g-dev cmake zip
+
+1) Make a new <folder> (e.g. inputstream.adaptive): mkdir <folder>
+2) cd <folder>
+3) git clone https://github.com/raspberrypi/tools --depth=1
+4) git clone https://github.com/raspberrypi/firmware --depth=1
+5) git clone -b Leia https://github.com/xbmc/xbmc.git
+6) git clone -b Leia https://github.com/peak3d/inputstream.adaptive
+7) cd inputstream.adaptive
+8) mkdir build && cd build
+9) cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons
+10) make
+11) cd ../../xbmc/addons/
+12) zip -r /tmp/inputstream.adaptive.zip inputstream.adaptive
+
+There is now a zip inputstream.adaptive.zip in the /tmp folder which can be installed as addon on a raspberry pi (at least on LibreElec)
