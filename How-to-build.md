@@ -48,4 +48,4 @@ Compile:
 11) `cd ../../xbmc/addons/`
 12) `zip -r /tmp/inputstream.adaptive.zip inputstream.adaptive`
 
-There is now a zip inputstream.adaptive.zip in the /tmp folder which can be installed as addon on a raspberry pi (at least on LibreElec)
+There is now a zip inputstream.adaptive.zip in the /tmp folder which can be installed as addon on a raspberry pi (at least on LibreElec). The pi3 and pi4 can use this one zip.
