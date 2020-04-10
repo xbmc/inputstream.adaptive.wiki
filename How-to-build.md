@@ -35,8 +35,8 @@ Prerequisites:
 
 Compile:
 
-1) Make a new <folder> (e.g. inputstream.adaptive): `mkdir &lt;folder&gt;`
-2) `cd &lt;folder&gt;`
+1) Make a new <folder> (e.g. inputstream.adaptive): `mkdir <folder>`
+2) `cd <folder>`
 3) `git clone https://github.com/raspberrypi/tools --depth=1`
 4) `git clone https://github.com/raspberrypi/firmware --depth=1`
 5) `git clone -b Leia https://github.com/xbmc/xbmc.git`
