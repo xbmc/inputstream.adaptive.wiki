@@ -6,6 +6,8 @@ Prerequisites:
 - Install [Git for Windows](https://git-for-windows.github.io/)
 - Install [Visual Studio](https://visualstudio.microsoft.com/downloads/) (Optional)
 
+Compile:
+
 1) Make a new folder (e.g. C:\PROJECTS\)
 2) On the new folder, open the context menu and select `Git Bash Here` (or use CMD terminal, PowerShell)
 3) In the terminal window:<br/>
@@ -30,6 +32,8 @@ These instructions are to compile inputstream.adaptive for Leia (kodi 18). By se
 Prerequisites:
 
 - update tools: sudo apt install autoconf bison build-essential curl default-jdk gawk git gperf libcurl4-openssl-dev zlib1g-dev cmake zip
+
+Compile:
 
 1) Make a new <folder> (e.g. inputstream.adaptive): mkdir <folder>
 2) cd <folder>
