@@ -9,6 +9,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [CBC TV](https://github.com/micahg/plugin.video.cbc) -- @micahg
 - [C More](https://github.com/emilsvennesson/kodi-cmore) -- @emilsvennesson
 - [DAZN](https://github.com/herrnst/plugin.video.dazn) -- @herrnst
+- [Disney+](https://forum.kodi.tv/showthread.php?tid=353316) -- SlyGuy
 - [HBO GO](https://github.com/arvvoid/plugin.video.hbogoeu) -- @arvvoid
 - [InputStream Helper](https://github.com/emilsvennesson/script.module.inputstreamhelper) -- @emilsvennesson
 - [Japanese Animated Film Classics](https://github.com/FraserChapman/plugin.video.jafc) -- @FraserChapman
