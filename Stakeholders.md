@@ -45,7 +45,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |Arch Linux                  |@BlackIkeEagle   |v2.4.4   |[Link](https://www.archlinux.org/packages/community/x86_64/kodi-addon-inputstream-adaptive/)
 |CoreELEC v9.2               |@HiassofT        |v2.4.4   |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |Debian Buster               |@marillat        |v2.4.4   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
-|Fedora 31     |@dcrdev @mooninite @melmorabity|v2.4.3   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Fedora 31     |@dcrdev @mooninite @melmorabity|v2.4.4   |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
 |Gentoo                      |@candrews        |v2.4.4   |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
 |LibreELEC v9.2              |@MillhouseVH @CvH|v2.4.4.1 |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |OSMC                        |@samnazarko      |v2.4.3   |[stretch-devel](https://discourse.osmc.tv/t/testing-kodi-v18-release-builds/79322#updating-via-the-command-line) has v2.4.3
