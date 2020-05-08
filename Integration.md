@@ -1,40 +1,59 @@
-To play multi bitrate streams from a python addon you'll provide a few listItem properties in order to tell kodi:
+To play multi bitrate streams from a python addon you will provide a few listItem properties in order to tell kodi:
 - that inputstream.adaptive should be selected for demuxing the stream
 - if the stream is DRM protected, how to handle the decryption
 
-#### Example
+#### Example for Kodi 18.x
 ```python
 listitem = xbmcgui.ListItem(path=mpdURL)
 
-listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
-listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
-listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
-listitem.setProperty('inputstream.adaptive.license_key', licURL)
-
-listitem.setMimeType('application/dash+xml')
+listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
+
+listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+listitem.setProperty('inputstream.adaptive.license_key', licURL)
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
-#### Description
+#### Properties
 ___
-`listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')` [mandatory]  
+For Kodi 18.x: `listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')`
+
+For Kodi >= 19.x: `listitem.setProperty('inputstream', 'inputstream.adaptive')`
+
+[mandatory]
+
 This property must be set to tell kodi to use inputstream.adaptive addon to handle the stream
 ___
-`listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')` [mandatory for DRM encrypted media]  
+`listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')`
+
+[mandatory]  
+
+Specify the manifest type of the media stream.
+
+Possible values are:
+- **mpd** (MPEG-DASH)
+- **ism** (SmoothStreamingMedia)
+- **hls** (HTTP Live Streaming)
+
+_Note:_ for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
+For HLS only unencrypted and AES-128 encrypted media is supported, SAMPLE-AES not.
+___
+`listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')`
+
+[mandatory for DRM encrypted media]  
+
 Specify which DRM system should be used, possible values are **com.widevine.alpha** and **com.microsoft.playready**
 
 _Note:_ the wvdecrypter DRM interface part of this addon supports **com.microsoft.playready** only on Android devices.  
 **com.widevine.alpha** requires libwidevine decryption library on all operating systems except Android
 ___
-`listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')` [mandatory]  
-Specify the manifest type of the media stream. Possible values are **mpd** (MPEG-DASH), **ism** (SmoothStreamingMedia) and **hls** (HTTP Live Streaming).
+`listitem.setProperty('inputstream.adaptive.license_key', licURL)`
 
-_Note:_ for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
-For HLS only unencrypted and AES-128 encrypted media is supported, SAMPLE-AES not.
-___
-`listitem.setProperty('inputstream.adaptive.license_key', licURL)` [mandatory for DRM encrypted media]  
+[mandatory for DRM encrypted media]  
+
 Specify the license_key for DRM decryption. This varies between the different DRM schemes:
 - com.widevine.alpha  
 **license_key** must be a string template with 4 | separated fields: [license-server url]|[Header]|[Post-Data]|[Response] in which [license-server url] allows B{SSM} placeholder and [Post-Data] allows [b/B/R]{SSM} and [b/B/R]{SID} placeholders to transport the widevine challenge and if required the DRM SessionId in **b**ase64NonURLencoded, **B**ase64URLencoded or **R**aw format.  
@@ -45,3 +64,49 @@ inputstream.adaptive searches for the key **[licensetoken]** and handles the val
 **license_key** is unsupported, because license-URL is part of the PlayReady WRM header.
 
 - HLS / AES-128 with key URL in playlist
+___
+`listitem.setProperty('inputstream.adaptive.stream_headers', 'User-Agent=the_user_agent&Cookie=the_cookies')`
+
+Can be used to specify the headers which will be used for manifest and stream download.
+___
+`listitem.setProperty('inputstream.adaptive.server_certificate', 'certificate_data')`
+
+Can be used to supply the server certificate. Should be encoded as Base64.
+___
+`listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')`
+
+Can be used to force some behaviours.
+
+Possible values are:
+- `'persistent_storage'`: To force the server certificate
+- `'force_secure_decoder'`: To force secure decoder
+___
+`listitem.setProperty('inputstream.adaptive.media_renewal_url', 'your_plugin_endpoint_url')`
+
+Example plugin endpoint url: `plugin://[your plugin id]?action=renew`
+
+**//Description to do//**
+___
+`listitem.setProperty('inputstream.adaptive.media_renewal_time', 'seconds')`
+
+**//Description to do//**
+___
+`listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')`
+
+Can be used to force a max bandwidth.
+
+This property override the user setting Max bandwidth, but only when the user setting Max bandwidth is greater than this forced value.
+___
+`listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')`
+
+Possible values are: `'true'` or `'false'`
+
+**//Description to do//**
+___
+`listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')`
+
+Possible values are:
+- `'full'`: //Description to do//
+- As encoded url parameters
+
+**//Description to do//**
