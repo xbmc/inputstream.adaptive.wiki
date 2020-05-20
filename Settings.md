@@ -44,7 +44,9 @@ All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
 
 ### Ignore Display Resolution
 
---Todo
+By default ISA auto-select the video stream with the same resolution of the Kodi display resolution.
+When enabled ignore this behaviour and will be selected the maximum stream resolution.
+Can be useful when you need to play a video with higher resolution than Kodi display resolution.
 
 ### Decrypter path
 
