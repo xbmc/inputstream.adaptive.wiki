@@ -40,7 +40,10 @@ All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
 
 ### Override HDCP status
 
---Todo
+When enabled override the HDCP version to be used for the video streams.
+Refer to the _video add-on_ to use to know if/when enable it.
+
+(devopment side note: when HDCP version is provided to each streams in the manifests this should be disabled)
 
 ### Ignore Display Resolution
 
