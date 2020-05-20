@@ -27,7 +27,7 @@ The video stream must be selected manually, every time, in the Kodi video settin
 Then, all available resolutions and bandwidths will be displayed in the video stream list.
 
 - Manual<br>
-ISA will not automatically select any flow.
+ISA will not automatically select any streams.
 All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
 **!!! WARNING - Using this mode may cause side effects !!!**<br>
 **- Due to Kodi limitations, using this option may result in a lack of streams and therefore lack of languages available in the videos.**<br>
