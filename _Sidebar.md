@@ -1,4 +1,5 @@
 **User Documentation**
+- [[Settings]]
 - [[Bandwidth]]
 - [[DRM]]
 - [[Quality]]
