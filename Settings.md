@@ -53,4 +53,4 @@ Can be useful when you need to play a video with higher resolution than Kodi dis
 
 ### Decrypter path
 
---Todo
+The path where the DRM libraries are contained (e.g. Widevine)
