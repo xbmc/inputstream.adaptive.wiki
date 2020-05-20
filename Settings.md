@@ -29,8 +29,10 @@ Then, all available resolutions and bandwidths will be displayed in the video st
 - Manual<br>
 ISA will not automatically select any flow.
 All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
-**!!! WARNING !!!**<br>
-**Due to Kodi limitations, using this option may result in a lack of streams, which will result, for example, in a lack of languages available in the videos.**
+**!!! WARNING - Using this mode may cause side effects !!!**<br>
+**- Due to Kodi limitations, using this option may result in a lack of streams and therefore lack of languages available in the videos.**<br>
+**- It may cause difficulties to distinguish the audio tracks in the window of audio selection.**<br>
+**- It may cause problems with Kodi audio pre-selection.**
 
 ### Media
 
