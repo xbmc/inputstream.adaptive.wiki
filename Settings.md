@@ -1,0 +1,49 @@
+### Min. Bandwidth
+
+--Todo
+
+### Max. Bandwidth
+
+--Todo
+
+### Max. Resolution general decoder
+
+--Todo
+
+### Max. Resolution secure decoder
+
+--Todo
+
+### Stream selection
+
+Allows you to set how and how many streams (video/audio) are sent to Kodi.
+
+- Auto<br>
+ISA will automatically select the best video/audio streams with best bandwidth/resolution to send to Kodi.
+
+- Manual video<br>
+ISA will automatically select ONLY the best audio streams with best bandwidth/resolution to send to Kodi.
+The video stream must be selected manually, every time, in the Kodi video settings of the played video.
+Then, all available resolutions and bandwidths will be displayed in the video stream list.
+
+- Manual<br>
+ISA will not automatically select any flow.
+All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
+**!!! WARNING !!!**<br>
+**Due to Kodi limitations, using this option may result in a lack of streams, which will result, for example, in a lack of languages available in the videos.**
+
+### Media
+
+--Todo
+
+### Override HDCP status
+
+--Todo
+
+### Ignore Display Resolution
+
+--Todo
+
+### Decrypter path
+
+--Todo
