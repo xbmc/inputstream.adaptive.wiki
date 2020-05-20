@@ -7,6 +7,7 @@
 
 **Developer Documentation**
 - [[Integration]]
+- [[Misc documentations]]
 - [[.strm support|Playing multi bitrate stream from a .strm file]]
 - [[How to provide custom manifest and license]]
 
