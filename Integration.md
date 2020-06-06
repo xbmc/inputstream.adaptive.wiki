@@ -95,7 +95,10 @@ ___
 
 Can be used to force a max bandwidth.
 
-This property override the user setting Max bandwidth, but only when the user setting Max bandwidth is greater than this forced value.
+This property override the user setting Max bandwidth.
+
+But in the cases where the user setting Max bandwidth is set,
+ISA will use the smallest value among: user setting Max bandwidth and `inputstream.adaptive.max_bandwidth` property.
 ___
 `listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')`
 
