@@ -1,38 +1,39 @@
-### Min. Bandwidth
+## Min. Bandwidth
 
 --Todo
 
-### Max. Bandwidth
+## Max. Bandwidth
 
 --Todo
 
-### Max. Resolution general decoder
+## Max. Resolution general decoder
 
 --Todo
 
-### Max. Resolution secure decoder
+## Max. Resolution secure decoder
 
 --Todo
 
-### Stream selection
+## Stream selection
+ISA has the ability to automatically choose which streams _representations_ to send to Kodi.
+We are talking about streams _representations_, contained for example inside a DASH manifest.
 
-Allows you to set how and how many streams (video/audio) are sent to Kodi.
 
-- Auto<br>
-ISA will automatically select the best video/audio streams with best bandwidth/resolution to send to Kodi.
+### Auto
+ISA automatically selects the best video/audio representations to send to Kodi (with possible variations related to other settings like bandwidth settings).
 
-- Manual video<br>
+### Manual video
 ISA will automatically select ONLY the best audio streams with best bandwidth/resolution to send to Kodi.
 The video stream must be selected manually, every time, in the Kodi video settings of the played video.
 Then, all available resolutions and bandwidths will be displayed in the video stream list.
 
-- Manual<br>
-ISA will not automatically select any streams. The video stream must be selected manually, every time, in the Kodi video settings of the played video.
-All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
-**!!! WARNING - Using this mode may cause side effects !!!**<br>
-**- Due to Kodi limitations, using this option may result in a lack of streams and therefore lack of languages available in the videos.**<br>
-**- It may cause difficulties to distinguish the audio tracks in the window of audio selection.**<br>
-**- It may cause problems with Kodi audio pre-selection.**
+### Manual
+ISA will not automatically select any streams. The video stream must be selected manually, every time, in the Kodi video settings of the played video. All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
+
+> **NOTE:** Using this mode may cause side effects in your add-on.
+> Due to Kodi stream limitations (32 in Kodi v18, 256 in Kodi v19) some (video/audio/subtitle) streams may be discarded
+> It may cause difficulties to distinguish the audio tracks in the window of audio selection
+> It may cause problems with Kodi audio pre-selection.
 
 ### Media
 
