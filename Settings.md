@@ -35,23 +35,23 @@ ISA will not automatically select any streams. The video stream must be selected
 > It may cause difficulties to distinguish the audio tracks in the window of audio selection
 > It may cause problems with Kodi audio pre-selection.
 
-### Media
+## Media
 
 --Todo
 
-### Override HDCP status
+## Override HDCP status
 
 When enabled override the HDCP version to be used for the video streams.
 Refer to the _video add-on_ to use to know if/when enable it.
 
-(devopment side note: when HDCP version is provided to each stream representations in the manifests this should be disabled)
+(development side note: when HDCP version is provided to each stream representations in the manifests this should be disabled)
 
-### Ignore Display Resolution
+## Ignore Display Resolution
 
 By default ISA auto-select the video stream with the same resolution of the Kodi display resolution.
 When enabled ignore this behaviour and will be selected the maximum stream resolution.
 Can be useful when you need to play a video with higher resolution than Kodi display resolution.
 
-### Decrypter path
+## Decrypter path
 
 The path where the DRM libraries are contained (e.g. Widevine)
