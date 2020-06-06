@@ -1,9 +1,9 @@
-To play multi bitrate streams from a python addon you will provide a few listItem properties in order to tell kodi:
-- that inputstream.adaptive should be selected for demuxing the stream
-- if the stream is DRM protected, how to handle the decryption
+To play multi bitrate streams from a python add-on you need to set a few ListItem properties in order to tell Kodi
+- that **inputstream.adaptive** should be selected for demuxing the stream
+- how to handle the decryption (if the stream is DRM protected)
 
-## Examples
-### Kodi 18.x
+# Examples
+## Kodi 18.x
 ```python
 listitem = xbmcgui.ListItem(path=mpdURL)
 
@@ -18,23 +18,24 @@ listitem.setProperty('inputstream.adaptive.license_key', licURL)
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
-## Properties
+# Properties
 
-### inputstreamaddon / inputstream
-For Kodi 18.x: `listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')`
+## inputstreamaddon / inputstream (mandatory)
+This property must be set to tell kodi to use **inputstream.adaptive** add-on to handle the stream
 
-For Kodi >= 19.x: `listitem.setProperty('inputstream', 'inputstream.adaptive')`
+For Kodi 18.x:
+```python
+listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
+```
 
-[mandatory]
+For Kodi >= 19.x:
+```python
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+```
 
-This property must be set to tell kodi to use inputstream.adaptive addon to handle the stream
 
 
-### inputstream.adaptive.manifest_type
-`listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')`
-
-[mandatory]  
-
+## inputstream.adaptive.manifest_type (mandatory)
 Specify the manifest type of the media stream.
 
 Possible values are:
@@ -42,23 +43,28 @@ Possible values are:
 - **ism** (SmoothStreamingMedia)
 - **hls** (HTTP Live Streaming)
 
-_Note:_ for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
+```python
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+```
+
+> **NOTE:** for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
 For HLS only unencrypted and AES-128 encrypted media is supported, SAMPLE-AES not.
 
-### inputstream.adaptive.license_type
-`listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')`
-
+## inputstream.adaptive.license_type
 [mandatory for DRM encrypted media]  
 
 Specify which DRM system should be used, possible values are **com.widevine.alpha** and **com.microsoft.playready**
 
-_Note:_ the wvdecrypter DRM interface part of this addon supports **com.microsoft.playready** only on Android devices.  
+```python
+listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+```
+
+> **NOTE:** the wvdecrypter DRM interface part of this addon supports **com.microsoft.playready** only on Android devices.  
 **com.widevine.alpha** requires libwidevine decryption library on all operating systems except Android
 
-### inputstream.adaptive.license_key
-`listitem.setProperty('inputstream.adaptive.license_key', licURL)`
-
+## inputstream.adaptive.license_key
 [mandatory for DRM encrypted media]  
+
 
 Specify the license_key for DRM decryption. This varies between the different DRM schemes:
 - com.widevine.alpha  
@@ -71,40 +77,58 @@ inputstream.adaptive searches for the key **[licensetoken]** and handles the val
 
 - HLS / AES-128 with key URL in playlist
 
-### inputstream.adaptive.stream_headers
-`listitem.setProperty('inputstream.adaptive.stream_headers', 'User-Agent=the_user_agent&Cookie=the_cookies')`
+```python
+listitem.setProperty('inputstream.adaptive.license_key', licURL)
+```
 
+
+## inputstream.adaptive.stream_headers
 Can be used to specify the headers which will be used for manifest and stream download.
 
-### inputstream.adaptive.server_certificate
-`listitem.setProperty('inputstream.adaptive.server_certificate', 'certificate_data')`
+```python
+listitem.setProperty('inputstream.adaptive.stream_headers', 'User-Agent=the_user_agent&Cookie=the_cookies')
+```
 
+
+## inputstream.adaptive.server_certificate
 Can be used to supply the server certificate. Should be encoded as Base64.
 
-### inputstream.adaptive.license_flags
-`listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')`
+```python
+listitem.setProperty('inputstream.adaptive.server_certificate', 'certificate_data')
+```
 
+
+## inputstream.adaptive.license_flags
 Can be used to force some behaviours.
 
 Possible values are:
 - `'persistent_storage'`: To force the server certificate
 - `'force_secure_decoder'`: To force secure decoder
 
-### inputstream.adaptive.media_renewal_url
-`listitem.setProperty('inputstream.adaptive.media_renewal_url', 'your_plugin_endpoint_url')`
+```python
+listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')
+```
+
+
+## inputstream.adaptive.media_renewal_url
+**//Description to do//**
 
 Example plugin endpoint url: `plugin://[your plugin id]?action=renew`
 
+```python
+listitem.setProperty('inputstream.adaptive.media_renewal_url', 'your_plugin_endpoint_url')
+```
+
+
+## inputstream.adaptive.media_renewal_time
 **//Description to do//**
 
-### inputstream.adaptive.media_renewal_time
-`listitem.setProperty('inputstream.adaptive.media_renewal_time', 'seconds')`
+```python
+listitem.setProperty('inputstream.adaptive.media_renewal_time', 'seconds')
+```
 
-**//Description to do//**
 
-### inputstream.adaptive.max_bandwidth
-`listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')`
-
+## inputstream.adaptive.max_bandwidth
 Can be used to force a max bandwidth.
 
 This property override the user setting Max bandwidth.
@@ -112,18 +136,28 @@ This property override the user setting Max bandwidth.
 But in the cases where the user setting Max bandwidth is set,
 ISA will use the smallest value among: user setting Max bandwidth and `inputstream.adaptive.max_bandwidth` property.
 
-### inputstream.adaptive.play_timeshift_buffer
-`listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')`
+```python
+listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
+```
+
+
+## inputstream.adaptive.play_timeshift_buffer
+**//Description to do//**
 
 Possible values are: `'true'` or `'false'`
 
-**//Description to do//**
+```python
+listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
+```
 
-### inputstream.adaptive.manifest_update_parameter
-`listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')`
+
+## inputstream.adaptive.manifest_update_parameter
+**//Description to do//**
 
 Possible values are:
 - `'full'`: //Description to do//
 - As encoded url parameters
 
-**//Description to do//**
+```python
+listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
+```
