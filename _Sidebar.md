@@ -1,9 +1,5 @@
 **User Documentation**
 - [[Settings]]
-- [[Bandwidth]]
-- [[DRM]]
-- [[Quality]]
-- [[Troubleshooting]]
 
 **Developer Documentation**
 - [[Integration]]
