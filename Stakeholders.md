@@ -4,6 +4,7 @@ As a user you can have an impact by providing feedback, testing releases and hel
 
 ## Add-ons
 Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
+- [Adult Swim](https://github.com/learningit) -- @learningit
 - [Amazon Prime](https://github.com/Sandmann79/xbmc/tree/master/plugin.video.amazon) -- @Sandmann79
 - [Catch up TV and More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore)
 - [CBC TV](https://github.com/micahg/plugin.video.cbc) -- @micahg
