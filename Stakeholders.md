@@ -9,6 +9,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Catch up TV and More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore)
 - [CBC TV](https://github.com/micahg/plugin.video.cbc) -- @micahg
 - [Charge! TV Live](https://github.com/learningit) -- @learningit
+- [Comet TV Live](https://github.com/learningit) -- @learningit
 - [C More](https://github.com/emilsvennesson/kodi-cmore) -- @emilsvennesson
 - [DAZN](https://github.com/herrnst/plugin.video.dazn) -- @herrnst
 - [Disney+](https://forum.kodi.tv/showthread.php?tid=353316) -- SlyGuy
