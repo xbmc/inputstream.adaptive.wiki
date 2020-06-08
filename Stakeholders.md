@@ -18,12 +18,15 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Japanese Animated Film Classics](https://github.com/FraserChapman/plugin.video.jafc) -- @FraserChapman
 - [Mediacorp Singapore](https://github.com/learningit) -- @learningit
 - [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- @CastagnaIT
+- [NHK Live](https://github.com/learningit) -- @learningit
 - [Pluto.TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) -- @Lunatixz
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect) -- @basrieter
 - [Rooster Teeth](https://github.com/skipmodea1/plugin.video.roosterteeth) -- @skipmodea1
 - [RTP Play](https://github.com/enen92/plugin.video.rtpplay) -- @enen92
 - [Sling.TV](https://github.com/Lunatixz/plugin.video.slingtv) -- @Lunatixz
+- [Smithsonian Channel](https://github.com/learningit) -- @learningit
 - [Steam Community](https://github.com/MrKrabat/plugin.video.steamcommunity) -- @MrKrabat
+- [STIRR](https://github.com/learningit) -- @learningit
 - [Twitch](https://github.com/MrSprigster/Twitch-on-Kodi) -- @anxdpanic
 - [US TV Now](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.ustvnow) -- @Lunatixz
 - [Viaplay](https://github.com/emilsvennesson/kodi-viaplay) -- @emilsvennesson
@@ -32,6 +35,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- @michaelarnauts
 - [Waipu](https://github.com/flubshi/pvr.waipu) -- @flubshi
 - [Wakanim.tv](https://github.com/MrKrabat/plugin.video.wakanim) -- @MrKrabat
+- [Wall Street Journal Live](https://github.com/learningit) -- @learningit
 - [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 - [ZAPPN TV](https://github.com/fayer3/plugin.video.zappntv) -- fayer3
