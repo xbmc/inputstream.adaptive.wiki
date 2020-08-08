@@ -1,0 +1,1 @@
+"url_certificate":"https:\/\/widevine-vod.clarovideo.net\/licenser\/getcertificate","licenser_timeout":"30000","apa_key":"531eed34tvfy7b73a818a234-colombia",
