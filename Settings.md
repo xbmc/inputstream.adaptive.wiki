@@ -72,8 +72,8 @@ Refer to the _video add-on_ to use to know if/when enable it.
 
 ## Ignore Display Resolution
 
-By default ISA auto-select the video stream with the same resolution of the Kodi display resolution.
-When enabled ignore this behaviour and will be selected the maximum stream resolution.
+By default ISA auto-select the best video stream resolution matching to your video player display resolution.
+When you enable this setting, will be always selected the maximum stream resolution.
 Can be useful when you need to play a video with higher resolution than Kodi display resolution.
 
 ## Decrypter path
