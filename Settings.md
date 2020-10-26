@@ -8,11 +8,35 @@
 
 ## Max. Resolution general decoder
 
---Todo
+Allow to set a limit for the video stream resolution **for video content that does NOT require secure decoding (DRM) only**.
+
+### Max
+
+ISA will select the best video stream resolution matching to your video player display,
+therefore if your display resolution is 720p, you will not be able to watch 1080p videos.
+
+This setting can be affected by `Ignore Display Resolution` setting.
+
+### 720p / 1080p / etc.
+
+ISA will limit the max video stream resolution to the set resolution,
+therefore if you set at 720p and your display resolution is at 1080p, you will not be able to watch 1080p videos.
 
 ## Max. Resolution secure decoder
 
---Todo
+Allow to set a limit for the video stream resolution **for video content that require secure decoding (DRM) only**.
+
+### Max
+
+ISA will select the best video stream resolution matching to your video player display,
+therefore if your display resolution is 720p, you will not be able to watch 1080p videos.
+
+This setting can be affected by `Ignore Display Resolution` setting.
+
+### 720p / 1080p / etc.
+
+ISA will limit the max video stream resolution to the set resolution,
+therefore if you set at 720p and your display resolution is at 1080p, you will not be able to watch 1080p videos.
 
 ## Stream selection
 ISA has the ability to automatically choose which streams _representations_ to send to Kodi.
