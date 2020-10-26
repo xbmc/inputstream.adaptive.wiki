@@ -19,15 +19,15 @@ ISA has the ability to automatically choose which streams _representations_ to s
 We are talking about streams _representations_, contained for example inside a DASH manifest.
 
 
-### Auto
+### Automatically select streams
 ISA automatically selects the best video/audio representations to send to Kodi (with possible variations related to other settings like bandwidth settings).
 
-### Manual video
+### Manually select video stream
 ISA will automatically select ONLY the best audio streams with best bandwidth/resolution to send to Kodi.
 The video stream must be selected manually, every time, in the Kodi video settings of the played video.
 Then, all available resolutions and bandwidths will be displayed in the video stream list.
 
-### Manual
+### Manually select all streams
 ISA will not automatically select any streams. The video stream must be selected manually, every time, in the Kodi video settings of the played video. All audio/video streams of each bandwidth/resolution will be sent to Kodi.<br>
 
 > **NOTE:** Using this mode may cause side effects in your add-on.
