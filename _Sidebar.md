@@ -12,3 +12,4 @@
 - [[Test plan]]
 - [[Test results]]
 - [[Translations]]
+- [[Debugging]]
