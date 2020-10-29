@@ -1,4 +1,4 @@
-# Debugging Inputstream Adaptive on Linux
+## Debugging Inputstream Adaptive on Linux
 
-## Installing Visual Studio Code
+### Installing Visual Studio Code
 https://code.visualstudio.com/docs/cpp/config-linux
