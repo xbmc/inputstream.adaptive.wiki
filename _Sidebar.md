@@ -7,9 +7,9 @@
 - [[How to provide custom manifest and license]]
 
 **Development**
+- [[Debugging]]
 - [[How to build]]
 - [[Stakeholders]]
 - [[Test plan]]
 - [[Test results]]
 - [[Translations]]
-- [[Debugging]]
