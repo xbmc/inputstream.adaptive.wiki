@@ -20,6 +20,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [Netflix](https://github.com/CastagnaIT/plugin.video.netflix) -- @CastagnaIT
 - [NHK Live](https://github.com/learningit) -- @learningit
 - [Pluto.TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) -- @Lunatixz
+- [Red Bull TV](https://github.com/add-ons/plugin.video.redbull.tv) -- @piejanssens
 - [Retrospect](https://github.com/retrospect-addon/plugin.video.retrospect) -- @basrieter
 - [Rooster Teeth](https://github.com/skipmodea1/plugin.video.roosterteeth) -- @skipmodea1
 - [RTP Play](https://github.com/enen92/plugin.video.rtpplay) -- @enen92
@@ -31,12 +32,12 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 - [US TV Now](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.ustvnow) -- @Lunatixz
 - [Viaplay](https://github.com/emilsvennesson/kodi-viaplay) -- @emilsvennesson
 - [Video Mediaset Play](https://github.com/phate89/Mediaset-Play-plugin.video.videomediaset) -- @phate89
-- [VRT NU](https://github.com/pietje666/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
-- [VTM GO](https://github.com/michaelarnauts/plugin.video.vtm.go) -- @michaelarnauts
+- [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) -- @mediaminister, @dagwieers
+- [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- @michaelarnauts
 - [Waipu](https://github.com/flubshi/pvr.waipu) -- @flubshi
 - [Wakanim.tv](https://github.com/MrKrabat/plugin.video.wakanim) -- @MrKrabat
 - [Wall Street Journal Live](https://github.com/learningit) -- @learningit
-- [Yelo](https://github.com/shycoderX/repo-plugins/tree/leia/plugin.video.yelo) -- @shycoderX
+- [Yelo](https://github.com/add-ons/plugin.video.yelo) -- @shycoderX
 - [YouTube](https://github.com/jdf76/plugin.video.youtube) -- @anxdpanic
 - [ZAPPN TV](https://github.com/fayer3/plugin.video.zappntv) -- fayer3
 - [Zattoo](https://github.com/rbuehlma/pvr.zattoo) -- @rbuehlma
