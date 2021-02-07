@@ -58,7 +58,7 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |Gentoo                      |@candrews        |v2.6.6   |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
 |LibreELEC v9.2              |@MillhouseVH @CvH|v2.4.6   |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |OSMC                        |@samnazarko      |v2.4.5   |
-|Ubuntu 16.04 LTS (Bionic)   |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu 16.04 LTS (Xenial)   |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 |Ubuntu 18.04 LTS (Bionic)   |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 |Ubuntu 20.04 LTS (Focal)    |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 |Ubuntu 20.10 (Groovy)       |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
