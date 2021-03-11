@@ -25,6 +25,20 @@ cmake -T host=x64 -DADDONS_TO_BUILD=inputstream.adaptive -DCMAKE_BUILD_TYPE=Debu
 </pre>
 7) Run the build: `cmake --build . --config Debug --target inputstream.adaptive`
 
+<details>
+<summary><b>How to resolve the `expat` build `syntax error` errors</b><sup> [click to expand]</sup></summary>
+<p>
+
+If you find many errors in the building of expat dependency, you are most likely using VisualStudio in a language other than English, or with more languages installed.
+
+Unfortunately, the use of several languages leads to the localisation of CMake output, this cause the failing of `check_c_compiler_flag` in expat/ConfigureChecks.cmake, that is the main cause of broken build.
+
+One way to solve the problem is uninstall all language packs of Visual Studio and install/keep only the English language pack.
+After this you can build with success.
+
+</p>
+</details>
+
 ## Build on raspbian for raspberry pi
 
 These instructions are to compile inputstream.adaptive for Leia (kodi 18). By selecting the Matrix branch this should work also for kodi 19.
