@@ -1,6 +1,6 @@
 Report here your test results for upcoming release candidates.
 
-## Version 2.6.15 (0a07161) for Kodi v19 (Matrix)
+## Version 2.6.15 (b437272) for Kodi v19 (Matrix)
 **Download:** [Most platforms](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Finputstream.adaptive/detail/PR-683/1/artifacts)
 
 |Platform                  |Add-on                                       |Users               |Remarks                        
