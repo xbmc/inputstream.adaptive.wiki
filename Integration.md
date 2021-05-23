@@ -112,6 +112,7 @@ listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')
 
 ## inputstream.adaptive.media_renewal_url
 **//Description to do//**
+**//Removed in 2.6.16//**
 
 Example plugin endpoint url: `plugin://[your plugin id]?action=renew`
 
@@ -122,6 +123,7 @@ listitem.setProperty('inputstream.adaptive.media_renewal_url', 'your_plugin_endp
 
 ## inputstream.adaptive.media_renewal_time
 **//Description to do//**
+**//Removed in 2.6.16//**
 
 ```python
 listitem.setProperty('inputstream.adaptive.media_renewal_time', 'seconds')
