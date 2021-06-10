@@ -46,28 +46,29 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 > **NOTE:** In case you have more add-ons to add, let us know.
 
 ## Platforms
-|Distribution                |Contact          |Release  |Packages
-|----------------------------|-----------------|---------|----------------
-|**Kodi Leia (macOS, Win)**  |@peak3d          |v2.4.7   |[Link](https://mirrors.kodi.tv/addons/leia/)
-|**Kodi Matrix (macOS, Win)**|@peak3d          |v2.6.16  |[Link](https://mirrors.kodi.tv/addons/matrix/)
-|Android TV (Play store)|androidsupport@kodi.tv|v2.6.16  |[Link](https://play.google.com/store/apps/details?id=org.xbmc.kodi&hl=en)
-|Arch Linux                  |@BlackIkeEagle   |v2.6.16  |[Link](https://www.archlinux.org/packages/community/x86_64/kodi-addon-inputstream-adaptive/)
-|CoreELEC v9.2               |@HiassofT        |v2.4.7   |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
-|CoreELEC v19                |@HiassofT        |v2.6.16  |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-19/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
-|Debian Buster           |@marillat @basilgello|v2.4.7   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
-|Fedora 33     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
-|Fedora 34     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
-|Fedora 35     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
-|Gentoo                      |@candrews        |v2.6.16  |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
-|LibreELEC v9.2              |@MillhouseVH @CvH|v2.4.7   |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
-|LibreELEC v10.0             |@MillhouseVH @CvH|v2.6.16  |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
-|OSMC                        |@samnazarko      |v2.4.5   |
-|Raspbian                    |                 |v2.6.7   |[Link](http://archive.raspbian.org/raspbian/pool/main/k/kodi-inputstream-adaptive/)
-|Ubuntu 16.04 LTS (Xenial)   |@peak3d          |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
-|Ubuntu 18.04 LTS (Bionic)   |@peak3d          |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
-|Ubuntu 20.04 LTS (Focal)    |@peak3d          |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
-|Ubuntu 20.10 (Groovy)       |@peak3d          |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
-|Ubuntu 21.04 (Hirsute)      |@peak3d          |v2.6.15  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Distribution                |Contact              |Release  |Packages
+|----------------------------|---------------------|---------|----------------
+|**Kodi Leia (macOS, Win)**  |@peak3d              |v2.4.7   |[Link](https://mirrors.kodi.tv/addons/leia/)
+|**Kodi Matrix (macOS, Win)**|@peak3d              |v2.6.16  |[Link](https://mirrors.kodi.tv/addons/matrix/)
+|Android TV (Play store)    |androidsupport@kodi.tv|v2.6.16  |[Link](https://play.google.com/store/apps/details?id=org.xbmc.kodi&hl=en)
+|Arch Linux                  |@BlackIkeEagle       |v2.6.16  |[Link](https://www.archlinux.org/packages/community/x86_64/kodi-addon-inputstream-adaptive/)
+|CoreELEC v9.2               |@HiassofT            |v2.4.7   |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|CoreELEC v19                |@HiassofT            |v2.6.16  |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-19/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|Debian stable (Buster)      |@marillat @basilgello|v2.4.7   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
+|Debian unstable (Sid)       |@marillat @basilgello|v2.6.16   |[Link](https://www.deb-multimedia.org/dists/unstable/main/binary-amd64/package/kodi-inputstream-adaptive)
+|Fedora 33         |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Fedora 34         |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Fedora 35         |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Gentoo                      |@candrews            |v2.6.16  |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
+|LibreELEC v9.2              |@MillhouseVH @CvH    |v2.4.7   |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|LibreELEC v10.0             |@MillhouseVH @CvH    |v2.6.16  |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
+|OSMC                        |@samnazarko          |v2.4.5   |
+|Raspbian                    |                     |v2.6.7   |[Link](http://archive.raspbian.org/raspbian/pool/main/k/kodi-inputstream-adaptive/)
+|Ubuntu 16.04 LTS (Xenial)   |@peak3d              |v2.4.6   |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu 18.04 LTS (Bionic)   |@peak3d              |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu 20.04 LTS (Focal)    |@peak3d              |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu 20.10 (Groovy)       |@peak3d              |v2.6.16  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
+|Ubuntu 21.04 (Hirsute)      |@peak3d              |v2.6.15  |[Link](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages?field.name_filter=kodi-inputstream-adaptive)
 
 
 > **NOTE:** Please update the above matrix when it appears outdated.
