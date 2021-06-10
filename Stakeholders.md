@@ -56,6 +56,8 @@ Here is a list of known Kodi add-ons that rely on **inputstream.adaptive**.
 |CoreELEC v19                |@HiassofT        |v2.6.16  |[Link](https://github.com/CoreELEC/CoreELEC/blob/coreelec-19/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |Debian Buster               |@marillat        |v2.4.7   |[Link](https://www.deb-multimedia.org/dists/stable/main/binary-amd64/package/kodi-inputstream-adaptive)
 |Fedora 33     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Fedora 34     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
+|Fedora 35     |@dcrdev @mooninite @melmorabity|v2.6.16  |[Link](http://koji.rpmfusion.org/koji/packageinfo?packageID=508)
 |Gentoo                      |@candrews        |v2.6.16  |[Link](https://packages.gentoo.org/packages/media-plugins/kodi-inputstream-adaptive)
 |LibreELEC v9.2              |@MillhouseVH @CvH|v2.4.7   |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/libreelec-9.2/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
 |LibreELEC v10.0             |@MillhouseVH @CvH|v2.6.16  |[Link](https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/mediacenter/kodi-binary-addons/inputstream.adaptive/package.mk)
