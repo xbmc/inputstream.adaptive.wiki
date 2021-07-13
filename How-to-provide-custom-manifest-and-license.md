@@ -61,6 +61,11 @@ try:  # Python 3
 except ImportError:  # Python 2
     from SocketServer import TCPServer
 
+try:  # Python 3
+    from urllib.parse import unquote
+except ImportError:  # Python 2
+    from urllib import unquote
+
 
 class SimpleHTTPRequestHandler(BaseHTTPRequestHandler):
 
@@ -73,6 +78,11 @@ class SimpleHTTPRequestHandler(BaseHTTPRequestHandler):
             self.end_headers()
             return
         try:
+            # To obtain the DRM Challenge and the DRM Session ID data to make a licensed manifest request,
+            # you must set the ISA property: inputstream.adaptive.pre_init_data, see Integration Wiki page
+            #  challenge_base64 = unquote(self.headers['challengeB64'])
+            #  sid = self.headers['sessionId']
+
             # Call your method to do the magic to generate DASH manifest data
             manifest_data = b'my manifest data'
             self.send_response(200)
