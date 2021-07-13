@@ -163,3 +163,20 @@ Possible values are:
 ```python
 listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ```
+
+## inputstream.adaptive.pre_init_data
+Some VOD services may need to make _licensed manifest requests_.
+Compared to the usual Manifest requests, this one requires some DRM data to be attached,
+as the DRM Challenge and the DRM Session ID.
+
+To obtain this data, a PSSH and KID data must be provided with this property, where both values must be encoded as Base 64.
+
+```python
+listitem.setProperty('inputstream.adaptive.pre_init_data', 'PSSH encoded base 64|KID encoded base 64')
+```
+
+This allow ISA to "pre-initialize" the DRM and when will make the manifest request, will provide this data in the HTTP headers:
+- `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
+- `sessionId` - The Session ID value in clear.
+
+You can intercept the request (and then these headers) by implementing a proxy server for ISA callbacks, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)
