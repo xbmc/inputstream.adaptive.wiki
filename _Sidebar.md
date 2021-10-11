@@ -6,6 +6,7 @@
 - [[.strm support|Playing multi bitrate stream from a .strm file]]
 - [[How to provide custom manifest and license]]
 - [[How to test MPD files]]
+- [[Support for subtitle formats]]
 
 **Development**
 - [[Debugging]]
