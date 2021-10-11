@@ -1,1 +1,0 @@
-You can tell kodi to select inputstream.adaptive for playing your multi-bitrate streams by using kodi-specific properties in a .strm file (M3U playlist).
