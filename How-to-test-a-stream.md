@@ -1,0 +1,18 @@
+You can tell kodi to select inputstream.adaptive for playing your multi-bitrate streams by using kodi-specific properties in a `.strm` file (M3U playlist)
+(https://kodi.wiki/view/Internet_video_and_audio_streams). This can be useful for example to check whether the stream is executed correctly without the use of add-ons.
+
+Basically you have to create a text file with `.strm` extension,
+each property is added with the prefix `#KODIPROP:` before the link, which content should look like this:
+
+```
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+http://the/url/to/file.mpd
+```
+
+All ISA properties are listed on [[Integration]] page.
+
+
+Another way to test streams like MPD, is use some online players such as:
+http://players.akamai.com/players/dashjs
