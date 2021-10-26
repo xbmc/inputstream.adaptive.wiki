@@ -15,4 +15,5 @@ All ISA properties are listed on [[Integration]] page.
 
 
 Another way to test streams like MPD, is use some online players such as:
+https://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html
 http://players.akamai.com/players/dashjs
