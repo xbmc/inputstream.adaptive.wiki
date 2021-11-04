@@ -18,8 +18,3 @@
 
 ### How to install
 inputstream.adaptive is an official kodi binary addon and therefore either already installed or available from kodi binary repo repository (linux). Pls. refer to kodi sources about how to install kodi binary addons if its not in your installation.
-
-### Developer corner
-* Technical overview (tbd)
-* [[Integration]]
-* [[Playing multi bitrate stream from a .strm file]]
