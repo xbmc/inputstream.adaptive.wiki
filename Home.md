@@ -4,7 +4,7 @@
 
 # Welcome to the inputstream.adaptive wiki!
 
-**inputstream.adaptive** is a binary kodi addon wich acts as a demuxer for segmented, multi-bitrate internet streams.
+**inputstream.adaptive** is a binary Kodi addon wich acts as a demuxer for segmented, multi-bitrate internet streams.
 
 ### Supported formats (VOD + LIVE):
 * MPEG Dash manifest (.mpd)
@@ -14,7 +14,7 @@
 ### Supported DRM:
 * Microsoft PlayReady (Android only)
 * Google Widevine (Android over MediaDRM API, other platforms over libssd_wv wrapper
-* AES-128 native decryption for encrypted HLS streams.
+* AES-128 native decryption for encrypted HLS streams
 
 ### How to install
-inputstream.adaptive is an official kodi binary addon and therefore either already installed or available from kodi binary repo repository (linux). Pls. refer to kodi sources about how to install kodi binary addons if its not in your installation.
+inputstream.adaptive is an official Kodi binary addon and therefore either already installed or available from Kodi binary repo repository (linux). Please refer to Kodi sources about how to install Kodi binary addons if its not in your installation.
