@@ -27,5 +27,6 @@ Another way to test streams, is to use some online players such as:
 - https://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html
 - http://players.akamai.com/players/dashjs
 - https://hls-js.netlify.app/demo/
+- http://ampdemo.azureedge.net/ams_samplestreams.html
 
 some of them may include sample streams
