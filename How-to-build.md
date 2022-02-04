@@ -1,18 +1,18 @@
 ## Build on Windows (64 bit)
 
-Prerequisites:
+### Prerequisites
 
 - Install [CMake](http://www.cmake.org/)
 - Install [Git for Windows](https://git-for-windows.github.io/)
 - Install [Visual Studio](https://visualstudio.microsoft.com/downloads/) (Optional)
 
-Compile:
+### Compile
 
 1) Make a new folder (e.g. C:\PROJECTS\)
 2) On the new folder, open the context menu and select `Git Bash Here` (or use CMD terminal, PowerShell)
 3) In the terminal window:<br/>
 Clone the Kodi master branch `git clone --branch master https://github.com/xbmc/xbmc.git`<br/>
-Clone the ISA master branch `git clone --branch master https://github.com/peak3d/inputstream.adaptive.git`<br/>
+Clone the ISA master branch `git clone --branch master https://github.com/xbmc/inputstream.adaptive.git`<br/>
 (Change the branch names with the preferred branch)
 4) Create the build folder `mkdir inputstream.adaptive/build/`
 5) Open the build folder `cd inputstream.adaptive/build/`
@@ -43,11 +43,11 @@ After this you can build with success.
 
 These instructions are to compile inputstream.adaptive for Leia (kodi 18). By selecting the Matrix branch this should work also for kodi 19.
 
-Prerequisites:
+### Prerequisites
 
 - install tools: sudo apt install autoconf bison build-essential curl default-jdk gawk git gperf libcurl4-openssl-dev zlib1g-dev cmake zip
 
-Compile:
+### Compile
 
 1) Make a new <folder> (e.g. inputstream.adaptive): `mkdir <folder>`
 2) `cd <folder>`
@@ -63,3 +63,27 @@ Compile:
 12) `zip -r /tmp/inputstream.adaptive.zip inputstream.adaptive`
 
 There is now a zip inputstream.adaptive.zip in the /tmp folder which can be installed as addon on a raspberry pi (at least on LibreElec). The pi3 and pi4 can use this one zip.
+
+## Build on Linux
+*** TODO update this guide ***
+
+### Prerequisites
+
+- Install [Visual Studio Code](https://code.visualstudio.com/download)
+- Install the [C++ extension for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools):
+  - launch VS Code Quick Open (Ctrl+P)
+  - paste `ext install ms-vscode.cpptools`
+  - press Enter
+- Ensure GCC is installed
+
+### Compile
+
+```
+git clone -b Leia https://github.com/xbmc/xbmc.git
+cd && git clone -b Leia https://github.com/peak3d/inputstream.adaptive
+cd ~/inputstream.adaptive && mkdir build && cd build
+
+cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=~/.kodi/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons
+make -j$(getconf _NPROCESSORS_ONLN)
+```
+
