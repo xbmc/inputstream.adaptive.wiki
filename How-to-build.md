@@ -54,7 +54,7 @@ Compile:
 3) `git clone https://github.com/raspberrypi/tools --depth=1`
 4) `git clone https://github.com/raspberrypi/firmware --depth=1`
 5) `git clone -b Leia https://github.com/xbmc/xbmc.git`
-6) `git clone -b Leia https://github.com/peak3d/inputstream.adaptive`
+6) `git clone -b Leia https://github.com/xbmc/inputstream.adaptive`
 7) `cd inputstream.adaptive`
 8) `mkdir build && cd build`
 9) `cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons`
