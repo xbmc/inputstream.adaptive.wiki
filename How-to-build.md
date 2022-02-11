@@ -80,7 +80,7 @@ There is now a zip inputstream.adaptive.zip in the /tmp folder which can be inst
 
 ```
 git clone -b Leia https://github.com/xbmc/xbmc.git
-cd && git clone -b Leia https://github.com/peak3d/inputstream.adaptive
+cd && git clone -b Leia https://github.com/xbmc/inputstream.adaptive
 cd ~/inputstream.adaptive && mkdir build && cd build
 
 cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=~/.kodi/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons
