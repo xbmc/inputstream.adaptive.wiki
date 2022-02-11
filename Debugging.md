@@ -12,4 +12,4 @@ NOTICE: The Widevine library does not allow debugging DRM streaming videos, this
 Therefore if you need to debug a DRM stream it will not be possible, the only solution is to search for a similar non-DRM video stream and debug with it.
 On [[How to test a stream]] page you can find some links that provide some non-DRM streams to be used for testing purpose.
 
-NOTE: The tree files list in Visual Studio are referred to the platform used, therefore for example you cannot see in the tree files list the files for android build (e.g. wvdecrypter_android.cpp). If you need to show all files open ISAdaptive from Visual Studio as folder (then without load the `.sln`), the only side effect you will not have IntelliSense enabled for C++17 or higher.
+NOTE: The tree files list in Visual Studio are referred to the platform used, therefore for example you cannot see in the tree files list the files for android build (e.g. wvdecrypter_android.cpp). If you need to show all files open ISAdaptive from Visual Studio as folder (then without load the `.sln`), with a side effect you will not have IntelliSense enabled for C++17 or higher.
