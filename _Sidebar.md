@@ -8,7 +8,7 @@
 - [[Support for subtitle formats]]
 
 **Development**
-- [[Debugging]]
+- [[Debugging and run tests]]
 - [[How to build]]
 - [[Stakeholders]]
 - [[Test plan]]
