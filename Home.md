@@ -11,6 +11,8 @@
 * Microsoft PlayReady (Android only)
 
 ### Supported streaming protocols (VOD and LIVE contents)
+The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
+
 * MPEG-DASH `.mpd`
 * HLS `.m3u8` (currently limited to multi-bitrate playlists only)
 * Microsoft Smooth Streaming `.ism`
