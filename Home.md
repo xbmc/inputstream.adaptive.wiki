@@ -20,7 +20,7 @@
 * HLS: AES-128
 * Microsoft Smooth Streaming: AES-128
 
-***note 1:** _CBCS mode is implemented on Kodi 20 and above, this support is currently not stable therefore on some systems you may experience Kodi crashes._
+***note 1:** _CBCS mode is implemented on Kodi 20 and above, this support is currently not stable therefore on some systems you may experience Kodi crashes (ref. [#883](https://github.com/xbmc/inputstream.adaptive/pull/883))._
 
 ### How to install
 inputstream.adaptive is an official Kodi binary add-on and therefore either already installed or available from Kodi repository under _VideoPlayer InputStream_ category.
