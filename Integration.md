@@ -94,6 +94,7 @@ You can use this field to make an HTTP post request with data. Optionally this f
 After that you can add also other optional data as:
 * [empty/b/B]`{SID}` placeholder to transport the DRM Session ID
 * [empty/H]`{KID}` placeholder to transport the DRM Key ID
+* [b/B]`{PSSH}` placeholder to transport the initial PSSH (Android only)
 
 Only 1 prefix parameter allowed, summary:<br/>
 `R`/`empty` - (empty intended as without parameter) the data will be kept as is raw<br/>
