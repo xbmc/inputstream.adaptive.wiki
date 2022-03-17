@@ -1,6 +1,8 @@
-To play multi bitrate streams from a python add-on you need to set a few ListItem properties in order to tell Kodi
+To play multi bitrate streams from an add-on you need to set a few ListItem properties in order to tell Kodi
 - that **inputstream.adaptive** should be selected for demuxing the stream
 - how to handle the decryption (if the stream is DRM protected)
+
+Here we provide examples for python add-ons but can also be adapted for binary add-ons.
 
 # Examples
 ## For Kodi 19.x and above
