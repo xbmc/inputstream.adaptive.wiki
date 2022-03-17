@@ -166,6 +166,14 @@ More than one flag can be set, you can separate by comma.
 listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')
 ```
 
+## inputstream.adaptive.play_timeshift_buffer
+Allow to start playing a LIVE stream from the beginning of the buffer instead of its end.
+
+Possible values are: `true` / `false` (default)
+
+```python
+listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
+```
 
 ## inputstream.adaptive.media_renewal_url
 **//Description to do//**
