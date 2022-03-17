@@ -74,6 +74,12 @@ The **license_key** parameter must be a string template with 4 fields separated 
 
 `[license server URL] | [Headers] | [Post-Data] | [Response]` (without spaces)
 
+If will be provided an license server URL without the template fields, the following scheme will be applied:
+
+`[license server URL] | Content-Type=application/octet-stream | R{SSM} |`
+
+Detailed explanation of the template fields:
+
 **[license server URL]**<br/>
 The license server URL where make the license HTTP request. In the URL is possible optionally inject the DRM Challenge by using following placeholders:
 * `B{SSM}` Inject to the URL the DRM Challenge as base64, URL encoded
