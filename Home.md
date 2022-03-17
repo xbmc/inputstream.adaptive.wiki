@@ -9,6 +9,7 @@
 ### Supported DRM
 * Google Widevine (on non-Android systems is required the installation of WV library, not included with this add-on)
 * Microsoft PlayReady (Android only)
+* Huawei WisePlay (Android only)
 
 ### Supported streaming protocols (VOD and LIVE contents)
 The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
