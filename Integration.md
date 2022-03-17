@@ -69,7 +69,6 @@ listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 ## inputstream.adaptive.license_key
 [mandatory for DRM encrypted media]  
 
-
 Specify the license_key for DRM decryption. This varies between the different DRM schemes:
 ### For Widevine/WisePlay DRM
 
@@ -91,13 +90,13 @@ The headers must be follow this scheme: `param1=value1&param2=value2`
 
 **[Post-Data]**<br/>
 You can use this field to make an HTTP post request with data. Optionally this field can be set with URL encoded text. To enable the post request you have add the placeholder:
-* [empty/b/B/D]`{SSM}` placeholder to transport the DRM Challenge
+* [empty/R/b/B/D]`{SSM}` placeholder to transport the DRM Challenge
 After that you can add also other optional data as:
 * [empty/b/B]`{SID}` placeholder to transport the DRM Session ID
 * [empty/H]`{KID}` placeholder to transport the DRM Key ID
 
 Only 1 prefix parameter allowed, summary:<br/>
-`empty` - Intended as without parameter, the data will be kept as is in plain text<br/>
+`R`/`empty` - (empty intended as without parameter) the data will be kept as is raw<br/>
 `b` - The data will be base64 encoded<br/>
 `B` - The data will be base64 encoded and URL encoded<br/>
 `D` - The data will be decimal converted (each char converted as integer concatenated by comma)<br/>
@@ -114,17 +113,20 @@ Specify how handle the HTTP license response:
 Example:
 ```python
 licKeyUrl = 'https:\\www.licenseserver.com\data\example\{HASH}|param1=value1&param2=value2|b{SSM}b{SID}|B'
+listitem.setProperty('inputstream.adaptive.license_key', licKeyUrl)
 ```
 
 ### For PlayReady DRM
 
 **license_key** parameter is unsupported, because license-URL is part of the PlayReady WRM header.
 
-NOTE: For HLS encrypted as AES-128 is supported key URL in playlist
+NOTE: For HLS encrypted as AES-128 is supported key URL in playlist.
 
-```python
-listitem.setProperty('inputstream.adaptive.license_key', licKeyUrl)
-```
+### Default behaviours if template fields are not provided
+The template field will be filled as:
+* Widevine: `[license server URL] | Content-Type=application/octet-stream | R{SSM} |`
+* PlayReady: `[license server URL] | Content-Type=text/xml&SOAPAction=http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense | R{SSM} |`
+* WisePlay: `[license server URL] | Content-Type=application/json | R{SSM} |`
 
 ## inputstream.adaptive.license_data
 Allow to specify the license initialization data.
