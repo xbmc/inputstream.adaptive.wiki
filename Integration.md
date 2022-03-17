@@ -71,15 +71,11 @@ listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 
 Specify the license_key for DRM decryption. This varies between the different DRM schemes:
-### For `com.widevine.alpha` DRM
+### For Widevine/WisePlay DRM
 
 The **license_key** parameter must be a string template with 4 fields separated by `|` chars:
 
 `[license server URL] | [Headers] | [Post-Data] | [Response]` (without spaces)
-
-If will be provided an license server URL without the template fields, the following scheme will be applied:
-
-`[license server URL] | Content-Type=application/octet-stream | R{SSM} |`
 
 Detailed explanation of the template fields:
 
@@ -120,7 +116,7 @@ Example:
 licKeyUrl = 'https:\\www.licenseserver.com\data\example\{HASH}|param1=value1&param2=value2|b{SSM}b{SID}|B'
 ```
 
-### For `com.microsoft.playready` DRM
+### For PlayReady DRM
 
 **license_key** parameter is unsupported, because license-URL is part of the PlayReady WRM header.
 
