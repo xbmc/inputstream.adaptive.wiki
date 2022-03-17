@@ -177,26 +177,6 @@ Possible values are: `true` / `false` (default)
 listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
-## inputstream.adaptive.media_renewal_url
-**//Description to do//**
-**//Removed in 2.6.16//**
-
-Example plugin endpoint url: `plugin://[your plugin id]?action=renew`
-
-```python
-listitem.setProperty('inputstream.adaptive.media_renewal_url', 'your_plugin_endpoint_url')
-```
-
-
-## inputstream.adaptive.media_renewal_time
-**//Description to do//**
-**//Removed in 2.6.16//**
-
-```python
-listitem.setProperty('inputstream.adaptive.media_renewal_time', 'seconds')
-```
-
-
 ## inputstream.adaptive.max_bandwidth
 Can be used to force a max bandwidth.
 
