@@ -220,8 +220,8 @@ listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
 ## inputstream.adaptive.manifest_update_parameter
-Allow to update the manifest for LIVE contents after each segment played. Usually this is enabled automatically.
-This could be solve HTTP error 404 when download the segments.
+Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
+In some cases could be used to solve HTTP error 404 when download the segments.
 
 WARNING: If your MPEG-DASH manifest have the `Location` tag, you should not enable it, because the two ways are in conflict.<br/>
 WARNING: Do not enable it with VOD type manifest.
