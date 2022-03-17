@@ -3,14 +3,14 @@ To play multi bitrate streams from a python add-on you need to set a few ListIte
 - how to handle the decryption (if the stream is DRM protected)
 
 # Examples
-## Kodi 18.x
+## For Kodi 19.x and above
 ```python
 listitem = xbmcgui.ListItem(path=mpdURL)
 
 listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
 
-listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
+listitem.setProperty('inputstream', 'inputstream.adaptive')
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 listitem.setProperty('inputstream.adaptive.license_key', licURL)
@@ -23,44 +23,45 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ## inputstreamaddon / inputstream (mandatory)
 This property must be set to tell kodi to use **inputstream.adaptive** add-on to handle the stream
 
+For Kodi 19.x and above:
+```python
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+```
+
 For Kodi 18.x:
 ```python
 listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
 ```
 
-For Kodi >= 19.x:
-```python
-listitem.setProperty('inputstream', 'inputstream.adaptive')
-```
-
-
-
 ## inputstream.adaptive.manifest_type (mandatory)
 Specify the manifest type of the media stream.
 
 Possible values are:
-- **mpd** (MPEG-DASH)
-- **ism** (SmoothStreamingMedia)
-- **hls** (HTTP Live Streaming)
+- `mpd` for MPEG-DASH ***note 1**
+- `hls` for HLS - HTTP Live Streaming ***note 2**
+- `ism` for Microsoft Smooth Streaming Media
 
 ```python
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ```
 
-> **NOTE:** for HLS only multi-bitrate master playlists are supported. Single fragmented playlists will not work.  
-For HLS only unencrypted and AES-128 encrypted media is supported, SAMPLE-AES not.
+***note 1:** _CBCS mode is implemented on Kodi 20 and above, this support is currently not stable therefore on some systems you may experience Kodi crashes (ref. [#883](https://github.com/xbmc/inputstream.adaptive/pull/883))._
+
+***note 2:** _HLS is currently limited to multi-bitrate playlists only._
 
 ## inputstream.adaptive.license_type
 [mandatory for DRM encrypted media]  
 
-Specify which DRM system should be used, possible values are **com.widevine.alpha** and **com.microsoft.playready**
+Specify which DRM system should be used, possible values are:
+
+* For Google Widevine: `com.widevine.alpha` ***note 1**
+* For Microsoft PlayReady: `com.microsoft.playready` (available on Android only)
+
+***note 1:** _On all other systems different from Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on._
 
 ```python
 listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 ```
-
-> **NOTE:** the wvdecrypter DRM interface part of this addon supports **com.microsoft.playready** only on Android devices.  
-**com.widevine.alpha** requires libwidevine decryption library on all operating systems except Android
 
 ## inputstream.adaptive.license_key
 [mandatory for DRM encrypted media]  
