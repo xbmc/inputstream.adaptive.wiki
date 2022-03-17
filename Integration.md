@@ -88,7 +88,7 @@ The license server URL where make the license HTTP request. In the URL is possib
 **[Headers]**<br/>
 Allow you to add the HTTP headers for the license HTTP request, the paramters will be URL encoded automatically.
 
-The headers must be follow this scheme: `&param1=value1&param2=value2`
+The headers must be follow this scheme: `param1=value1&param2=value2`
 
 **[Post-Data]**<br/>
 You can use this field to make an HTTP post request with data. Optionally this field can be set with URL encoded text. To enable the post request you have add the placeholder:
@@ -114,7 +114,7 @@ Specify how handle the HTTP license response:
 
 Example:
 ```python
-licKeyUrl = 'https:\\www.licenseserver.com\data\example\{HASH}|&param1=value1&param2=value2|b{SSM}b{SID}|B'
+licKeyUrl = 'https:\\www.licenseserver.com\data\example\{HASH}|param1=value1&param2=value2|b{SSM}b{SID}|B'
 ```
 
 ### For `com.microsoft.playready` DRM
