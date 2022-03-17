@@ -151,6 +151,8 @@ Possible values are:
 - `'persistent_storage'`: To force the server certificate
 - `'force_secure_decoder'`: To force secure decoder
 
+More than one flag can be set, you can separate by comma.
+
 ```python
 listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')
 ```
