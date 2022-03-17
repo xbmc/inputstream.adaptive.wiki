@@ -209,16 +209,6 @@ ISA will use the smallest value among: user setting Max bandwidth and `inputstre
 listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 ```
 
-
-## inputstream.adaptive.play_timeshift_buffer
-**//Description to do//**
-
-Possible values are: `'true'` or `'false'`
-
-```python
-listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
-```
-
 ## inputstream.adaptive.manifest_update_parameter
 Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
 In some cases could be used to solve HTTP error 404 when download the segments.
