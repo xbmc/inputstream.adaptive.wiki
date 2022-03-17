@@ -127,6 +127,15 @@ NOTE: For HLS encrypted as AES-128 is supported key URL in playlist
 listitem.setProperty('inputstream.adaptive.license_key', licKeyUrl)
 ```
 
+## inputstream.adaptive.license_data
+Allow to specify the license initialization data.
+
+Can be used for _Microsoft Smooth Streaming_ and when a _MPEG-DASH_ manifest do not specify the `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme per URN. This data must be encoded base64.
+
+```python
+listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
+```
+
 
 ## inputstream.adaptive.stream_headers
 Can be used to specify the headers which will be used for manifest and stream download.
