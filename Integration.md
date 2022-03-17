@@ -68,18 +68,57 @@ listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 
 Specify the license_key for DRM decryption. This varies between the different DRM schemes:
-- com.widevine.alpha  
-**license_key** must be a string template with 4 | separated fields: [license-server url]|[Header]|[Post-Data]|[Response] in which [license-server url] allows B{SSM} placeholder and [Post-Data] allows [b/B/R]{SSM} and [b/B/R]{SID} placeholders to transport the widevine challenge and if required the DRM SessionId in **b**ase64NonURLencoded, **B**ase64URLencoded or **R**aw format.  
-[Response] can be a.) empty or **R** to specify that the response payload of the license request is binary format, b.) **B** if the response payload is base64 encoded or c.) **J[licensetoken]** if the license key data is located in a JSON struct returned in the response payload.  
-inputstream.adaptive searches for the key **[licensetoken]** and handles the value as base64 encoded data.
+### For `com.widevine.alpha` DRM
 
-- com.microsoft.playready  
-**license_key** is unsupported, because license-URL is part of the PlayReady WRM header.
+The **license_key** parameter must be a string template with 4 fields separated by `|` chars:
 
-- HLS / AES-128 with key URL in playlist
+`[license server URL] | [Headers] | [Post-Data] | [Response]` (without spaces)
+
+**[license server URL]**<br/>
+The license server URL where make the license HTTP request. In the URL is possible optionally inject the DRM Challenge by using following placeholders:
+* `B{SSM}` Inject to the URL the DRM Challenge as base64, URL encoded
+* `{HASH}` Inject to the URL the DRM Challenge hashed as MD5
+
+**[Headers]**<br/>
+Allow you to add the HTTP headers for the license HTTP request, the paramters will be URL encoded automatically.
+
+The headers must be follow this scheme: `&param1=value1&param2=value2`
+
+**[Post-Data]**<br/>
+You can use this field to make an HTTP post request with data. Optionally this field can be set with URL encoded text. To enable the post request you have add the placeholder:
+* [empty/b/B/D]`{SSM}` placeholder to transport the DRM Challenge
+After that you can add also other optional data as:
+* [empty/b/B]`{SID}` placeholder to transport the DRM Session ID
+* [empty/H]`{KID}` placeholder to transport the DRM Key ID
+
+Only 1 prefix parameter allowed, summary:<br/>
+`empty` - Intended as without parameter, the data will be kept as is in plain text<br/>
+`b` - The data will be base64 encoded<br/>
+`B` - The data will be base64 encoded and URL encoded<br/>
+`D` - The data will be decimal converted (each char converted as integer concatenated by comma)<br/>
+`D` - The data will be hexadecimal converted (each character converted as hexadecimal and concatenated)
+
+**[Response]**<br/>
+Specify how handle the HTTP license response:
+* Not specified, or, `R` if the response payload is in binary raw format
+* `B` if the response payload is encoded as base64
+* `BJ`[license tokens] if the response payload is in JSON format encoded as base64. You must specify the license tokens names to allow inputstream.adaptive searches for the HDCP limit and the license key, the tokens must be separated by `;`. The first token must be the HDCP limit, the second one the key license.
+* `J`[licensetoken] if the response payload is in JSON format in plain text. You must specify the license token name to allow inputstream.adaptive searches for the key.
+* `HB` if the response payload is in decimal encoded as base64
+
+Example:
+```python
+licKeyUrl = 'https:\\www.licenseserver.com\data\example\{HASH}|&param1=value1&param2=value2|b{SSM}b{SID}|B'
+```
+
+### For `com.microsoft.playready` DRM
+
+**license_key** parameter is unsupported, because license-URL is part of the PlayReady WRM header.
+
+NOTE: For HLS encrypted as AES-128 is supported key URL in playlist
 
 ```python
-listitem.setProperty('inputstream.adaptive.license_key', licURL)
+listitem.setProperty('inputstream.adaptive.license_key', licKeyUrl)
 ```
 
 
