@@ -219,13 +219,22 @@ Possible values are: `'true'` or `'false'`
 listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
-
 ## inputstream.adaptive.manifest_update_parameter
-**//Description to do//**
+Allow to update the manifest for LIVE contents after each segment played. Usually this is enabled automatically.
+This could be solve HTTP error 404 when download the segments.
 
-Possible values are:
-- `'full'`: //Description to do//
-- As encoded url parameters
+WARNING: If your MPEG-DASH manifest have the `Location` tag, you should not enable it, because the two ways are in conflict.<br/>
+WARNING: Do not enable it with VOD type manifest.
+
+### To enable the manifest update
+Set `full` as value.
+
+### To enable the manifest update and customize URL parameters
+For MPEG-DASH manifest, you can enable and also customize the URL parameters for the manifest HTTP request.
+
+Just set as value the URL paramenters to be add, URL encoded. In order to work you must add also the placeholder `$START_NUMBER$` to set the next segment start number in the URL parameter.
+
+Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
 
 ```python
 listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
