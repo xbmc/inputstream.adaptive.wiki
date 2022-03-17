@@ -102,8 +102,8 @@ Only 1 prefix parameter allowed, summary:<br/>
 Specify how handle the HTTP license response:
 * Not specified, or, `R` if the response payload is in binary raw format
 * `B` if the response payload is encoded as base64
-* `BJ`[license tokens] if the response payload is in JSON format encoded as base64. You must specify the license tokens names to allow inputstream.adaptive searches for the HDCP limit and the license key, the tokens must be separated by `;`. The first token must be the HDCP limit, the second one the key license.
-* `J`[licensetoken] if the response payload is in JSON format in plain text. You must specify the license token name to allow inputstream.adaptive searches for the key.
+* `J`[licensetoken] if the response payload is in JSON format. You must specify the license tokens names to allow inputstream.adaptive searches for the HDCP limit and the license key, the tokens must be separated by `;`. The first token must be the HDCP limit, the second one the key license.
+* `BJ`[license tokens] same meaning of _J[licensetoken]_ but the JSON is encoded as base64.
 * `HB` if the response payload is in decimal encoded as base64
 
 Example:
