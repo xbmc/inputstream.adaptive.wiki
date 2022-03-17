@@ -226,3 +226,14 @@ This allow ISA to "pre-initialize" the DRM and when will make the manifest reque
 - `sessionId` - The Session ID value in clear.
 
 You can intercept the request (and then these headers) by implementing a proxy server for ISA callbacks, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)
+
+## inputstream.adaptive.original_audio_language
+Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
+
+Should be set the language code with ISO 639-1 standard (Kodi support this standard only).
+
+NOTE: If the manifest set the original language to the streams, this not override the manifest properties.
+
+```python
+listitem.setProperty('inputstream.adaptive.original_audio_language', 'it')
+```
