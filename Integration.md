@@ -58,6 +58,7 @@ Specify which DRM system should be used, possible values are:
 
 * For Google Widevine: `com.widevine.alpha` ***note 1**
 * For Microsoft PlayReady: `com.microsoft.playready` (available on Android only)
+* For Huawei WisePlay: `com.huawei.wiseplay` (available on Android only)
 
 ***note 1:** _On all other systems different from Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on._
 
