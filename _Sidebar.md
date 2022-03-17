@@ -12,5 +12,4 @@
 - [[How to build]]
 - [[Stakeholders]]
 - [[Test plan]]
-- [[Test results]]
 - [[Translations]]
