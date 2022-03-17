@@ -102,7 +102,7 @@ Only 1 prefix parameter allowed, summary:<br/>
 `b` - The data will be base64 encoded<br/>
 `B` - The data will be base64 encoded and URL encoded<br/>
 `D` - The data will be decimal converted (each char converted as integer concatenated by comma)<br/>
-`D` - The data will be hexadecimal converted (each character converted as hexadecimal and concatenated)
+`H` - The data will be hexadecimal converted (each character converted as hexadecimal and concatenated)
 
 **[Response]**<br/>
 Specify how handle the HTTP license response:
