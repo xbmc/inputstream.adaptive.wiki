@@ -109,7 +109,7 @@ Specify how handle the HTTP license response:
 * `B` if the response payload is encoded as base64
 * `J`[license tokens] if the response payload is in JSON format. You must specify the license tokens names to allow inputstream.adaptive searches for the  license key and optionally the HDCP limit. The tokens must be separated by `;`. The first token must be for the key license, the second one, optional, for the HDCP limit.
 * `BJ`[license tokens] same meaning of _J[license tokens]_ but the JSON is encoded as base64.
-* `HB` if the response payload is after two return chars `\r\n\r\n` and encoded as base64.
+* `HB` if the response payload is after two return chars `\r\n\r\n` in binary raw format.
 
 Example:
 ```python
