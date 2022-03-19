@@ -90,14 +90,14 @@ The headers must be follow this scheme: `param1=value1&param2=value2`
 
 **[Post-Data]**<br/>
 You can use this field to make an HTTP post request with data. Optionally this field can be set with URL encoded text. To enable the post request you have add the placeholder:
-* [empty/R/b/B/D]`{SSM}` placeholder to transport the DRM Challenge
+* [R/b/B/D]`{SSM}` placeholder to transport the DRM Challenge
 After that you can add also other optional data as:
-* [empty/b/B]`{SID}` placeholder to transport the DRM Session ID
-* [empty/H]`{KID}` placeholder to transport the DRM Key ID
+* [R/b/B]`{SID}` placeholder to transport the DRM Session ID
+* [R/H]`{KID}` placeholder to transport the DRM Key ID
 * [b/B]`{PSSH}` placeholder to transport the initial PSSH (Android only)
 
 Only 1 prefix parameter allowed, summary:<br/>
-`R`/`empty` - (empty intended as without parameter) the data will be kept as is raw<br/>
+`R` - The data will be kept as is raw<br/>
 `b` - The data will be base64 encoded<br/>
 `B` - The data will be base64 encoded and URL encoded<br/>
 `D` - The data will be decimal converted (each char converted as integer concatenated by comma)<br/>
