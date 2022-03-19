@@ -226,7 +226,8 @@ This allow ISAdaptive to open a DRM session and provide these data in the HTTP h
 - `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
 - `sessionId` - The Session ID value in clear.
 
-You can intercept the request (and then these headers) by implementing a proxy server for ISA callbacks, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)
+You can intercept the request (and then these headers) by implementing a proxy server for ISA callbacks, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license).
+You will also need to transfer the manifest license data into the license HTTP request made by ISAdaptive.
 
 ## inputstream.adaptive.original_audio_language
 Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
