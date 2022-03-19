@@ -211,17 +211,18 @@ listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ```
 
 ## inputstream.adaptive.pre_init_data
-Some VOD services may need to make _licensed manifest requests_.
-Compared to the usual Manifest requests, this one requires some DRM data to be attached,
+Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
+
+To get the licensed manifest it is therefore required to provide some DRM data in the manifest HTTP request,
 as the DRM Challenge and the DRM Session ID.
 
-To obtain this data, a PSSH and KID data must be provided with this property, where both values must be encoded as Base 64.
+To obtain these data, is needed to pre-initialize the DRM with a PSSH and KID. Both values must be provided encoded as Base 64.
 
 ```python
 listitem.setProperty('inputstream.adaptive.pre_init_data', 'PSSH encoded base 64|KID encoded base 64')
 ```
 
-This allow ISA to "pre-initialize" the DRM and when will make the manifest request, will provide this data in the HTTP headers:
+This allow ISAdaptive to open a DRM session and provide these data in the HTTP headers of the manifest request:
 - `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
 - `sessionId` - The Session ID value in clear.
 
