@@ -229,6 +229,8 @@ This allow ISAdaptive to open a DRM session and provide these data in the HTTP h
 You can intercept the request (and then these headers) by implementing a proxy server for ISA callbacks, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license).
 You will also need to transfer the manifest license data into the license HTTP request made by ISAdaptive.
 
+_WARNING: This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working._
+
 ## inputstream.adaptive.original_audio_language
 Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
 
