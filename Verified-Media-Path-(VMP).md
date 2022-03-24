@@ -12,4 +12,6 @@ This protection system requires you to sign the application (Kodi) code digitall
 
 Android have the Widevine library integrated, then usually you can playback your video content without problem.
 
+With some service provider you may need to add the server certificate (see [[Integration#inputstreamadaptiveserver_certificate]]).
+
 Cheap android boxes or custom android roms with non-certificated Widevine library are not supported.
