@@ -20,7 +20,7 @@ HLS example:
 https://the/url/to/file.m3u8
 ```
 
-All ISA properties are listed on [[Integration]] page.
+All ISAdaptive properties are listed on [[Integration]] page.
 
 
 Another way to test streams, is to use some online players such as:
@@ -29,5 +29,6 @@ Another way to test streams, is to use some online players such as:
 - https://hls-js.netlify.app/demo/
 - http://ampdemo.azureedge.net/ams_samplestreams.html
 - http://ftp.itec.aau.at/datasets/DASHDataset2014/
+- https://dash.itec.aau.at/dash-dataset/
 
 some of them may include sample streams
