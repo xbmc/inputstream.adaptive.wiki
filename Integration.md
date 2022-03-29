@@ -210,7 +210,7 @@ Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
 listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ```
 
-## inputstream.adaptive.pre_init_data
+## inputstream.adaptive.pre_init_data ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
 
 To get the licensed manifest it is therefore required to provide some DRM data in the manifest HTTP request,
