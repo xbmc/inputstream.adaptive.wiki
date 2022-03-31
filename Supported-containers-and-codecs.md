@@ -7,6 +7,9 @@ MP4, TS, WEBM
 - HEVC (H.265)
 - VP9 (H.265)
 
+The hardware video decoding on DRM protected videos is available on Widevine L1 certified devices.
+Dolby vision / HDR are supported but require suitable hardware.
+
 # Audio
 
 - MP4A
