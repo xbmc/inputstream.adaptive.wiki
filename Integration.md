@@ -213,8 +213,7 @@ listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ## inputstream.adaptive.pre_init_data ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
 
-To make an HTTP request to get a licensed manifest, is required to provide some DRM data in the request,
-as the DRM Challenge and the DRM Session ID, that can be achieved by enabling this feature.
+Usually the request for these types of manifests are customised by the service, so a proxy managed by your add-on will have to act as an intermediary between ISAdaptive and your VOD service, in order to allow your add-on to generate an appropriate manifest request with the DRM data and then make it instead of ISAdaptive.
 
 Enabling this feature you must provide a PSSH and KID. Both values must be provided encoded as Base 64.
 
@@ -222,12 +221,11 @@ Enabling this feature you must provide a PSSH and KID. Both values must be provi
 listitem.setProperty('inputstream.adaptive.pre_init_data', 'PSSH encoded base 64|KID encoded base 64')
 ```
 
-This will pre-initialize the DRM by opening a DRM session and will provide these data in the HTTP headers of the manifest request:
+This will pre-initialize the DRM by opening a DRM session and will provide these data in the ISAdaptive HTTP manifest request:
 - `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
 - `sessionId` - The Session ID value in clear.
 
-To intercept the ISAdaptive manifest/license HTTP requests you will have to implement a proxy server in your add-on, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license).
-You will also need to transfer the license data returned by the manifest into the ISAdaptive license HTTP request.
+You can intercept the ISAdaptive manifest/license HTTP requests by implementing a proxy server in your add-on, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license), will allow you to create the appropriate manifest data and manage the HTTP request through your add-on. When you will get the HTTP manifest response, you will also need to transfer the license data into the ISAdaptive license HTTP request.
 
 _WARNINGS:_
 - Do not enable this feature without a proxy server in an add-on, otherwise the DRM data will not be managed.
