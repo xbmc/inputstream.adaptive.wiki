@@ -140,7 +140,7 @@ listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
 
 
 ## inputstream.adaptive.stream_headers
-Can be used to specify the headers which will be used for manifest and stream download.
+Can be used to specify the HTTP headers which will be used to download the manifest and streams.
 
 ```python
 listitem.setProperty('inputstream.adaptive.stream_headers', 'User-Agent=the_user_agent&Cookie=the_cookies')
