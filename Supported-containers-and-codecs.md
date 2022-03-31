@@ -1,0 +1,29 @@
+# Media containers
+MP4, TS, WEBM
+
+# Video codecs
+
+- AVC (H.264)
+- HEVC (H.265)
+- VP9 (H.265)
+
+# Audio
+
+- MP4A
+- AAC
+- AC-3
+- E-AC3 (EC-3)
+- DCA (DTS)
+- OPUS
+- VORBIS
+
+# Subtitles
+
+- TTML - Timed Text Markup Language ***note 1** 
+- WebVTT - Web Video Text Tracks as text format type (https://www.w3.org/TR/webvtt1/) ***note 2**
+- WebVTT - Web Video Text Tracks as "MP4" (ISO/IEC 14496-30:2014) format type ***note 2**
+- DVB - Digital Video Broadcasting subtitle stream (MPEG-2 Transport Stream, TS-MPEG)
+
+**note 1:** The support for this format is currently limited to text only, and does not guarantee correct display.
+
+**note 2:** The full support for this format has been added on Kodi 20. (Kodi versions prior to v20 still use a dummy parser limited to text only, and does not guarantee correct display of subtitles)
