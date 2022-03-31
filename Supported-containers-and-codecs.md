@@ -10,7 +10,7 @@ MP4, TS, WEBM
 The hardware video decoding on DRM protected videos is available on Widevine L1 certified devices.
 Dolby vision / HDR are supported but require suitable hardware.
 
-# Audio
+# Audio codecs
 
 - MP4A
 - AAC
@@ -20,7 +20,7 @@ Dolby vision / HDR are supported but require suitable hardware.
 - OPUS
 - VORBIS
 
-# Subtitles
+# Subtitles codecs
 
 - TTML - Timed Text Markup Language ***note 1** 
 - WebVTT - Web Video Text Tracks as text format type (https://www.w3.org/TR/webvtt1/) ***note 2**
