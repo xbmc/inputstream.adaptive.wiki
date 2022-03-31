@@ -24,6 +24,6 @@ MP4, TS, WEBM
 - WebVTT - Web Video Text Tracks as "MP4" (ISO/IEC 14496-30:2014) format type ***note 2**
 - DVB - Digital Video Broadcasting subtitle stream (MPEG-2 Transport Stream, TS-MPEG)
 
-**note 1:** The support for this format is currently limited to text only, and does not guarantee correct display.
+**note 1:** Support limited to text only, and does not guarantee correct display.
 
-**note 2:** The full support for this format has been added on Kodi 20. (Kodi versions prior to v20 still use a dummy parser limited to text only, and does not guarantee correct display of subtitles)
+**note 2:** The full support has been added on Kodi 20. (Kodi versions prior to v20 still use a dummy parser limited to text only, and does not guarantee correct display of subtitles)
