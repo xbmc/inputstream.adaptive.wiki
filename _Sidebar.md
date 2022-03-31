@@ -5,7 +5,7 @@
 - [[Integration]]
 - [[How to test a stream]]
 - [[How to provide custom manifest and license]]
-- [[Support for subtitle formats]]
+- [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
 
 **Development**
