@@ -241,3 +241,20 @@ NOTE: If the manifest set the original language to the streams, this not overrid
 ```python
 listitem.setProperty('inputstream.adaptive.original_audio_language', 'it')
 ```
+
+# How to limits playable stream resolutions
+
+Some services may provide video streams with unplayable resolutions due to some kind of restrictions.
+
+To prevent ISAdaptive from attempting to play these unplayable streams, you can set following HTTP header in the HTTP license response:
+
+**Header** `X-Limit-Video`
+
+**Value** The value must be prefixed with `max=` and followed by the result of resolution width multiplied for its height.
+For example to limit until to 720p: 1280x720 the result will be 921600.
+
+**Example** `X-Limit-Video: max=921600` (stands for 1280x720 limit).
+
+If the value set will be `0` no limit will be set.
+
+To add this header in the HTTP license response, you will have to implement a proxy in your add-on to intercept the ISAdaptive HTTP license request, and edit the HTTP response on the fly (an example in page [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)).
