@@ -1,5 +1,6 @@
 **User Documentation**
 - [[Settings]]
+- [[FAQ problems]]
 
 **Developer Documentation**
 - [[Integration]]
