@@ -14,4 +14,4 @@ Android have the Widevine library integrated, then usually you can playback your
 
 With some service provider you may need to add the server certificate (see [[Integration#inputstreamadaptiveserver_certificate]]).
 
-Cheap android boxes or custom android roms with non-certificated Widevine library are not supported.
+Cheap android boxes or custom android roms with non-certified Widevine library usually not works.
