@@ -1,6 +1,6 @@
 **User Documentation**
 - [[Settings]]
-- [[Setting - Stream selection types]]
+- [[Setting: Stream selection type]]
 - [[FAQ problems]]
 
 **Developer Documentation**
