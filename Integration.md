@@ -210,27 +210,6 @@ Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
 listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ```
 
-## inputstream.adaptive.pre_init_data ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
-Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
-
-Usually the request for these types of manifests are customised by the service, so a proxy managed by your add-on will have to act as an intermediary between ISAdaptive and your VOD service, in order to allow your add-on to generate an appropriate manifest request with the DRM data and then make it instead of ISAdaptive.
-
-Enabling this feature you must provide a PSSH and KID. Both values must be provided encoded as Base 64.
-
-```python
-listitem.setProperty('inputstream.adaptive.pre_init_data', 'PSSH encoded base 64|KID encoded base 64')
-```
-
-This will pre-initialize the DRM by opening a DRM session and will provide these data in the ISAdaptive HTTP manifest request:
-- `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
-- `sessionId` - The Session ID value in clear.
-
-You can intercept the ISAdaptive manifest/license HTTP requests by implementing a proxy server in your add-on, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license), will allow you to create the appropriate manifest data and manage the HTTP request through your add-on. When you will get the HTTP manifest response, you will also need to transfer the license data into the ISAdaptive license HTTP request.
-
-_WARNINGS:_
-- Do not enable this feature without a proxy server in an add-on, otherwise the DRM data will not be managed.
-- This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working.
-
 ## inputstream.adaptive.original_audio_language
 Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
 
@@ -258,3 +237,25 @@ For example to limit until to 720p: 1280x720 the result will be 921600.
 If the value set will be `0` no limit will be set.
 
 To add this header in the HTTP license response, you will have to implement a proxy in your add-on to intercept the ISAdaptive HTTP license request, and edit the HTTP response on the fly (an example in page [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)).
+
+
+## inputstream.adaptive.pre_init_data ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
+Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
+
+Usually the request for these types of manifests are customised by the service, so a proxy managed by your add-on will have to act as an intermediary between ISAdaptive and your VOD service, in order to allow your add-on to generate an appropriate manifest request with the DRM data and then make it instead of ISAdaptive.
+
+Enabling this feature you must provide a PSSH and KID. Both values must be provided encoded as Base 64.
+
+```python
+listitem.setProperty('inputstream.adaptive.pre_init_data', 'PSSH encoded base 64|KID encoded base 64')
+```
+
+This will pre-initialize the DRM by opening a DRM session and will provide these data in the ISAdaptive HTTP manifest request:
+- `challengeB64` - The Challenge (Key Request) value encoded as base 64, and URL encoded.
+- `sessionId` - The Session ID value in clear.
+
+You can intercept the ISAdaptive manifest/license HTTP requests by implementing a proxy server in your add-on, as in the example [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license), will allow you to create the appropriate manifest data and manage the HTTP request through your add-on. When you will get the HTTP manifest response, you will also need to transfer the license data into the ISAdaptive license HTTP request.
+
+_WARNINGS:_
+- Do not enable this feature without a proxy server in an add-on, otherwise the DRM data will not be managed.
+- This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working.
