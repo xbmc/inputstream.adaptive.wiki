@@ -178,16 +178,15 @@ listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
 ## inputstream.adaptive.max_bandwidth
-Can be used to force a max bandwidth.
+Allows to set the maximum stream bandwidth. The value is defined in bit/s.
 
-This property override the user setting Max bandwidth.
-
-But in the cases where the user setting Max bandwidth is set,
-ISA will use the smallest value among: user setting Max bandwidth and `inputstream.adaptive.max_bandwidth` property.
+This property can override the user setting _Maximum bandwidth_, but only if the value is less than the user setting.
 
 ```python
 listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 ```
+
+_WARNING: On Kodi 20 and above this setting will works only for specifics stream selector types. See page [[Stream selection types properties]] for more details._
 
 ## inputstream.adaptive.manifest_update_parameter
 Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
