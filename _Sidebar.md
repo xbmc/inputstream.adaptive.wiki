@@ -5,6 +5,7 @@
 
 **Developer Documentation**
 - [[Integration]]
+- [[Stream selection types properties]]
 - [[How to test a stream]]
 - [[How to provide custom manifest and license]]
 - [[Supported containers and codecs]]
