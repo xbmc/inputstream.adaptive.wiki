@@ -263,4 +263,4 @@ _WARNINGS:_
 Allow an add-on to overridden the "stream selection type" setting. Can be used to have customised behaviour on the on the selection of the audio/video quality of the streams.
 
 - See page [[Setting: Stream selection type]] to know the meaning of each available type.
-- See page --todo-- to know in detail the configurable properties of each type.
+- See page [[Stream selection types properties]] to know in detail the configurable properties of each type.
