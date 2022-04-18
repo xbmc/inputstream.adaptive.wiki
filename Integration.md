@@ -238,7 +238,6 @@ If the value set will be `0` no limit will be set.
 
 To add this header in the HTTP license response, you will have to implement a proxy in your add-on to intercept the ISAdaptive HTTP license request, and edit the HTTP response on the fly (an example in page [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)).
 
-
 ## inputstream.adaptive.pre_init_data ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 Some VOD services works with _licensed manifests_. Compared to the standard manifests, this one also encloses the license data in the manifest.
 
@@ -259,3 +258,9 @@ You can intercept the ISAdaptive manifest/license HTTP requests by implementing 
 _WARNINGS:_
 - Do not enable this feature without a proxy server in an add-on, otherwise the DRM data will not be managed.
 - This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working.
+
+## inputstream.adaptive.stream_selection_type ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Allow an add-on to overridden the "stream selection type" setting. Can be used to have customised behaviour on the on the selection of the audio/video quality of the streams.
+
+- See page [[Setting: Stream selection type]] to know the meaning of each available type.
+- See page --todo-- to know in detail the configurable properties of each type.
