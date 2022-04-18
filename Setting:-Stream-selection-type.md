@@ -6,11 +6,12 @@ This is the list of available stream selection types:
 
 ### Adaptive
 
-todo
+- Designed for self-adapting stream quality based on available network bandwidth and to fit the screen resolution
+- Allows smooth playback of a video without stopping to load the buffer
 
 ### Manual OSD
 
 - Designed more for testing purposes, but could be used also to have a fixed stream
 - Allows you to manually select stream quality from Kodi OSD settings.
 - The initial stream quality is choosen by taking into account the screen resolution and can be limited by resolution max setting
-- The stream selected are fixed, it can only change if it is done manually by Kodi OSD settings.
+- The stream selected is fixed, it can only change if it is done manually by Kodi OSD settings.
