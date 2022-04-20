@@ -12,7 +12,6 @@ This setting allows you to select the way in which the quality of the audio/vide
 ### Manual OSD
 
 - Designed more for testing purposes, but could be used also to have a fixed stream
-- Allows you to manually select stream quality from Kodi OSD settings
-- The initial stream quality is choosen by taking into account the screen resolution and can be limited by resolution max setting
 - The stream selected is fixed, a stable connection is required to avoid buffer loading
-- The stream quality can be changed via Kodi OSD settings
+- Allows you to change stream quality from Kodi OSD settings
+- The initial stream quality is choosen by taking into account the screen resolution and can be limited by resolution max setting
