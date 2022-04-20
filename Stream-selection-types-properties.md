@@ -11,7 +11,7 @@ For more information on stream selector types, see page [[Setting: Stream select
 listitem.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
 ```
 
-- [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth)
+- [inputstream.adaptive.chooser_bandwidth_max](#inputstreamadaptivechooser_bandwidth_max)
 
 ### Manual OSD
 
@@ -23,11 +23,11 @@ listitem.setProperty('inputstream.adaptive.stream_selection_type', 'manual-osd')
 
 ## Properties definitions
 
-### inputstream.adaptive.max_bandwidth
+### inputstream.adaptive.chooser_bandwidth_max
 Allows to set the maximum stream bandwidth. The value is defined in bit/s.
 
 This property can override the user setting _Maximum bandwidth_, but only if the value is less than the user setting.
 
 ```python
-listitem.setProperty('inputstream.adaptive.max_bandwidth', '10000000')
+listitem.setProperty('inputstream.adaptive.chooser_bandwidth_max', '10000000')
 ```
