@@ -12,6 +12,8 @@ listitem.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
 ```
 
 - [inputstream.adaptive.chooser_bandwidth_max](#inputstreamadaptivechooser_bandwidth_max)
+- [inputstream.adaptive.chooser_resolution_max](#inputstreamadaptivechooser_resolution_max)
+- [inputstream.adaptive.chooser_resolution_secure_max](#inputstreamadaptivechooser_resolution_secure_max)
 
 ### Manual OSD
 
