@@ -186,7 +186,7 @@ This property can override the user setting _Maximum bandwidth_, but only if the
 listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 ```
 
-_WARNING: On Kodi 20 and above this setting will works only for specifics stream selector types. See page [[Stream selection types properties]] for more details._
+_WARNING: ON **Kodi 20** THIS PROPERTY HAS BEEN DEPRECATED and will be replaced by another one, see page [[Stream selection types properties]] for more details._
 
 ## inputstream.adaptive.manifest_update_parameter
 Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
