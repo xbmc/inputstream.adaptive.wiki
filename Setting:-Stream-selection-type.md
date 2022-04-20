@@ -7,11 +7,12 @@ This setting allows you to select the way in which the quality of the audio/vide
 ### Adaptive
 
 - Designed for self-adapting stream quality based on available network bandwidth and to fit the screen resolution
-- Allows smooth playback of a video without stopping to load the buffer
+- Allows smooth playback of a video without waiting for the buffer to load
 
 ### Manual OSD
 
 - Designed more for testing purposes, but could be used also to have a fixed stream
-- Allows you to manually select stream quality from Kodi OSD settings.
+- Allows you to manually select stream quality from Kodi OSD settings
 - The initial stream quality is choosen by taking into account the screen resolution and can be limited by resolution max setting
-- The stream selected is fixed, it can only change if it is done manually by Kodi OSD settings.
+- The stream selected is fixed, a stable connection is required to avoid buffer loading
+- The stream quality can be changed via Kodi OSD settings
