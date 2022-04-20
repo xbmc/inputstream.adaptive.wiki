@@ -16,6 +16,23 @@ listitem.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
 - [inputstream.adaptive.chooser_resolution_max](#inputstreamadaptivechooser_resolution_max)
 - [inputstream.adaptive.chooser_resolution_secure_max](#inputstreamadaptivechooser_resolution_secure_max)
 
+### Fixed resolution
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_selection_type', 'fixed-res')
+```
+
+- [inputstream.adaptive.chooser_resolution_max](#inputstreamadaptivechooser_resolution_max)
+- [inputstream.adaptive.chooser_resolution_secure_max](#inputstreamadaptivechooser_resolution_secure_max)
+
+### Ask quality
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_selection_type', 'ask-quality')
+```
+
+- No property supported.
+
 ### Manual OSD
 
 ```python
