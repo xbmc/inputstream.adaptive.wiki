@@ -4,6 +4,7 @@ This page list the properties available of each stream selection type.
 For more information on stream selector types, see page [[Setting: Stream selection type]].
 
 ## Stream selectors properties
+The properties can also be set without forcing the selection of a specific stream selector (by using `stream_selection_type`).
 
 ### Adaptive
 
