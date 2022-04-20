@@ -31,3 +31,25 @@ This property can override the user setting _Maximum bandwidth_, but only if the
 ```python
 listitem.setProperty('inputstream.adaptive.chooser_bandwidth_max', '10000000')
 ```
+
+### inputstream.adaptive.chooser_resolution_max
+Allows to set the maximum stream resolution for non-protected videos.
+
+This property can override the user setting _Maximum resolution_, but only if the value is less than the user setting.
+
+Values: 480p, 640p, 720p, 1080p, 2K, 1440p, 4K
+
+```python
+listitem.setProperty('inputstream.adaptive.chooser_resolution_max', '720p')
+```
+
+### inputstream.adaptive.chooser_resolution_secure_max
+Allows to set the maximum stream resolution for DRM-protected videos.
+
+This property can override the user setting _Maximum resolution for DRM videos_, but only if the value is less than the user setting.
+
+Values: 480p, 640p, 720p, 1080p, 2K, 1440p, 4K
+
+```python
+listitem.setProperty('inputstream.adaptive.chooser_resolution_secure_max', '720p')
+```
