@@ -7,11 +7,19 @@ For more information on stream selector types, see page [[Setting: Stream select
 
 ### Adaptive
 
+```python
+listitem.setProperty('inputstream.adaptive.stream_selection_type', 'adaptive')
+```
+
 - [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth)
 
 ### Manual OSD
 
-No property supported.
+```python
+listitem.setProperty('inputstream.adaptive.stream_selection_type', 'manual-osd')
+```
+
+- No property supported.
 
 ## Properties definitions
 
