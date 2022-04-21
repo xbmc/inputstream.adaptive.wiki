@@ -9,6 +9,6 @@ Errors:
 This is a known and not yet resolved problem in Kodi, it occurs when the add-on is updated after played a video. The solution is to restart Kodi or the device in case you are using a Kodi OS (ref. Issue https://github.com/xbmc/inputstream.adaptive/issues/454).
 
 ### Videos stuttering problem
-This is usually the case with devices that have low-profile CPUs that are not powerful enough to play DRM protected videos, an example is the first versions of RPI's.
+This is usually the case with devices that have low-profile CPUs that are not powerful enough to play HD DRM protected videos, an example is the first versions of RPI's.
 The only solution you can apply in this case is to _limit the maximum resolution_ from the _add-on settings_.
 If this solution does not work either, it may be a problem with other software components, in which case you can try open an Issue to report a possible problem.
