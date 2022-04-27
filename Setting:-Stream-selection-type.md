@@ -27,3 +27,8 @@ This setting allows you to select the way in which the quality of the audio/vide
 - Allows you to change stream quality from Kodi OSD settings
 - The initial stream quality will be chosen to fit the screen resolution
 - A stable network connection is required to avoid buffer loading
+
+### Test
+
+- Designed for development and testing only
+- Allows stream quality change according to specific patterns
