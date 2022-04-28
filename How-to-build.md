@@ -87,3 +87,5 @@ cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BU
 make -j$(getconf _NPROCESSORS_ONLN)
 ```
 
+You can find also generics build instructions on Kodi repo docs:
+https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md
