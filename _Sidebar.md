@@ -10,6 +10,7 @@
 - [[How to provide custom manifest and license]]
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
+- [[Resolution limits for playable streams]]
 
 **Development**
 - [[Debugging and run tests]]
