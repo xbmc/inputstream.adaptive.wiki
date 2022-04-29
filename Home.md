@@ -1,7 +1,3 @@
-[![Build Status](https://jenkins.kodi.tv/view/Matrix%20Binary%20Addons/job/xbmc/job/inputstream.adaptive/job/Matrix/badge/icon)](https://jenkins.kodi.tv/view/Matrix%20Binary%20Addons/job/xbmc/job/inputstream.adaptive/job/Matrix/)
-[![License: GPL-2.0](https://img.shields.io/badge/License-GPL2-blue.svg)](https://opensource.org/licenses/GPL-2.0)
-[![Contributors](https://img.shields.io/github/contributors/peak3d/inputstream.adaptive.svg)](https://github.com/peak3d/inputstream.adaptive/graphs/contributors)
-
 # Welcome to the inputstream.adaptive wiki!
 
 **inputstream.adaptive** is a binary Kodi add-on wich acts as a demuxer for segmented, multi-bitrate internet streams.
