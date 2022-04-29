@@ -1,4 +1,4 @@
-Some services may provide video streams with unplayable resolutions due to some restrictions (will probably result in black screen).
+Some services may provide video streams with unplayable resolutions due to some restrictions (will probably result in black screen or played only for some seconds).
 
 To prevent ISAdaptive from attempting to play these unplayable streams, you will have to set the `X-Limit-Video` HTTP header in the HTTP license response.
 
