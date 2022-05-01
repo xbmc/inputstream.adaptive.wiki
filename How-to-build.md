@@ -1,4 +1,4 @@
-Here we provide just some of the most common systems, in a similar way it will be possible to build on different systems or distributions.
+Here we provide guidelines on how to build for some common systems, in a similar way it will be possible to build on other systems or distributions.
 
 Choose the operating system on which to build the add-on:
 
