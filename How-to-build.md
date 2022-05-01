@@ -35,33 +35,36 @@ After this you can build with success.
 </p>
 </details>
 
-
-## Build on raspbian for raspberry pi
-
-These instructions are to compile inputstream.adaptive for Leia (kodi 18). By selecting the Matrix branch this should work also for kodi 19.
+<details>
+<summary><b>Build on Raspbian for Raspberry Pi</b><sup> [click to expand]</sup></summary>
+<p>
 
 ### Prerequisites
 
-- install tools: sudo apt install autoconf bison build-essential curl default-jdk gawk git gperf libcurl4-openssl-dev zlib1g-dev cmake zip
+- Install tools: `sudo apt install autoconf bison build-essential curl default-jdk gawk git gperf libcurl4-openssl-dev zlib1g-dev cmake zip`
 
 ### Compile
-
-1) Make a new <folder> (e.g. inputstream.adaptive): `mkdir <folder>`
+Open the terminal and execute these commands in sequence:
+1) Make a new folder in your home directory `mkdir <folder>` to use as main folder
 2) `cd <folder>`
 3) `git clone https://github.com/raspberrypi/tools --depth=1`
 4) `git clone https://github.com/raspberrypi/firmware --depth=1`
-5) `git clone -b Leia https://github.com/xbmc/xbmc.git`
-6) `git clone -b Leia https://github.com/xbmc/inputstream.adaptive`
-7) `cd inputstream.adaptive`
-8) `mkdir build && cd build`
-9) `cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons`
+5) `git clone --branch master https://github.com/xbmc/xbmc.git`
+6) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git`
+7) `mkdir inputstream.adaptive/build/`
+8) `cd inputstream.adaptive/build/`
+9)
+<pre>cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons</pre>
 10) `make`
-11) `cd ../../xbmc/addons/`
-12) `zip -r /tmp/inputstream.adaptive.zip inputstream.adaptive`
+11) At this point the add-on binary is builded inside `home/<folder>/xbmc/addons` path, then:
+- To make an installable Kodi add-on zip: `zip -r ../../inputstream.adaptive.zip inputstream.adaptive`, you will find the zip in `home/<folder>`
+- To browse builded files: `cd ../../xbmc/addons/inputstream.adaptive`
 
-There is now a zip inputstream.adaptive.zip in the /tmp folder which can be installed as addon on a raspberry pi (at least on LibreElec). The pi3 and pi4 can use this one zip.
+</details>
 
-## Build (out-of-tree) on Linux Ubuntu
+<details>
+<summary><b>Build on Linux - Ubuntu</b><sup> [click to expand]</sup></summary>
+<p>
 
 ### Prerequisites
 - GIT
@@ -69,7 +72,7 @@ There is now a zip inputstream.adaptive.zip in the /tmp folder which can be inst
 - CMAKE
 - G++
 
-To install prerequisites by this command in the terminal:
+To install the prerequisites run in the terminal:
 `sudo apt install git cmake gcc g++`
 
 ### Compile
@@ -85,8 +88,10 @@ Open the terminal and execute these commands in sequence:
 
 8) `make`
 9) At this point the add-on binary is builded inside `home/<folder>/xbmc/addons` path, then:
-- To make an installable Kodi add-on zip: `zip -r ../../inputstream.adaptive.zip inputstream.adaptive`
+- To make an installable Kodi add-on zip: `zip -r ../../inputstream.adaptive.zip inputstream.adaptive`, you will find the zip in `home/<folder>`
 - To browse builded files: `cd ../../xbmc/addons/inputstream.adaptive`
 
-You can also find another way to build the add-on from the generic build instructions on the Kodi repository documentation:
+#### Other linux generic build instructions
+You can also find others ways to build the add-on from Kodi repository documentation:
+
 https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add-ons
