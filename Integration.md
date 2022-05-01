@@ -47,7 +47,7 @@ Possible values are:
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ```
 
-***note 1:** _CBCS mode is implemented on Kodi 20 and above, currently works for non-Android devices only._
+***note 1:** _CBCS mode is implemented on Kodi 20 and above._
 
 ***note 2:** _HLS is currently limited to multi-bitrate playlists only._
 
