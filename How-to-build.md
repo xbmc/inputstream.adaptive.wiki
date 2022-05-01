@@ -67,6 +67,7 @@ There is now a zip inputstream.adaptive.zip in the /tmp folder which can be inst
 ## Build (out-of-tree) on Linux Ubuntu
 
 ### Prerequisites
+- GIT
 - GCC
 - CMAKE
 - G++
