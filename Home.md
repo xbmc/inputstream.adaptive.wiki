@@ -19,7 +19,7 @@ The most common protocols are supported, but due to the wide variety of manifest
 * HLS: AES-128
 * Microsoft Smooth Streaming: AES-128
 
-***note 1:** _CBCS mode is implemented on Kodi 20 and above, currently works for non-Android devices only._
+***note 1:** _CBCS mode is implemented on Kodi 20 and above._
 
 ### How to install
 inputstream.adaptive is an official Kodi binary add-on and therefore either already installed or available from Kodi repository under _VideoPlayer InputStream_ category.
