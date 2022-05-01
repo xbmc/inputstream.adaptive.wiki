@@ -15,11 +15,11 @@ Choose the operating system on which to build the add-on:
 ### Compile
 1) Make a new folder in your disk root e.g. `C:\<folder>` to use as main folder
 2) Right click on the new folder, on the context menu select `Git Bash Here`, a terminal will be opened to this folder
-3) `git clone --branch master https://github.com/xbmc/xbmc.git`
-4) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git`
+3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
+4) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git` ***1**
 5) `mkdir inputstream.adaptive/build/`
 6) `cd inputstream.adaptive/build/`
-7)
+7) Run the following command: ***2**
 <pre>cmake -T host=x64 -DADDONS_TO_BUILD=inputstream.adaptive -DCMAKE_BUILD_TYPE=Release -DADDON_SRC_PREFIX=../.. -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons</pre>
 8) `cmake --build . --config Release --target inputstream.adaptive`
 9) At this point the add-on binary is builded inside `C:\<folder>\xbmc\addons` path, then:
@@ -49,11 +49,11 @@ Open the terminal and execute these commands in sequence:
 2) `cd <folder>`
 3) `git clone https://github.com/raspberrypi/tools --depth=1`
 4) `git clone https://github.com/raspberrypi/firmware --depth=1`
-5) `git clone --branch master https://github.com/xbmc/xbmc.git`
-6) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git`
+5) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
+6) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git` ***1**
 7) `mkdir inputstream.adaptive/build/`
 8) `cd inputstream.adaptive/build/`
-9)
+9) Run the following command: ***2**
 <pre>cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons</pre>
 10) `make`
 11) At this point the add-on binary is builded inside `home/<folder>/xbmc/addons` path, then:
@@ -79,11 +79,11 @@ To install the prerequisites run in the terminal:
 Open the terminal and execute these commands in sequence:
 1) Make a new folder in your home directory `mkdir <folder>` to use as main folder
 2) `cd <folder>`
-3) `git clone --branch master https://github.com/xbmc/xbmc.git`
-4) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git`
+3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
+4) `git clone --branch Nexus https://github.com/xbmc/inputstream.adaptive.git` ***1**
 5) `mkdir inputstream.adaptive/build/`
 6) `cd inputstream.adaptive/build/`
-7)
+7) Run the following command: ***2**
 <pre>cmake -DADDONS_TO_BUILD=inputstream.adaptive -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons</pre>
 
 8) `make`
@@ -95,3 +95,11 @@ Open the terminal and execute these commands in sequence:
 You can also find others ways to build the add-on from Kodi repository documentation:
 
 https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add-ons
+
+</details>
+
+***
+#### Note
+
+- ***1:** You can change the branch name according to the Kodi version to use.
+- ***2:** If you have to debug the component `CMAKE_BUILD_TYPE` value must be set to `Debug` (Kodi should also be built as Debug).
