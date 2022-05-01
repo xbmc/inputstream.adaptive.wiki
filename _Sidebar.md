@@ -1,7 +1,7 @@
 **User Documentation**
 - [[Settings]]
 - [[Setting: Stream selection type]]
-- [[FAQ problems]]
+- [[User FAQ]]
 
 **Developer Documentation**
 - [[Integration]]
