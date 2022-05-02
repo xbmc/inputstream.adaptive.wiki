@@ -21,7 +21,7 @@ Choose the operating system on which to build the add-on:
 6) `cd inputstream.adaptive/build/`
 7) Run the following command: ***2**
 <pre>cmake -T host=x64 -DADDONS_TO_BUILD=inputstream.adaptive -DCMAKE_BUILD_TYPE=Release -DADDON_SRC_PREFIX=../.. -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons</pre>
-8) `cmake --build . --config Release --target inputstream.adaptive`
+8) `cmake --build . --config Release --target inputstream.adaptive` ***3**
 9) At this point the add-on binary is builded inside `C:\<folder>\xbmc\addons` path, then:
 - You can zip the `inputstream.adaptive` to make it installable via Kodi add-on browser
 
@@ -103,3 +103,4 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 
 - ***1:** You can change the branch name according to the Kodi version to use.
 - ***2:** If you have to debug the component `CMAKE_BUILD_TYPE` value must be set to `Debug` (Kodi should also be built as Debug).
+- ***3:** If you have to debug the component `--config` value must be set to `Debug` (Kodi should also be built as Debug).
