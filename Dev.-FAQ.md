@@ -15,7 +15,7 @@ This format is not supported in Kodi, and will results in the wrong display of l
 - `pt-BR` will be displayed in Kodi OSD settings as `Portuguese-Breton`
 - and so on...
 
-Currenlty the only way to fix this, is use a proxy to change the language code from the manifest, by changing the language code to something that does not exist, as follow:
+Currently the only workaround is use a proxy to change the language code on each stream of the manifest, to something that does not exist, as follow:
 
 - `es-ES` to be changed to `es-Spain` will be displayed as `Spanish-Spain`
 - `pt-BR` to be changed to `pt-Brazil` will be displayed as `Portuguese-Brazil`
