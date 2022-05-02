@@ -27,7 +27,23 @@ Both track are same language and differ only for the author. To allow Kodi to au
 For DASH manifests, we provide the support to some tags that are not part of the DASH specification, to allows set or override manifest streams properties. These will have to be added to the manifest manually via a proxy.
 
 ### Audio tags
-TODO
+Each property accept `true` or `false` value, and must be set in `AdaptationSet` tag:
+
+- `default`: Set the track as default (for cases above)
+- `original`: Set the track as original language
+- `impaired`: Set the track for impaired
+
+Example:
+
+`<AdaptationSet lang="fr" contentType="audio" mimeType="audio/mp4" impaired="false" original="true" default="false">`
 
 ### Subtitles tags
-TODO
+Each property accept `true` or `false` value, and must be set in `AdaptationSet` tag:
+
+- `default`: Set the track as default (for cases above)
+- `forced`: Set the track as forced subtitle
+- `impaired`: Set the track for impaired
+
+Example:
+
+`<AdaptationSet lang="fr" codecs="wvtt" contentType="text" mimeType="text/vtt" impaired="false" forced="true" default="false">`
