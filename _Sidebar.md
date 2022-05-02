@@ -11,6 +11,7 @@
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
 - [[Resolution limits for playable streams]]
+- [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
 
 **Development**
