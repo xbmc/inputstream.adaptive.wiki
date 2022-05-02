@@ -24,7 +24,7 @@ Consider the following example, we have a manifest with 2 subtitles tracks:
 Both track are same language and differ only for the author. To allow Kodi to automatically select (prioritise) a preferred track, we have to set to default one of the two tracks. If not set, Kodi will select the first one in index order, without distinction.
 
 ## Additional DASH tags to add or override stream properties
-For DASH manifests, we provide the support to some tags that are not part of the DASH specification, to allows set or override manifest streams properties. These will have to be added to the manifest manually via a proxy.
+For DASH manifests we provide the support to some tags that are not part of the DASH specification, to allows set or override manifest streams properties. These will have to be added to the manifest manually by using a proxy.
 
 ### Audio tags
 Each property accept `true` or `false` value, and must be set in `AdaptationSet` tag:
