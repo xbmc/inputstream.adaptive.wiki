@@ -13,7 +13,7 @@ Consider the following example, we have a manifest with 2 audio tracks:
 
 Both track are same language and differ only in the number of channels. To allow Kodi to automatically select (prioritise) track 5.1, we have to set the track 5.1 to default. If not set, Kodi will select the first one in index order, without distinction.
 
-### What it means a subtitles track as default
+### What it means set a subtitles track as default
 The "default" property is used to give priority to a track when is equal to another (unusual but only to understand the functionality) for example may differs for the content e.g. different author.
 
 Consider the following example, we have a manifest with 2 subtitles tracks:
