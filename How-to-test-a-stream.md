@@ -30,5 +30,6 @@ Another way to test streams, is to use some online players such as:
 - http://ampdemo.azureedge.net/ams_samplestreams.html
 - http://ftp.itec.aau.at/datasets/DASHDataset2014/
 - https://dash.itec.aau.at/dash-dataset/
+- https://demo.unified-streaming.com/k8s/features/stable/#!/mpd
 
 some of them may include sample streams
