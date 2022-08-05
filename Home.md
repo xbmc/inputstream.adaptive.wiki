@@ -25,3 +25,8 @@ The most common protocols are supported, but due to the wide variety of manifest
 inputstream.adaptive is an official Kodi binary add-on and therefore either already installed or available from Kodi repository under _VideoPlayer InputStream_ category.
 
 On some linux systems and/or Kodi OS's, may not be available on Kodi repository and may need to be installed through other channels, please refer to the respective documentation to know how to install the appropriate version for your system.
+
+### Kodi forum support
+In the InputStream section of the Kodi forum, you can ask for help and find solutions to problems that have already been solved:
+
+https://forum.kodi.tv/forumdisplay.php?fid=312
