@@ -242,7 +242,10 @@ _WARNINGS:_
 - This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working.
 
 ## inputstream.adaptive.stream_selection_type ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-Allow an add-on to overridden the "stream selection type" setting. Can be used to have customised behaviour on the on the selection of the audio/video quality of the streams.
+Allow an add-on to overridden the InputStream Adaptive "stream selection type" setting.
+Can be used to have customised behaviour on the selection of the audio/video quality of the streams.
+
+**Caution:** This will make the "stream selection type" setting in the InputStream Adaptive setting window ineffective, so consider allowing the user choice to change this setting in your add-on.
 
 - See page [[Setting: Stream selection type]] to know the meaning of each available type.
 - See page [[Stream selection types properties]] to know in detail the configurable properties of each type.
