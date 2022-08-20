@@ -4,7 +4,7 @@ This page list the properties available of each stream selection type.
 For more information on stream selector types, see page [[Setting: Stream selection type]].
 
 ## Stream selection type setting
-Using `inputstream.adaptive.stream_selection_type` in your add-on will allow to overridden the InputStream Adaptive add-on "stream selection type" setting. Can be used to have customised behaviour on the selection of the audio/video quality of the streams, as the examples below.
+The `inputstream.adaptive.stream_selection_type` setting, can be used to take control of this setting for each individual add-on, instead of setting it globally from the setting window of InputStream Adaptive add-on.
 
 **Caution:** This will make the "stream selection type" setting in the InputStream Adaptive setting window ineffective, so consider allowing the user choice to change this setting in your add-on.
 
