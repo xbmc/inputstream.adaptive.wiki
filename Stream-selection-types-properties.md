@@ -8,7 +8,7 @@ The `inputstream.adaptive.stream_selection_type` setting, can be used to take co
 
 **Caution:** This will make the "stream selection type" setting in the InputStream Adaptive setting window ineffective, so consider allowing the user choice to change this setting in your add-on.
 
-The [properties](#properties-definitions) of each stream selection type (e.g. `chooser_bandwidth_max`), can also be set without force a specific stream selection type, so by using `inputstream.adaptive.stream_selection_type`.
+The [properties](#properties-definitions) of each stream selection type (e.g. `chooser_bandwidth_max`), can also be set without force a specific stream selection type, so by using `inputstream.adaptive.stream_selection_type`. In this case the properties defined by your add-on, will override user settings only when supported by the stream selection type chosen by the user. See below to know the supported properties for each type.
 
 ## Stream selection type values
 
