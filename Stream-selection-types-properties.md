@@ -3,8 +3,14 @@ This feature is available on Kodi 20 and above.
 This page list the properties available of each stream selection type.
 For more information on stream selector types, see page [[Setting: Stream selection type]].
 
-## Stream selectors properties
-The [properties](#properties-definitions) can also be set without forcing the use of a specific stream selector (by using `stream_selection_type`).
+## Stream selection type setting
+Using `inputstream.adaptive.stream_selection_type` in your add-on will allow to overridden the InputStream Adaptive add-on "stream selection type" setting. Can be used to have customised behaviour on the selection of the audio/video quality of the streams, as the examples below.
+
+**Caution:** This will make the "stream selection type" setting in the InputStream Adaptive setting window ineffective, so consider allowing the user choice to change this setting in your add-on.
+
+The [properties](#properties-definitions) of each stream selection type (e.g. `chooser_bandwidth_max`), can also be set without force a specific stream selection type, so by using `inputstream.adaptive.stream_selection_type`.
+
+## Stream selection type values
 
 ### Adaptive
 
