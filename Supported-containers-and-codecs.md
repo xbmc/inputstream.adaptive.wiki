@@ -6,6 +6,7 @@ MP4, TS, WEBM
 - AVC (H.264)
 - HEVC (H.265)
 - VP9 (H.265)
+- AV1 (**NOTE: Available from Kodi v20, currently tested with unencrypted streams only**)
 
 The hardware video decoding on DRM protected videos is available on Widevine L1 certified devices.
 Dolby vision / HDR are supported but require suitable hardware.
