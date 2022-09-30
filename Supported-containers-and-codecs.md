@@ -3,9 +3,9 @@ MP4, TS, WEBM
 
 # Video codecs
 
-- AVC (H.264)
-- HEVC (H.265) (DRM content supported only on Android, non-DRM content on all systems)
-- VP9 (H.265)
+- AVC / H.264
+- HEVC / H.265 (**NOTE: DRM content supported only on Android, non-DRM content on all operative systems**)
+- VP9
 - AV1 (**NOTE: Available from Kodi v20, currently tested with unencrypted streams only**)
 
 The hardware video decoding on DRM protected videos is available on Widevine L1 certified devices.
