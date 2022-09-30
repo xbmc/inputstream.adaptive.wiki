@@ -4,7 +4,7 @@ MP4, TS, WEBM
 # Video codecs
 
 - AVC (H.264)
-- HEVC (H.265)
+- HEVC (H.265) (DRM content supported only on Android, non-DRM content on all systems)
 - VP9 (H.265)
 - AV1 (**NOTE: Available from Kodi v20, currently tested with unencrypted streams only**)
 
