@@ -22,6 +22,8 @@ Dolby vision / HDR are supported but require suitable hardware.
 - OPUS
 - VORBIS
 
+NOTE: There is no support for DRM encrypted audio streams.
+
 # Subtitles codecs
 
 - TTML - Timed Text Markup Language ***note 1** 
