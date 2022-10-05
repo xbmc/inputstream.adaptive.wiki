@@ -8,7 +8,7 @@ MP4, TS, WEBM
 - VP9
 - AV1 (**NOTE: Available from Kodi v20, currently tested with unencrypted streams only**)
 
-The hardware video decoding on DRM protected videos is available on Widevine L1 certified devices.
+The hardware video decoding on DRM protected videos is available on Android devices with Widevine L1.
 
 Dolby vision / HDR are supported but require suitable hardware.
 
