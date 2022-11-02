@@ -6,14 +6,14 @@ Problems:
 Errors:
 * [HTTP error 403](#http-error-403)
 
-### Streams language names displayed with wrong/incomplete descriptions in Kodi OSD settings
+### Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings
 Most video services usually provide streams with language code in ISO 639-1 format, well accepted in Kodi (example `es` Spanish).
 But nowadays a new standard is being adopted the IETF BCP 47, which provides subtags (like region code) for example `es-ES` for Spanish-Spain,
 but this new format is not supported in Kodi, leading to some problems.
 
 All Kodi versions until v19 (Matrix) are affected by the worst problem and will results in wrong display of language names, for example:
-- `es-ES` will be displayed in Kodi OSD settings as `Spanish-Spanish`
-- `pt-BR` will be displayed in Kodi OSD settings as `Portuguese-Breton`
+- `es-ES` will be displayed on Kodi OSD settings as `Spanish-Spanish`
+- `pt-BR` will be displayed on Kodi OSD settings as `Portuguese-Breton`
 - and so on...
 
 but the situation has been improved a bit from Kodi v20 (Nexus), see below.
