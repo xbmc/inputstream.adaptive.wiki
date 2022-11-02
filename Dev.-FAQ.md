@@ -6,22 +6,43 @@ Problems:
 Errors:
 * [HTTP error 403](#http-error-403)
 
-### Streams language names displayed in the wrong way in Kodi OSD settings
+### Streams language names displayed with wrong/incomplete descriptions in Kodi OSD settings
 Most video services usually provide streams with language code in ISO 639-1 format, well accepted in Kodi (example `es` Spanish).
-But nowadays a new standard is being adopted the IETF BCP 47, which provides the country code (example `es-ES` Spanish-Spain).
+But nowadays a new standard is being adopted the IETF BCP 47, which provides subtags (like region code) for example `es-ES` for Spanish-Spain,
+but this new format is not supported in Kodi, leading to some problems.
 
-This format is not supported in Kodi, and will results in the wrong display of language names, for example:
+All Kodi versions until v19 (Matrix) are affected by the worst problem and will results in wrong display of language names, for example:
 - `es-ES` will be displayed in Kodi OSD settings as `Spanish-Spanish`
 - `pt-BR` will be displayed in Kodi OSD settings as `Portuguese-Breton`
 - and so on...
 
-Currently the only workaround is use a proxy to change the language code on each stream of the manifest, to something that does not exist, as follow:
+but the situation has been improved a bit from Kodi v20 (Nexus), see below.
 
-- `es-ES` to be changed to `es-Spain` will be displayed as `Spanish-Spain`
-- `pt-BR` to be changed to `pt-Brazil` will be displayed as `Portuguese-Brazil`
+**Solutions for Kodi v19 and older**
+
+For these Kodi versions, the only workaround is to use a proxy to intercept the manifest and rename the language codes of each audio/subtitle stream,
+so you have to set a custom subtag to something that does not exist, for example:
+
+- `es-ES` renamed to `es-Spain` will be displayed as `Spanish-Spain`
+- `pt-BR` renamed to `pt-Brazil` will be displayed as `Portuguese-Brazil`
 - and so on...
 
-Whether or not you choose to apply this change, you will have problems with Kodi automatic language selection.
+as you can see the final result is that the custom subtags are kept as is,
+but still there will always be problems with the Kodi language selection done by Kodi when playback starts.
+
+**Solutions for Kodi v20 and newer**
+
+From this Kodi version has been improved the support for language code with subtags, then unrecognized language codes are displayed in Kodi GUI menus as is without descriptions, for example:
+
+- `es-ES` will be displayed as `Spanish-es`
+- `pt-BR` will be displayed as `Portuguese-br`
+- and so on...
+
+therefore _no manifest alterations are required_,
+but if the final user want a better language descriptions and selection when playback starts, must perform one of these operations:
+
+- Install skin language packs of each language code you need (if are available)
+- Provide to Kodi the missing language code with description by using `Advancedsettings.xml`. Read Kodi Wiki to know how to do https://kodi.wiki/view/Advancedsettings.xml#languagecodes
 
 ### HTTP error 403
 We know two common reasons that can lead to an HTTP error 403:
