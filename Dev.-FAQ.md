@@ -1,7 +1,7 @@
 This list provides helps and where possible solutions for problems that a developer may encounter.
 
 Problems:
-* [Streams language names displayed in the wrong way in Kodi OSD settings](#streams-language-names-displayed-in-the-wrong-way-in-kodi-osd-settings)
+* [Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings](#streams-language-names-displayed-with-wrongincomplete-descriptions-on-kodi-osd-settings)
 
 Errors:
 * [HTTP error 403](#http-error-403)
