@@ -138,12 +138,45 @@ Can be used for _Microsoft Smooth Streaming_ and when a _MPEG-DASH_ manifest do 
 listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
 ```
 
+## inputstream.adaptive.manifest_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Specifies the HTTP parameters to be used to download the manifests.
 
-## inputstream.adaptive.stream_headers
-Can be used to specify the HTTP headers which will be used to download the manifest and streams.
+For protocols like HLS, the parameters will be applied to all manifest urls childrens.
 
 ```python
-listitem.setProperty('inputstream.adaptive.stream_headers', 'User-Agent=the_user_agent&Cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&paramname2=value2')
+```
+
+## inputstream.adaptive.manifest_headers ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Specifies the HTTP headers to be used to download manifests.
+
+For protocols like HLS, the headers will be applied to all manifest urls childrens.
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
+```
+
+
+## inputstream.adaptive.stream_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Specifies the HTTP parameters to be used to download streams (audio/video/subtitles).
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&paramname2=value2')
+```
+
+
+## inputstream.adaptive.stream_headers
+**On Kodi v19 or below:**<br/>
+Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).
+
+**From Kodi v20 or above:**<br/>
+Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.<br/>
+_Use this property to set headers to the manifests is a deprecated behaviour_ and will be removed in future,
+use `inputstream.adaptive.manifest_headers` instead.
+
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
 ```
 
 
