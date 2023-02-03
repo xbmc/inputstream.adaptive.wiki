@@ -7,6 +7,8 @@
 * Microsoft PlayReady (Android only)
 * Huawei WisePlay (Android only)
 
+_Using virtual machines to play DRM videos is not recommended and may cause problems, always use a physical device._
+
 ### Supported streaming protocols (VOD and LIVE contents)
 The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
 
