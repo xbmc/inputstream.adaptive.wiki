@@ -15,6 +15,7 @@
 - [[Dev. FAQ]]
 
 **Development**
+- [[Contributing and code guidelines]]
 - [[Debugging and run tests]]
 - [[How to build]]
 - [[Stakeholders]]
