@@ -192,7 +192,7 @@ listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&Us
 
 
 ## inputstream.adaptive.server_certificate
-Can be used to supply the server certificate. Should be encoded as Base64.
+Specifies a server certificate to be used to encrypt messages to the license server. Should be encoded as Base64.
 
 ```python
 listitem.setProperty('inputstream.adaptive.server_certificate', 'certificate_data')
