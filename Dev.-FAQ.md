@@ -5,6 +5,7 @@ Problems:
 
 Errors:
 * [HTTP error 403](#http-error-403)
+* [License request - HTTP error 400](#http-error-403)
 
 ### Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings
 Most video services usually provide streams with language code in ISO 639-1 format, well accepted in Kodi (example `es` Spanish).
@@ -52,3 +53,6 @@ This anti-bot protection does not allow us to download files, there is currently
 
 #### Verified Media Path (VMP) CDM protection
 There is currently no known solution. For more info see [[Verified Media Path (VMP)]] page.
+
+### License request - HTTP error 400
+We suggest you to verify the headers set to the `inputstream.adaptive.license_key` parameter, may be missing or URL encoded in an incorrect way.
