@@ -11,5 +11,10 @@ You can read detailed updated guidelines from this file [CONTRIBUTING.md](https:
 
 ### Code guidelines
 
-This project follow the same code guidelines of Kodi (xbmc) repository, 
+This project follow the same code guidelines of Kodi (xbmc) repository,
 you can read updated code guidelines from this file [CODE_GUIDELINES.md](https://github.com/xbmc/xbmc/blob/master/docs/CODE_GUIDELINES.md)
+
+We would also like to remind you other two points:
+
+* **Return character**, files must always be written by using the UNIX return character `LF`.
+* **Code format style**, when you apply a code change please always format your code by using the Clang-Format style. For example Visual Studio can automatically detect our Clang-Format rules and you can use CTRL+K+F shortcut keys to automatically apply the code style to the selected code lines.
