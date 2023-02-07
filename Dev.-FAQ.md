@@ -5,6 +5,7 @@ Problems:
 
 Errors:
 * [HTTP error 403](#http-error-403)
+* [HTTP error 404](#http-error-404)
 * [HTTP error 400 - Provisioning server returned failure](#http-error-400---provisioning-server-returned-failure)
 * [License request - HTTP error 400](#license-request---http-error-400)
 
@@ -54,6 +55,10 @@ This anti-bot protection does not allow us to download files, there is currently
 
 #### Verified Media Path (VMP) CDM protection
 There is currently no known solution. For more info see [[Verified Media Path (VMP)]] page.
+
+### HTTP error 404
+This can usually happen when for some reason the add-on tries to download the wrong stream segments.
+If you are trying to play a LIVE content, its possible that the manifest updating is not working, in this use case you could try set `inputstream.adaptive.manifest_update_parameter` property, see [[Integration]] page. Otherwise it could be an add-on bug.
 
 ### HTTP error 400 - Provisioning server returned failure
 Your device may have some problem with the DRM library, could happens for example when using Android custom ROM's.
