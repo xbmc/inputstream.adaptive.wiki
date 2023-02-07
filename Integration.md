@@ -4,10 +4,11 @@ To play multi bitrate streams from an add-on you need to set a few ListItem prop
 
 Here we provide examples for python add-ons but can also be adapted for binary add-ons.
 
-# Examples
-## For Kodi 19.x and above
+# Examples for Kodi v19 and above
+
+Play unencrypted video stream
 ```python
-listitem = xbmcgui.ListItem(path=mpdURL)
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
 
 listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
@@ -15,7 +16,33 @@ listitem.setContentLookup(False)
 listitem.setProperty('inputstream', 'inputstream.adaptive')
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
-listitem.setProperty('inputstream.adaptive.license_key', licURL)
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+Play DRM encrypted video stream
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
+
+listitem.setMimeType('application/xml+dash')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+
+license_headers = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
+    'Origin': 'https://www.somesite.com'
+}
+from urllib.parse import urlencode
+license_config = {
+    'license_server_url': 'https://license.server.com/licenserequest',
+    'headers': urlencode(license_headers),
+    'post_data': 'R{SSM}',
+    'response_data': 'R'
+}
+listitem.setProperty('inputstream.adaptive.license_key', '|'.join(license_config.values()))
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
