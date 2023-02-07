@@ -4,6 +4,7 @@ Problems:
 * [Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings](#streams-language-names-displayed-with-wrongincomplete-descriptions-on-kodi-osd-settings)
 
 Errors:
+* [Unable to initialize MediaDrm](#unable-to-initialize-mediadrm)
 * [HTTP error 403](#http-error-403)
 * [HTTP error 404](#http-error-404)
 * [HTTP error 400 - Provisioning server returned failure](#http-error-400---provisioning-server-returned-failure)
@@ -46,6 +47,9 @@ but if the final user want a better language descriptions and selection when pla
 
 - Install skin language packs of each language code you need (if are available)
 - Provide to Kodi the missing language code with description by using `Advancedsettings.xml`. Read Kodi Wiki to know how to do https://kodi.wiki/view/Advancedsettings.xml#languagecodes
+
+### Unable to initialize MediaDrm
+This error occurs when the device used has an invalid or corrupted DRM library, could be the case when you use a custom firmware, or running the application on a virtual environment. In any case it is an external problem not related to the add-on.
 
 ### HTTP error 403
 We know two common reasons that can lead to an HTTP error 403:
