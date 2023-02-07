@@ -1,1 +1,1 @@
-Feel free to add to or improve this Wiki space.
+If you want to improve the wiki, please inform the maintainers by opening an Issue to ask their approval, before editing.
