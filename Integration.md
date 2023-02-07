@@ -15,7 +15,6 @@ listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
-listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
