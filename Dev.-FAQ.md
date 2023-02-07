@@ -10,6 +10,7 @@ Errors:
 * [HTTP error 404](#http-error-404)
 * [HTTP error 400 - Provisioning server returned failure](#http-error-400---provisioning-server-returned-failure)
 * [License request - HTTP error 400](#license-request---http-error-400)
+* [License request - HTTP error 500](#license-request---http-error-500)
 
 ### Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings
 Most video services usually provide streams with language code in ISO 639-1 format, well accepted in Kodi (example `es` Spanish).
@@ -72,4 +73,7 @@ If you are trying to play a LIVE content, its possible that the manifest updatin
 Your device may have some problem with the DRM library, could happens for example when using Android custom ROM's.
 
 ### License request - HTTP error 400
-We suggest you to verify the headers set to the `inputstream.adaptive.license_key` parameter, may be missing or URL encoded in an incorrect way.
+We suggest you to verify the headers set to the `inputstream.adaptive.license_key` property, may be missing or URL encoded in an incorrect way.
+
+### License request - HTTP error 500
+This error can occurs when is missing some headers in the license request. An example could be `Content-Type: application/octet-stream` or for missing user agent. See `inputstream.adaptive.license_key` property to know how set the license headers.
