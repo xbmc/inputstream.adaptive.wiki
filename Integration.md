@@ -48,6 +48,24 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 # Properties
+* [inputstreamaddon / inputstream (mandatory)](#inputstreamaddon--inputstream-mandatory)
+* [inputstream.adaptive.manifest_type (mandatory)](#inputstreamadaptivemanifest_type-mandatory)
+* [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type)
+* [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key)
+* [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
+* [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers)
+* [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
+* [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
+* [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
+* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated]_
+* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter)
+* [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
+* [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
+* [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+
 
 ## inputstreamaddon / inputstream (mandatory)
 This property must be set to tell kodi to use **inputstream.adaptive** add-on to handle the stream
