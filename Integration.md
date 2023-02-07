@@ -35,7 +35,7 @@ license_headers = {
     'Origin': 'https://www.somesite.com'
 }
 from urllib.parse import urlencode
-license_config = {
+license_config = { # for Python < v3.7 you should use OrderedDict to keep order
     'license_server_url': 'https://license.server.com/licenserequest',
     'headers': urlencode(license_headers),
     'post_data': 'R{SSM}',
@@ -131,7 +131,7 @@ license_headers = {
 
 from urllib.parse import urlencode
 
-license_config = {
+license_config = { # for Python < v3.7 you should use OrderedDict to keep order
     'license_server_url': 'https://license.server.com/licenserequest',
     'headers': urlencode(license_headers),
     'post_data': 'R{SSM}',
