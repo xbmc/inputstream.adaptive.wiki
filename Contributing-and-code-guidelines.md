@@ -5,7 +5,13 @@ This project follow the same guidelines of Kodi (xbmc) repository, here some bas
 Pull request guidelines:
 - **All developments** occurs on the branch that reflect the last Kodi version under development (to match `master` branch on xbmc). If it needs backporting it can be done after it is at least approved on master.
 - **Use a coherent commit history**, when possible make sure each individual commit in your pull request is meaningful and organized in logical chunks. Tidy up and squash commits before submitting.
-- **Be descriptive, but concise**. The *pull request* and *commits* should have a useful title and follow the `[component(s)] Short description...` format. No, `[README.md] Update` is **not** descriptive enough. The *pull request* description should only contain information relevant to the change.
+- **Be descriptive, but concise**. The *pull request* and *commits* should have a useful title and follow the format:<br/>
+`[Component(s)] Short description...`<br/> where for _component_ could be for example the name of the modified class or other relative contexts<br/>
+if you are doing a backport add also "backport" as prefix:<br/>
+`[Backport][Component(s)] Short description...`<br/>
+something like this is **not** descriptive enough:<br/>
+`[README.md] Update`<br/>
+The *pull request* description should only contain information relevant to the change.
 
 You can read detailed updated guidelines from this file [CONTRIBUTING.md](https://github.com/xbmc/xbmc/blob/master/docs/CONTRIBUTING.md)
 
