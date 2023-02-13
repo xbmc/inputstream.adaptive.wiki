@@ -59,7 +59,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
-* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated]_
+* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated and removed on Kodi 21]_
 * [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter)
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
@@ -224,11 +224,11 @@ listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&para
 **On Kodi v19 or below:**<br/>
 Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).
 
-**From Kodi v20 or above:**<br/>
-Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.<br/>
-_Use this property to set headers to the manifests is a deprecated behaviour_ and will be removed in future,
-use `inputstream.adaptive.manifest_headers` instead.
+**On Kodi v20:**<br/>
+_Use this property to set headers to the manifests is a deprecated behaviour_, use `inputstream.adaptive.manifest_headers` instead.
 
+**From Kodi v21 or above:**<br/>
+Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.
 
 ```python
 listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
@@ -274,7 +274,8 @@ This property can override the user setting _Maximum bandwidth_, but only if the
 listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 ```
 
-_WARNING: ON **Kodi 20** THIS PROPERTY HAS BEEN DEPRECATED and will be replaced by another one, see page [[Stream selection types properties]] for more details._
+_WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v20** and is replaced by another one, see page [[Stream selection types properties]] for more details._
+_WARNING: THIS PROPERTY HAS BEEN REMOVED FROM **Kodi v21**._
 
 ## inputstream.adaptive.manifest_update_parameter
 Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
