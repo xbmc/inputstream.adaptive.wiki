@@ -24,3 +24,7 @@ We would also like to remind you other two points:
 
 * **Return character**, files must always be written by using the UNIX return character `LF`.
 * **Code format style**, when you apply a code change please always format your code by using the Clang-Format style. For example Visual Studio can automatically detect our Clang-Format rules and you can use CTRL+K+F shortcut keys to automatically apply the code style to the selected code lines.
+
+### Make backports of code
+A backport consists in to apply a recent update or fix to an older Kodi version.
+Generally only fixes are allowed to be backported, and only for the version prior to the one currently under development (relative to master branch on xbmc repository). Other specific situations can be evaluated by the team.
