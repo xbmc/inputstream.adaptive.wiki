@@ -55,11 +55,11 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-* [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[behaviour changed on Kodi 21]_
+* [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[see Kodi 20 deprecation, changes on Kodi 21]_
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
-* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 19, removed on Kodi 21]_
+* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter)
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
