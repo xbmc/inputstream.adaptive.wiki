@@ -139,6 +139,11 @@ license_config = { # for Python < v3.7 you should use OrderedDict to keep order
 }
 
 listitem.setProperty('inputstream.adaptive.license_key', '|'.join(license_config.values()))
+
+# if you prefer you can set the configuration directly as a single string,
+# just be careful to encode the fields in the appropriate way
+
+listitem.setProperty('inputstream.adaptive.license_key', 'https:\\www.licserver.com\data\example\{HASH}||b{SSM}b{SID}|B')
 ```
 
 ### Detailed explanation of the template fields
