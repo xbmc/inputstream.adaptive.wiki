@@ -2,6 +2,7 @@ This list provides helps and where possible solutions for problems that a develo
 
 Problems:
 * [Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings](#streams-language-names-displayed-with-wrongincomplete-descriptions-on-kodi-osd-settings)
+* [How to get downloaded manifests files](#how-to-get-downloaded-manifests-files)
 
 Errors:
 * [Decrypt Sample returns failure!](#decrypt-sample-returns-failure)
@@ -49,6 +50,11 @@ but if the final user want a better language descriptions and selection when pla
 
 - Install skin language packs of each language code you need (if are available)
 - Provide to Kodi the missing language code with description by using `Advancedsettings.xml`. Read Kodi Wiki to know how to do https://kodi.wiki/view/Advancedsettings.xml#languagecodes
+
+### How to get downloaded manifests files
+To save downloaded stream manifests to disk during playback, open the settings and in the _Expert_ category enable _Save stream manifests_.
+The files will be stored in the [user data folder](https://kodi.wiki/view/Userdata) of InputStream Adaptive.
+Each manifest file will be saved in sequential download order using timestamps, the filename can also be identified in the Kodi debug log to verify when it was saved.
 
 ### Decrypt Sample returns failure!
 This error may occurs when the `inputstream.adaptive.license_key` property is configured with wrong content, then may happen that the video plays for a few seconds before stopping with this error. We suggest you investigate the HTTP requests/responses of your video service provider, in order to understand the right license configuration.
