@@ -185,9 +185,9 @@ NOTE: For HLS encrypted as AES-128 is supported key URL in playlist.
 
 ### Default behaviour when `license_key` parameter is not set
 The template field will be filled as:
-* Widevine: `[license server URL] | Content-Type=application/octet-stream | R{SSM} |`
-* PlayReady: `[license server URL] | Content-Type=text/xml&SOAPAction=http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense | R{SSM} |`
-* WisePlay: `[license server URL] | Content-Type=application/json | R{SSM} |`
+* Widevine: `[license server URL] | Content-Type=application/octet-stream | R{SSM} | R`
+* PlayReady: `[license server URL] | Content-Type=text/xml&SOAPAction=http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense | R{SSM} | R`
+* WisePlay: `[license server URL] | Content-Type=application/json | R{SSM} | R`
 
 ## inputstream.adaptive.license_data
 Allow to specify the license initialization data.
