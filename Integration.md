@@ -124,6 +124,10 @@ The **license_key** parameter is composed by a string template with 4 fields sep
 
 `[license server URL] | [Headers] | [Post-Data] | [Response-Data]` (without spaces)
 
+For HLS AES encrypted with key URL, the **license_key** parameter works this way, taking into account only the first two template fields:
+
+`[parameters to append to the key URL] | [Key URL Headers] ||` (without spaces)
+
 ### Configuration example
 
 ```py
