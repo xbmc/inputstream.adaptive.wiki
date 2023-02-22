@@ -32,6 +32,7 @@ listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 license_headers = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
+    'Content-Type': 'application/octet-stream',
     'Origin': 'https://www.somesite.com'
 }
 from urllib.parse import urlencode
@@ -133,6 +134,7 @@ For HLS AES encrypted with key URL, the **license_key** parameter works this way
 ```py
 license_headers = {
     'header-name': 'header-value',
+    'Content-Type': 'application/octet-stream',
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
     'Origin': 'https://www.somesite.com'
 }
