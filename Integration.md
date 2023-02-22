@@ -47,10 +47,10 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 # Properties
-* [inputstreamaddon / inputstream (mandatory)](#inputstreamaddon--inputstream-mandatory)
-* [inputstream.adaptive.manifest_type (mandatory)](#inputstreamadaptivemanifest_type-mandatory)
-* [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type)
-* [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key)
+* [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
+* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory]
+* [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
+* [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key) [mandatory for some DRM encrypted media]
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
@@ -66,7 +66,9 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 
 
-## inputstreamaddon / inputstream (mandatory)
+## inputstreamaddon / inputstream
+_[mandatory]_
+
 This property must be set to tell kodi to use **inputstream.adaptive** add-on to handle the stream
 
 For Kodi 19.x and above:
@@ -79,7 +81,9 @@ For Kodi 18.x:
 listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
 ```
 
-## inputstream.adaptive.manifest_type (mandatory)
+## inputstream.adaptive.manifest_type
+_[mandatory]_
+
 Specify the manifest type of the media stream.
 
 Possible values are:
@@ -96,7 +100,7 @@ listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ***note 2:** _HLS is currently limited to multi-bitrate playlists only._
 
 ## inputstream.adaptive.license_type
-[mandatory for DRM encrypted media]  
+_[mandatory for DRM encrypted media]  _
 
 Specify which DRM system should be used, possible values are:
 
@@ -111,7 +115,7 @@ listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 ```
 
 ## inputstream.adaptive.license_key
-[mandatory for DRM encrypted media]  
+_[mandatory for some DRM encrypted media]_
 
 Specify the license_key to configure how InputStream Adaptive handle the DRM license for the decryption.
 Following guidelines can only be used for Widevine / WisePlay DRM's, The PlayReady DRM do not support this parameter, because license-URL is part of the PlayReady WRM header.
