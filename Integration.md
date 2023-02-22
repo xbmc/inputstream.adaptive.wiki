@@ -125,7 +125,7 @@ The **license_key** parameter is composed by a string template with 4 fields sep
 
 `[license server URL] | [Headers] | [Post-Data] | [Response-Data]` (without spaces)
 
-For HLS AES encrypted with key URL, the **license_key** parameter works this way, taking into account only the first two template fields:
+NOTE: For _HLS AES encrypted_, the key URL is supported in the HLS playlist, and for this use case the **license_key** parameter works this way, taking into account only the first two template fields:
 
 `[parameters to append to the key URL] | [Key URL Headers] ||` (without spaces)
 
@@ -190,8 +190,6 @@ Specify how handle the data of HTTP license response:
 * `J`[license tokens] if the response payload is in JSON format. You must specify the license tokens names to allow inputstream.adaptive searches for the  license key and optionally the HDCP limit. The tokens must be separated by `;`. The first token must be for the key license, the second one, optional, for the HDCP limit. The HDCP limit is the result of resolution width multiplied for its height. For example to limit until to 720p: 1280x720 the result will be 921600.
 * `BJ`[license tokens] same meaning of _J[license tokens]_ but the JSON is encoded as base64.
 * `HB` if the response payload is after two return chars `\r\n\r\n` in binary raw format.
-
-NOTE: For HLS encrypted as AES-128 is supported key URL in playlist.
 
 ### Default behaviour when `license_key` parameter is not set
 The template field will be filled as:
