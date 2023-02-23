@@ -54,7 +54,7 @@ but if the final user want a better language descriptions and selection when pla
 ### How to get downloaded manifests files
 To save downloaded stream manifests to disk during playback, open the settings and in the _Expert_ category enable _Save stream manifests_.
 The files will be stored in the [user data folder](https://kodi.wiki/view/Userdata) of InputStream Adaptive.
-Each manifest file will be saved in sequential download order using timestamps, the filename can also be identified in the Kodi debug log to verify when it was saved.
+Each manifest file will be saved in sequential download order using timestamps, the filename can also be identified in the Kodi debug log to verify when it was saved. All manifest files will be deleted at the start of each video playback.
 
 ### Decrypt Sample returns failure!
 This error may occurs when the `inputstream.adaptive.license_key` property is configured with wrong content, then may happen that the video plays for a few seconds before stopping with this error. We suggest you investigate the HTTP requests/responses of your video service provider, in order to understand the right license configuration.
