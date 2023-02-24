@@ -11,7 +11,7 @@ if you are doing a backport add also "backport" as prefix:<br/>
 `[Backport][Component(s)] Short description...`<br/>
 something like this is **not** descriptive enough:<br/>
 `[README.md] Update`<br/>
-The *pull request* description should only contain information relevant to the change.
+The *pull request* description should only contain information relevant to the change by using our PR template schema.
 
 You can read detailed updated guidelines from this file [CONTRIBUTING.md](https://github.com/xbmc/xbmc/blob/master/docs/CONTRIBUTING.md)
 
