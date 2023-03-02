@@ -3,6 +3,7 @@ This list provides helps and where possible solutions for problems that a develo
 Problems:
 * [Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings](#streams-language-names-displayed-with-wrongincomplete-descriptions-on-kodi-osd-settings)
 * [How to get downloaded manifests files](#how-to-get-downloaded-manifests-files)
+* [How to debug license data](#how-to-debug-license-data)
 
 Errors:
 * [Decrypt Sample returns failure!](#decrypt-sample-returns-failure)
@@ -55,6 +56,19 @@ but if the final user want a better language descriptions and selection when pla
 To save downloaded stream manifests to disk during playback, open the settings and in the _Expert_ category enable _Save stream manifests_.
 The files will be stored in the [user data folder](https://kodi.wiki/view/Userdata) of InputStream Adaptive.
 Each manifest file will be saved in sequential download order using timestamps, the filename can also be identified in the Kodi debug log to verify when it was saved. All existing manifest files will be deleted at the start of each video playback.
+
+### How to debug license data
+You can debug license data by enabling _Save license data_ from the add-on Expert settings.
+If enabled, the license data will be saved to disk when playback starts, these files will be stored in the "cdm" folder under [Kodi data folder](https://kodi.wiki/view/Kodi_data_folder).
+
+Filenames are composed as: CDM_identifier.type_of_data
+
+Some Widewine examples:
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.challenge -> The challenge data used
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.init -> The initial (pssh) data used for the license request
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.response -> The license response
+
+Every time a new video is played, these files will be overwritten.
 
 ### Decrypt Sample returns failure!
 This error may occurs when the `inputstream.adaptive.license_key` property is configured with wrong content, then may happen that the video plays for a few seconds before stopping with this error. We suggest you investigate the HTTP requests/responses of your video service provider, in order to understand the right license configuration.
