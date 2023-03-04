@@ -6,11 +6,13 @@ MP4, TS, WEBM
 - AVC / H.264
 - HEVC / H.265 (**NOTE: DRM content decoding supported only on Android devices**)
 - VP9
-- AV1 (**NOTE: Available from Kodi v20, currently tested with unencrypted streams only**)
+- AV1 (**NOTE: Kodi v20 or above**)
 
 The hardware video decoding on DRM protected videos is available on Android devices with Widevine L1.
 
 Dolby vision / HDR are supported but require suitable hardware.
+
+On non-Android systems are supported codec profiles with 8 bit color depth, 10/12 bit color depth are supported from Kodi 21 or above.
 
 # Audio codecs
 
