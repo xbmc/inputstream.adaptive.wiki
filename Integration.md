@@ -101,7 +101,7 @@ listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ***note 2:** _HLS is currently limited to multi-bitrate playlists only._
 
 ## inputstream.adaptive.license_type
-_[mandatory for DRM encrypted media]  _
+_[mandatory for DRM encrypted media]_
 
 Specify which DRM system should be used, possible values are:
 
@@ -240,7 +240,8 @@ listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&para
 Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).
 
 **On Kodi v20:**<br/>
-_Use this property to set headers to the manifests is a deprecated behaviour_, use `inputstream.adaptive.manifest_headers` instead.
+Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).<br/>
+_NOTE: Use this property to set headers to the manifests is a deprecated behaviour_, use `inputstream.adaptive.manifest_headers` instead.
 
 **From Kodi v21 or above:**<br/>
 Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.
@@ -272,7 +273,7 @@ listitem.setProperty('inputstream.adaptive.license_flags', 'persistent_storage')
 ```
 
 ## inputstream.adaptive.play_timeshift_buffer
-Allow to start playing a LIVE stream from the beginning of the buffer instead of its end.
+Allow to start playing a LIVE stream from the beginning of the buffer instead of its end, useful for example for sports channels.
 
 Possible values are: `true` / `false` (default)
 
@@ -289,7 +290,7 @@ This property can override the user setting _Maximum bandwidth_, but only if the
 listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 ```
 
-_WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v20** and is replaced by another one, see page [[Stream selection types properties]] for more details._
+_WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v20** and is replaced by another one, see page [[Stream selection types properties]] for more details._<br/>
 _WARNING: THIS PROPERTY HAS BEEN REMOVED FROM **Kodi v21**._
 
 ## inputstream.adaptive.manifest_update_parameter
