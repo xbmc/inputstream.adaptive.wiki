@@ -36,7 +36,7 @@ After this you can build with success.
 </details>
 
 <details>
-<summary><b>Build on Raspbian for Raspberry Pi</b><sup> [click to expand]</sup></summary>
+<summary><b>Build on Raspbian for Raspberry Pi (instructions may be outdated)</b><sup> [click to expand]</sup></summary>
 <p>
 
 ### Prerequisites
