@@ -283,14 +283,14 @@ listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
 ## inputstream.adaptive.live_delay ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-Intended for LIVE contents, set a delay from the live edge, this may be used to mitigate problems caused by a player that requests segments that do not exist yet (getting http 404 errors or cause buzzing audio). A reasonable value may be 2 to 4 times the segment duration, but not smaller than 16 seconds.
+Intended for LIVE contents, set a delay from the live edge, this may be used to mitigate problems caused by a player that requests segments that do not exist yet (getting http 404 errors or causing audio buzzing). A reasonable value may be 2 to 4 times the segment duration, but not smaller than 16 seconds.
 
 Be aware that some manifest types already include the configuration of this properity, so set this property will override the manifest value (if any).
 
 Possible values are: a number greater or equal than `16` (default), lower values are so ignored.
 
 ```python
-listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', '16')
+listitem.setProperty('inputstream.adaptive.live_delay', '16')
 ```
 
 ## inputstream.adaptive.max_bandwidth
