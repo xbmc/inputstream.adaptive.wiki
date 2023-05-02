@@ -60,6 +60,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
+* [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter)
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
@@ -279,6 +280,17 @@ Possible values are: `true` / `false` (default)
 
 ```python
 listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
+```
+
+## inputstream.adaptive.live_delay ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Intended for LIVE contents, set a delay from the live edge, this may be used to mitigate problems caused by a player that requests segments that do not exist yet (getting http 404 errors or cause buzzing audio). A reasonable value may be 2 to 4 times the segment duration, but not smaller than 16 seconds.
+
+Be aware that some manifest types already include the configuration of this properity, so set this property will override the manifest value (if any).
+
+Possible values are: a number greater or equal than `16` (default), lower values are so ignored.
+
+```python
+listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', '16')
 ```
 
 ## inputstream.adaptive.max_bandwidth
