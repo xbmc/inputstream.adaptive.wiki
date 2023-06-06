@@ -2,7 +2,7 @@ This can be useful when you need to manipulate manifests and/or licenses, or whe
 
 ### Prerequisites
 
-All this is possible by implementing a proxy in your python add-on (ofc you can also use other ways), then you need:
+All this is possible by implementing a proxy service in your python add-on (ofc you can also use other ways), then you need:
 - Implement a service add-on instance ([Kodi service add-ons Wiki](https://kodi.wiki/view/Service_add-ons))
 - Implement an HTTP server (running on localhost inside the add-on service instance)
 
@@ -25,7 +25,7 @@ The part so far relevant here, are two properties:
 - `listitem = xbmcgui.ListItem(path=mpd_url)`
 
 This set the address where to get the manifest, the http requests are always of type GET.
-So the `mpd_url` must contains the address of your http server and eventually other arguments required for your purposes. 
+So the `mpd_url` must contains the address of your http proxy server and eventually other arguments required for your purposes. 
 
 Example:
 `http://127.0.0.1:{port}/manifest?id=234324`
@@ -33,13 +33,13 @@ Example:
 - `listitem.setProperty('inputstream.adaptive.license_key', lic_url)`
 
 This set the address where to get the license, the http requests are always of type POST.
-So the `lic_url` must contains the address of your http server and eventually other arguments required for your purposes. 
+So the `lic_url` must contains the address of your http proxy server and eventually other arguments required for your purposes. 
 
 Example:
 `http://127.0.0.1:{port}/license?id=234324`
 
 
-### How to make a python proxy http server
+### How to make a python http proxy server
 
 From this example you can understand how to interact with ISA.
 There are many examples on the net to make a http server, perhaps the best way is implement a custom http server.
