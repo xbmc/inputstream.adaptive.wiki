@@ -14,7 +14,7 @@ listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
-listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
@@ -27,7 +27,7 @@ listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
-listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21
 listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 license_headers = {
@@ -49,7 +49,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 # Properties
 * [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
-* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory]
+* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, deprecated on Kodi 21]
 * [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
 * [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key) [mandatory for some DRM encrypted media]
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
@@ -84,7 +84,7 @@ listitem.setProperty('inputstreamaddon', 'inputstream.adaptive')
 ```
 
 ## inputstream.adaptive.manifest_type
-_[mandatory]_
+_[mandatory, until to Kodi v20]_
 
 Specify the manifest type of the media stream.
 
@@ -97,9 +97,7 @@ Possible values are:
 listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ```
 
-***note 1:** _CBCS mode is implemented on Kodi 20 and above._
-
-***note 2:** _HLS is currently limited to multi-bitrate playlists only._
+WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, because the manifest type is now auto-detected. If you have experienced problems by removing this property by using proxy to manipulate manifests, more likely you miss to add the appropriate header in proxy manifest HTTP response, read "[How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)" page for more details. 
 
 ## inputstream.adaptive.license_type
 _[mandatory for DRM encrypted media]_
