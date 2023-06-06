@@ -49,7 +49,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 # Properties
 * [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
-* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, deprecated on Kodi 21]
+* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21_]
 * [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
 * [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key) [mandatory for some DRM encrypted media]
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
