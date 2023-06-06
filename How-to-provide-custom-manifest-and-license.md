@@ -53,7 +53,7 @@ To allow ISA detect the manifest type correctly and faster way, you need to add 
 The accepted values to be used are standard, choose the appropriate one for your use case:
 - MPEG DASH manifest: `application/dash+xml`
 - HLS manifest: `application/vnd.apple.mpegurl`
-- SmoothStreaming: `application/vnd.ms-sstr+xml`
+- Smooth Streaming manifest: `application/vnd.ms-sstr+xml`
 
 ```python
 try:  # Python 3
