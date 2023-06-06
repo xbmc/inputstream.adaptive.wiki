@@ -48,6 +48,13 @@ The server must be started within the add-on service instance.
 
 If your add-on service runs multiple features you need to enclose the http server within a separate thread.
 
+#### Important add "content-type" header in the manifest proxy response
+To allow ISA detect the manifest type correctly and faster way, you need to add the `content-type` header in the proxy manifest response.
+The accepted values to be used are standard, choose the appropriate one for your use case:
+- MPEG DASH manifest: `application/dash+xml`
+- HLS manifest: `application/vnd.apple.mpegurl`
+- SmoothStreaming: `application/vnd.ms-sstr+xml`
+
 ```python
 try:  # Python 3
     from http.server import BaseHTTPRequestHandler
@@ -84,7 +91,7 @@ class SimpleHTTPRequestHandler(BaseHTTPRequestHandler):
             # Call your method to do the magic to generate DASH manifest data
             manifest_data = b'my manifest data'
             self.send_response(200)
-            self.send_header('Content-type', 'application/xml')
+            self.send_header('content-type', 'application/dash+xml')
             self.end_headers()
             self.wfile.write(manifest_data)
         except Exception:
