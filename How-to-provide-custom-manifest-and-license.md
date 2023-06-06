@@ -1,21 +1,19 @@
-This is useful in the cases where it is not possible to get the manifests or licenses from a direct web url.
-
-For example, it might be useful when you need to build a MPD DASH file content or license content, autonomously, as a result of other calls to VOD services.
+This can be useful when you need to manipulate manifests and/or licenses, or when it is not possible to get the manifests or licenses from a direct web url and you need to make them yourself. In this case, a proxy can be implemented as an intermediary between ISAdaptive and your video service server.
 
 ### Prerequisites
 
-All this is possible by implementing a proxy in your add-on, then you need:
+All this is possible by implementing a proxy in your python add-on (ofc you can also use other ways), then you need:
 - Implement a service add-on instance ([Kodi service add-ons Wiki](https://kodi.wiki/view/Service_add-ons))
 - Implement an HTTP server (running on localhost inside the add-on service instance)
 
 #### Working scheme to understand the order of things
 
-1) User play a video, Kodi "coordinate" the video request with ISA
-2) ISA ask the manifest to your HTTP server endpoint
-3) Your HTTP server does the magic to create the DASH file content and return it to the ISA HTTP request
-4) (If set) The ISA now ask for a license to your HTTP server endpoint
-5) Your HTTP server does the magic to create the license content and return it to the ISA HTTP request
-6) Now Kodi will play the video
+1) User play a video, Kodi starts ISAdaptive
+2) ISA ask the manifest to your proxy endpoint
+3) Your proxy does the magic to provide the manifest content (e.g. DASH) and return it to the ISA as HTTP response
+4) (If set) The ISA now ask for a license to your proxy endpoint
+5) Your HTTP server does the magic to create the license content and return it to the ISA as HTTP response
+6) Now Kodi will play the video by using ISA demuxer
 
 
 ### Configure your ListItem to be played
