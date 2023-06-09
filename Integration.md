@@ -89,8 +89,8 @@ _[mandatory, until to Kodi v20]_
 Specify the manifest type of the media stream.
 
 Possible values are:
-- `mpd` for MPEG-DASH ***note 1**
-- `hls` for HLS - HTTP Live Streaming ***note 2**
+- `mpd` for MPEG-DASH
+- `hls` for HLS - HTTP Live Streaming
 - `ism` for Microsoft Smooth Streaming Media
 
 ```python
