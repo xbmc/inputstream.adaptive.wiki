@@ -55,6 +55,8 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21]_
+* [inputstream.adaptive.manifest_upd_params](#inputstreamadaptivemanifest_upd_params-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[see Kodi 20 deprecation, changes on Kodi 21]_
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
@@ -62,7 +64,6 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
 * [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
-* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter)
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
@@ -225,6 +226,38 @@ For protocols like HLS, the headers will be applied to all manifest urls childre
 listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
 ```
 
+## inputstream.adaptive.manifest_update_parameter
+_WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, please use `manifest_upd_params` instead._
+
+This property force enable manifest updates for LIVE contents after each segment played, but usually it should be enabled automatically.
+In some cases could be used to solve HTTP error 404 when download the segments due to missing updates.
+
+WARNING: If your MPEG-DASH manifest have the `Location` tag, you should not enable it, because the two ways are in conflict.<br/>
+WARNING: Do not enable it with VOD type manifest.
+
+### To enable the manifest update
+Set `full` as value.
+_WARNING: THE "full" BEHAVIOUR PARAM HAS BEEN REMOVED ON **Kodi v21**._
+
+### To enable the manifest update and customize URL parameters
+For MPEG-DASH manifest, you can enable and also customize the URL parameters for the manifest HTTP request.
+
+Just set as value the URL paramenters to be add, URL encoded. In order to work you must add also the placeholder `$START_NUMBER$` to set the next segment start number in the URL parameter.
+
+Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
+
+```python
+listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
+```
+
+## inputstream.adaptive.manifest_upd_params ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
+This property allows parameters to be added to the URL used to request manifest updates in LIVE content. Currently supported for DASH manifest only.
+
+Placeholder `$START_NUMBER$`: if required by video service, it can be used to specify the next segment start number in a URL parameter.
+
+```python
+listitem.setProperty('inputstream.adaptive.manifest_upd_params', '?foo=bar&baz=qux&start_seq=$START_NUMBER$')
+```
 
 ## inputstream.adaptive.stream_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP parameters to be used to download streams (audio/video/subtitles).
@@ -302,27 +335,6 @@ listitem.setProperty('inputstream.adaptive.max_bandwidth', '100000000000')
 
 _WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v20** and is replaced by another one, see page [[Stream selection types properties]] for more details._<br/>
 _WARNING: THIS PROPERTY HAS BEEN REMOVED FROM **Kodi v21**._
-
-## inputstream.adaptive.manifest_update_parameter
-Allow to update the manifest for LIVE contents after each segment played. Usually will be enabled automatically.
-In some cases could be used to solve HTTP error 404 when download the segments.
-
-WARNING: If your MPEG-DASH manifest have the `Location` tag, you should not enable it, because the two ways are in conflict.<br/>
-WARNING: Do not enable it with VOD type manifest.
-
-### To enable the manifest update
-Set `full` as value.
-
-### To enable the manifest update and customize URL parameters
-For MPEG-DASH manifest, you can enable and also customize the URL parameters for the manifest HTTP request.
-
-Just set as value the URL paramenters to be add, URL encoded. In order to work you must add also the placeholder `$START_NUMBER$` to set the next segment start number in the URL parameter.
-
-Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
-
-```python
-listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
-```
 
 ## inputstream.adaptive.original_audio_language
 Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
