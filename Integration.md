@@ -232,7 +232,6 @@ _WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, please use `manifes
 This property force enable manifest updates for LIVE contents after each segment played, but usually it should be enabled automatically.
 In some cases could be used to solve HTTP error 404 when download the segments due to missing updates.
 
-WARNING: If your MPEG-DASH manifest have the `Location` tag, you should not enable it, because the two ways are in conflict.<br/>
 WARNING: Do not enable it with VOD type manifest.
 
 ### To enable the manifest update
