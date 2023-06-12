@@ -236,7 +236,7 @@ WARNING: Do not enable it with VOD type manifest.
 
 ### To enable the manifest update
 Set `full` as value.
-_WARNING: THE "full" BEHAVIOUR PARAM HAS BEEN REMOVED ON **Kodi v21**._
+_WARNING: THE "full" BEHAVIOUR PARAM HAS BEEN REMOVED ON **Kodi v21** because now enabled by default, so when the `MPD.Type` is dynamic (live content)._
 
 ### To enable the manifest update and customize URL parameters
 For MPEG-DASH manifest, you can enable and also customize the URL parameters for the manifest HTTP request.
