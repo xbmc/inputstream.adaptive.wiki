@@ -13,7 +13,7 @@ _Using virtual machines to play DRM videos is not recommended and may cause prob
 The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
 
 * MPEG-DASH `.mpd`
-* HLS `.m3u8` (currently limited to multi-bitrate playlists only; streams with only audio is not full supported)
+* HLS `.m3u8` (currently limited to multi-bitrate playlists only; playlist with audio stream only is not full supported)
 * Microsoft Smooth Streaming `.ism`
 
 ### Supported encryptions
