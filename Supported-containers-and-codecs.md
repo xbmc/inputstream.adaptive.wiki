@@ -20,7 +20,7 @@ Dolby vision / HDR are supported but require suitable hardware.
 
 ### Color depth
 - Until Kodi 20 non-Android systems, are limited to codec profiles with 8 bit color depth.
-- From Kodi 21 and above, are supported codec profiles until 10/12 bit color depth.
+- From Kodi 21 and above, are supported codec profiles until 12 bit color depth on all systems.
 
 # Audio codecs
 
