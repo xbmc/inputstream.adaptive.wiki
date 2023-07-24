@@ -18,7 +18,9 @@ The hardware video decoding on DRM protected videos is available on Android devi
 
 Dolby vision / HDR are supported but require suitable hardware.
 
-On non-Android systems are supported codec profiles with 8 bit color depth, 10/12 bit color depth are supported from Kodi 21 or above.
+### Color depth
+- Until Kodi 20 non-Android systems, are limited to codec profiles with 8 bit color depth.
+- From Kodi 21 and above, are supported codec profiles until 10/12 bit color depth.
 
 # Audio codecs
 
