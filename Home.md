@@ -13,8 +13,11 @@ _Using virtual machines to play DRM videos is not recommended and may cause prob
 The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
 
 * MPEG-DASH `.mpd`
-* HLS `.m3u8` (currently limited to multi-bitrate playlists only; playlist with audio stream only is not full supported)
+* HLS `.m3u8` ***note 1 - note 2**
 * Microsoft Smooth Streaming `.ism`
+
+***note 1:** _HLS manifest support is currently limited to multivariant (multi-bitrate) playlist only._<br/>
+***note 2:** _HLS manifest with audio stream only, is supported from Kodi 21 and above._
 
 ### Supported encryptions
 * MPEG-DASH: AES-128 CTR (cenc mode), AES-128 CBC (cbcs mode) ***note 1**
