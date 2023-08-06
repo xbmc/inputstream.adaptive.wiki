@@ -9,3 +9,6 @@ This list shows some of the most common known:
 - DASH with `SegmentTemplate` having `publishTime`/`presentationTimeOffset`, are not implemented and may cause wrong playback due to wrong timing.
 - HLS with a video TS stream having multiple included audio streams is not supported.
 - DASH with multiple `BaseURL` tags are not supported, only the first `BaseURL` will be considered, but if for some reason fails dont exists any fallback to the others and playback may be stop.
+- HLS with Playready DRM encryption is not supported.
+
+This list is only illustrative, these features may be implemented in the future but there is no timeline, any help to improve this component is valuable.
