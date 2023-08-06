@@ -13,6 +13,7 @@
 - [[Resolution limits for playable streams]]
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
+- [[Known unsupported features]]
 
 **Development**
 - [[Contributing and code guidelines]]
