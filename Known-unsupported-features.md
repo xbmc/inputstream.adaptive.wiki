@@ -1,7 +1,7 @@
 There are a lot of protocols features, most of them are partially supported or not implemented and cause bad/wrong playback.
 
 This list shows some of the most common known:
-- DASH Live: `UTCTiming` tag not supported, cause bad playback like bad buffering or playback stop, due to bad manifest updates.
+- DASH Live: `UTCTiming` tag not supported, cause bad playback like bad buffering or playback stop, due to bad timing on manifest updates.
 - DASH with multi-periods: Are not well supported, video with e.g. ADS contents may stuck playback.
 - HLS with DISCONTINUTIES: Are not well supported, video with e.g. ADS contents may stuck playback.
 - DASH with audio included to video stream: Not supported.
