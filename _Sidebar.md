@@ -13,6 +13,7 @@
 - [[Resolution limits for playable streams]]
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
+- [[Widevine ARM64 support]]
 - [[Known unsupported features]]
 
 **Development**
