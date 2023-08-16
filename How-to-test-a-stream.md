@@ -2,13 +2,12 @@ You can tell kodi to select inputstream.adaptive for playing your multi-bitrate 
 (https://kodi.wiki/view/Internet_video_and_audio_streams). This can be useful for example to check whether the stream is executed correctly without the use of add-ons.
 
 Basically you have to create a text file with `.strm` extension,
-each property is added with the prefix `#KODIPROP:` before the link, which content should look like this examples:
+each property is added with the prefix `#KODIPROP:` before the link, the contents should be similar to these examples:
 
 MPD example:
 ```
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 https://the/url/to/file.mpd
 ```
 
@@ -16,11 +15,10 @@ HLS example:
 ```
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 https://the/url/to/file.m3u8
 ```
 
-All ISAdaptive properties are listed on [[Integration]] page.
+We suggest reading the [[Integration]] page to see all available configuration properties.
 
 
 Another way to test streams, is to use some online players such as:
