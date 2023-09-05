@@ -198,11 +198,11 @@ The template field will be filled as:
 * WisePlay: `[license server URL] | Content-Type=application/json | R{SSM} | R`
 
 ## inputstream.adaptive.license_data
-Allow to specify the license initialization data.
+Allow to specify the PSSH initialization license data.
 
-Can be used for _Microsoft Smooth Streaming_ and when a _MPEG-DASH_ manifest do not specify the `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme per URN. This data must be encoded base64.
+Can be used when a _MPEG-DASH_ manifest do not specify the `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme for a specific DRM. The data provided must be encoded as base64.
 
-The placeholder `{KID}` can be used to specify where to inject the default KID into the licence data, it must also be base64 encoded with the data.
+The placeholder `{KID}` can be used to specify where to inject the default KID into the initialization data, it must also be base64 encoded with the data.
 
 ```python
 listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
