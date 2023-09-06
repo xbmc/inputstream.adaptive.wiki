@@ -202,7 +202,8 @@ Allow to specify the PSSH initialization license data.
 
 Can be used when a _MPEG-DASH_ manifest do not specify the `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme for a specific DRM. The data provided must be encoded as base64.
 
-The placeholder `{KID}` can be used to specify where to inject the default KID into the initialization data, it must also be base64 encoded with the data.
+~The placeholder `{KID}` can be used to specify where to inject the default KID into the initialization data, it must also be base64 encoded with the data.~<br/>
+WARNING: Due to its limited and specific use case, moreover for a difficult future maintenances, the placeholder `{KID}` HAS BEEN REMOVED FROM Kodi v21. We discourage its use even on older versions of Kodi, as the KID obtained is specifically limited only to some DASH PlayReady ContentProtection tags.
 
 ```python
 listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
