@@ -41,5 +41,5 @@ NOTE: There is no support for DRM encrypted audio streams.
 - WebVTT - Web Video Text Tracks as "MP4" (ISO/IEC 14496-30:2014) format type ***note 2**
 - DVB - Digital Video Broadcasting subtitle stream (MPEG-2 Transport Stream, TS-MPEG)
 
-**note 1:** Support limited to text only, and does not guarantee correct display.<br/>
+**note 1:** Support limited to text only, and does not guarantee correct display. Currently can be read XML TTML, ISO BMFF TTML is partially supported.<br/>
 **note 2:** The full support has been added on Kodi 20. (Kodi versions prior to v20 still use a dummy parser limited to text only, and does not guarantee correct display of subtitles)
