@@ -209,6 +209,8 @@ WARNING: Due to its limited and specific use case, moreover for a difficult futu
 listitem.setProperty('inputstream.adaptive.license_data', 'base64data')
 ```
 
+_**WARNING: Currently there are undocumented mixed features of this property that some old add-on may use, these will be reviewed and changed in the future versions, so may break your addon. But genarally speaking the main purpose to set the initialization PSSH data will be kept.**_
+
 ## inputstream.adaptive.manifest_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP parameters to be used to download the manifests.
 
