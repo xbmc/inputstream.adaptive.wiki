@@ -297,7 +297,7 @@ listitem.setProperty('inputstream.adaptive.server_certificate', 'certificate_dat
 Can be used to force some behaviours.
 
 Possible values are:
-- `'persistent_storage'`: To force the server certificate
+- `'persistent_storage'`: To force the server certificate (available only on OS's other than Android)
 - `'force_secure_decoder'`: To force secure decoder
 
 More than one flag can be set, you can separate by comma.
