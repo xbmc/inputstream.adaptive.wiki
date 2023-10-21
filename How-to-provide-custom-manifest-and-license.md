@@ -27,16 +27,20 @@ The part so far relevant here, are two properties:
 This set the address where to get the manifest, the http requests are always of type GET.
 So the `mpd_url` must contains the address of your http proxy server and eventually other arguments required for your purposes. 
 
+_Important:_ It is strongly recommended, to add to the address as the first directory a folder that uses the name of your add-on (see `add-on_name` in the example). This allows ISAdaptive to distinguish the add-on that hosts the proxy, because multiple add-ons can use the same address and port.
+
 Example:
-`http://127.0.0.1:{port}/manifest?id=234324`
+`http://127.0.0.1:{port}/addon_name/manifest?id=234324`
 
 - `listitem.setProperty('inputstream.adaptive.license_key', lic_url)`
 
 This set the address where to get the license, the http requests are always of type POST.
 So the `lic_url` must contains the address of your http proxy server and eventually other arguments required for your purposes. 
 
+_Important:_ It is strongly recommended, to add to the address as the first directory a folder that uses the name of your add-on (see `add-on_name` in the example). This allows ISAdaptive to distinguish the add-on that hosts the proxy, because multiple add-ons can use the same address and port.
+
 Example:
-`http://127.0.0.1:{port}/license?id=234324`
+`http://127.0.0.1:{port}/addon_name/license?id=234324`
 
 
 ### How to make a python http proxy server
