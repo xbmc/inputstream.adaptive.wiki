@@ -226,8 +226,10 @@ Specifies the HTTP headers to be used to download manifests.
 For protocols like HLS, the headers will be applied to all manifest urls childrens.
 
 ```python
-listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
 ```
+
+NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
 
 ## inputstream.adaptive.manifest_update_parameter
 _WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, please use `manifest_upd_params` instead._
@@ -281,9 +283,10 @@ _NOTE: Use this property to set headers to the manifests is a deprecated behavio
 Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.
 
 ```python
-listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&Cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
 ```
 
+NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
 
 ## inputstream.adaptive.server_certificate
 Specifies a server certificate to be used to encrypt messages to the license server. Should be encoded as Base64.
