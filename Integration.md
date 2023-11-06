@@ -188,7 +188,8 @@ Specify how handle the data of HTTP license response:
 * Not specified, or, `R` if the response payload is in binary raw format
 * `B` if the response payload is encoded as base64
 * `J`[license tokens] if the response payload is in JSON format. You must specify the license tokens names to allow inputstream.adaptive searches for the  license key and optionally the HDCP limit. The tokens must be separated by `;`. The first token must be for the key license, the second one, optional, for the HDCP limit. The HDCP limit is the result of resolution width multiplied for its height. For example to limit until to 720p: 1280x720 the result will be 921600.
-* `BJ`[license tokens] same meaning of _J[license tokens]_ but the JSON is encoded as base64.
+* `JB`[license tokens] same meaning of _J[license tokens]_ but the value contained in the JSON path is encoded as base64.
+* `BJ`[license tokens] same meaning of _J[license tokens]_ but the JSON is encoded as base64 and the value contained in the JSON path is raw.
 * `HB` if the response payload is after two return chars `\r\n\r\n` in binary raw format.
 
 ### Default behaviour when `license_key` parameter is not set
