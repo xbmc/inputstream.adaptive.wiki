@@ -27,4 +27,4 @@ We would also like to remind you other two points:
 
 ### Make backports of code
 A backport consists in to apply a recent update or fix to an older Kodi version.
-Generally only fixes are allowed to be backported, and only for the version prior to the one currently under development (relative to master branch on xbmc repository). Other specific situations can be evaluated by the team.
+Generally only fixes are allowed to be backported, and only for the version prior to the one currently under development (relative to master branch on xbmc repository). Other specific situations can be evaluated by the team, so before investing time on a backport we recommend you to open an Issue to propose it.
