@@ -227,7 +227,7 @@ Specifies the HTTP headers to be used to download manifests.
 For protocols like HLS, the headers will be applied to all manifest urls childrens.
 
 ```python
-listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.manifest_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
 ```
 
 NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
