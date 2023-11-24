@@ -52,6 +52,8 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21_]
 * [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
 * [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key) [mandatory for some DRM encrypted media]
+* [inputstream.adaptive.license_url](#inputstreamadaptivelicense_url-) [for PVR binary addons only] ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.license_url_append](#inputstreamadaptivelicense_url_append-) [for PVR binary addons only] ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
@@ -220,6 +222,20 @@ For protocols like HLS, the parameters will be applied to all manifest urls chil
 ```python
 listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&paramname2=value2')
 ```
+
+## inputstream.adaptive.license_url ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+_[for PVR binary addons only]_
+
+The `license_url` and `license_url_append` properties are an exclusive workaround for PVR binary addons, the reason behind this is that Kodi PVR API has a bug that truncate ISAdaptive properties values to max 1024 chars, then when `inputstream.adaptive.license_key` exceeds the limit the video playback will fails.
+
+The solution is:
+1) Leave empty the `inputstream.adaptive.license_key` _[license server URL]_ template field
+2) Take care to split the license server url in two parts of 1024 chars, then use `license_url` to specify the first 1024 chars, and `license_url_append` to add the last part of remaining url chars.
+
+## inputstream.adaptive.license_url_append ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+_[for PVR binary addons only]_
+
+Used to add the license url remaining chars that exceeds 1024 chars limit, read `inputstream.adaptive.license_url`.
 
 ## inputstream.adaptive.manifest_headers ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP headers to be used to download manifests.
