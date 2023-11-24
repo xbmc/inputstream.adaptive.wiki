@@ -232,10 +232,14 @@ The solution is:
 1) Leave empty the `inputstream.adaptive.license_key` _[license server URL]_ template field
 2) Take care to split the license server url in two parts of 1024 chars, then use `license_url` to specify the first 1024 chars, and `license_url_append` to add the last part of remaining url chars.
 
+NOTE: On Kodi v20 has been introduced from version 20.3.15
+
 ## inputstream.adaptive.license_url_append ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 _[for PVR binary addons only]_
 
 Used to add the license url remaining chars that exceeds 1024 chars limit, read `inputstream.adaptive.license_url`.
+
+NOTE: On Kodi v20 has been introduced from version 20.3.15
 
 ## inputstream.adaptive.manifest_headers ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP headers to be used to download manifests.
