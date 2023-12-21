@@ -14,7 +14,7 @@
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
 - [[Widevine ARM64 support]]
-- [[WIP / unsupported features status]]
+- [[Add‐on WIP status]]
 
 **Development**
 - [[Contributing and code guidelines]]
