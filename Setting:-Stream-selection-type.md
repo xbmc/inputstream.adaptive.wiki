@@ -8,6 +8,7 @@ This setting allows you to select the way in which the quality of the audio/vide
 
 - Designed for self-adapting stream quality based on available network bandwidth and to fit the screen resolution
 - Allows smooth playback of a video without waiting for the buffer to load
+- How works: As soon as you start a video, the initial bandwidth will be determined (if not set manually) which will determine the a/v quality with which playback will begin. While in playback, based on the download speed will be calculated the average bandwidth, which will determine the a/v quality in real time, so if the bandwidth becomes lower the quality will be scaled down by switching to a lower a/v streaming quality, if the bandwidth increases the quality will be scaled up by switching to a higher a/v streaming quality, to optimize the bandwidth the screen resulution will also be considered as parameter. If your enviroment dont works well for example due to low CPU performances, the max bitrate and/or resolution settings can be set limit the range of action of the quality stream switching.
 
 ### Fixed resolution
 
