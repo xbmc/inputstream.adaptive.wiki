@@ -1,5 +1,4 @@
-The following list shows the current add-on developing situation and so some of the common problems a user/developer might encounter in playing a video.
-There are a lot of things that under the hood are still in WIP and need to be improved, reworked or implemented, as also the support to streaming protocols like DASH, HLS, etc that have many manifest features that are partially supported or even unsupported.
+The following list shows the current add-on developing situation and so some of the common problems a user/developer might encounter in playing a video, so this is not an exhaustive list, but a general one. There are a lot of things that under the hood are still in WIP and need to be improved, reworked or implemented, such as the support still in WIP to streaming protocols like DASH, HLS, Smooth Stream, where there are many manifest features that are missing or partially supported.
 
 ### General add-on situation, referred to current development branch
 
