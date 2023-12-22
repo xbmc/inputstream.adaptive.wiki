@@ -69,7 +69,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-
+* [inputstream.adaptive.internal_cookies](#inputstreamadaptiveinternal_cookies-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 
 ## inputstreamaddon / inputstream
 _[mandatory]_
@@ -402,3 +402,15 @@ Can be used to have customised behaviour on the selection of the audio/video qua
 
 - See page [[Setting: Stream selection type]] to know the meaning of each available type.
 - See page [[Stream selection types properties]] to know in detail the configurable properties of each type.
+
+## inputstream.adaptive.internal_cookies ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
+Some video services require you to accept cookies and send cookies along with requests such as manifest update, segments, etc..
+Most common use case is when cookies are used as authentication to get files, so at the first HTTP request of the manifest, the server send a "Set-Cookies" header from HTTP response, which the client will have to use for each subsequent request.
+
+Set to True to allow ISAdaptive add-on to handle cookies internally in a persistent way between HTTP sessions. If disabled (default) cookies will be handled by Kodi in a NON-persistent way, so they will be deleted after a certain period of time of video playback.
+
+Possible values are: `true` / `false` (default)
+
+```python
+listitem.setProperty('inputstream.adaptive.internal_cookies', 'true')
+```
