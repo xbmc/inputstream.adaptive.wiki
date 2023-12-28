@@ -48,6 +48,8 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 # Properties
+**Deprecation meaning:** When a property is marked as "_deprecated_" it means that a FEATURE could be REMOVED starting from the next Kodi version specified, and therefore changes are required in your add-on as soon as possible. To avoid playback problems, we recommend you to making the necessary changes to your add-on for the version of Kodi in which the property is marked as deprecated.
+
 * [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
 * [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21_]
 * [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
@@ -65,7 +67,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
 * [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
+* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20]_
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
