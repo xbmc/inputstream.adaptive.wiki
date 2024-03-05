@@ -32,16 +32,12 @@ Dolby vision / HDR are supported but require suitable hardware.
 - OPUS
 - VORBIS
 
-NOTE: Supported DRM encrypted audio streams on MP4 container only.
-
 # Subtitles codecs
 
 - TTML - Timed Text Markup Language ***note 1** 
 - WebVTT - Web Video Text Tracks as text format type (https://www.w3.org/TR/webvtt1/) ***note 2**
 - WebVTT - Web Video Text Tracks as "MP4" (ISO/IEC 14496-30:2014) format type ***note 2**
 - DVB - Digital Video Broadcasting subtitle stream (MPEG-2 Transport Stream, TS-MPEG)
-
-NOTE: DRM encrypted subtitles streams are not officially supported and should not work.
 
 **note 1:** Support limited to text only, and does not guarantee correct display. Currently can be read XML TTML, ISO BMFF TTML is partially supported.<br/>
 **note 2:** The full support has been added on Kodi 20. (Kodi versions prior to v20 still use a dummy parser limited to text only, and does not guarantee correct display of subtitles). For the ISO/IEC format exists different kind of features for which are not supported and display problems may occur.
