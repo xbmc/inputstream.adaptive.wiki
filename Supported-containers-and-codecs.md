@@ -32,7 +32,7 @@ Dolby vision / HDR are supported but require suitable hardware.
 - OPUS
 - VORBIS
 
-NOTE: There is no support for DRM encrypted audio streams.
+NOTE: Supported DRM encrypted audio streams on MP4 container only.
 
 # Subtitles codecs
 
