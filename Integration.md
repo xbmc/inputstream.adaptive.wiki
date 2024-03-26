@@ -277,13 +277,13 @@ Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
 listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
 ```
 
+NOTE: On Kodi v21 `$START_NUMBER$` placeholder support has been removed.
+
 ## inputstream.adaptive.manifest_upd_params ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 This property allows parameters to be added to the URL used to request manifest updates in LIVE content. Currently supported for DASH manifest only.
 
-Placeholder `$START_NUMBER$`: if required by video service, it can be used to specify the next segment start number in a URL parameter.
-
 ```python
-listitem.setProperty('inputstream.adaptive.manifest_upd_params', '?foo=bar&baz=qux&start_seq=$START_NUMBER$')
+listitem.setProperty('inputstream.adaptive.manifest_upd_params', '?foo=bar&baz=qux')
 ```
 
 ## inputstream.adaptive.stream_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
