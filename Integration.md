@@ -63,6 +63,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.manifest_upd_params](#inputstreamadaptivemanifest_upd_params-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[see Kodi 20 deprecation, changes on Kodi 21]_
+* [inputstream.adaptive.manifest_config](#inputstreamadaptivemanifest_config-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
@@ -310,6 +311,17 @@ listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&Us
 ```
 
 NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
+
+## inputstream.adaptive.manifest_config ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
+Allows you to configure or change manifest behaviors. The value must be a JSON dictionary.
+
+These are the supported config parameters:
+- `timeshift_bufferlimit`: The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400000 secs). This is limited to avoid excessive memory consumption with very large TSB values.
+
+Following example use string, but with python its recommended to use `json.dumps`.
+```python
+listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400000}')
+```
 
 ## inputstream.adaptive.server_certificate
 Specifies a server certificate to be used to encrypt messages to the license server. Should be encoded as Base64.
