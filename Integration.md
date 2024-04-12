@@ -275,7 +275,7 @@ Just set as value the URL paramenters to be add, URL encoded. In order to work y
 Example: `?foo=bar&baz=qux&start_seq=$START_NUMBER$`
 
 ```python
-listitem.setProperty('inputstream.adaptive.manifest_update_parameter', 'full')
+listitem.setProperty('inputstream.adaptive.manifest_update_parameter', '?foo=bar&baz=qux')
 ```
 
 NOTE: On Kodi v21 `$START_NUMBER$` placeholder support has been removed.
