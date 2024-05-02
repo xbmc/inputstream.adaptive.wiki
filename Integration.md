@@ -316,11 +316,27 @@ NOTE: if you set "cookie" header, the value containing the cookies should be URL
 Allows you to configure or change manifest behaviors. The value must be a JSON dictionary.
 
 These are the supported config parameters:
-- `timeshift_bufferlimit`: The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400000 secs). This is limited to avoid excessive memory consumption with very large TSB values.
+- `timeshift_bufferlimit`<br/>
+The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400000 secs). This is limited to avoid excessive memory consumption with very large TSB values.
+<br/>_Value: an integer number_
+
+**HLS manifest parameters:**
+
+- `hls_ignore_endlist`<br/>
+Ignore EXT-X-ENDLIST tags. Faulty live streaming services may use this tag inappropriately, thus stopping playback although it is not finished.
+<br/>_Value: true, false_
+
+- `hls_fix_mediasequence`<br/>
+Faulty live streaming services may provide malformed EXT-X-MEDIA-SEQUENCE values on manifest updates. Enabling this parameter will attempt to correct the value by finding the corresponding segment in the updated playlist referring to the PTS value of the segment provided by the EXT-X-PROGRAM-DATE-TIME tag. In order to work the manifest must provide the EXT-X-PROGRAM-DATE-TIME tag. This can help improve playback, but some side effects can still occur such as segments played multiple times, playback freezes, periods switched before the end of their playback, due to the impossibility of determining the right sequence.
+<br/>_Value: true, false_
+
+- `hls_fix_discsequence`<br/>
+Faulty live streaming services may provide malformed EXT-X-DISCONTINUITY-SEQUENCE values on manifest updates. Enabling this parameter will attempt to correct the value by checking whether a segment PTS falls within an existing period, if found will use that sequence number to correct the EXT-X-DISCONTINUITY-SEQUENCE value. In order to work the manifest must provide the EXT-X-PROGRAM-DATE-TIME tag. This can help improve playback, but some side effects can still occur such as segments played multiple times, playback freezes, periods switched before the end of their playback, due to the impossibility of determining the right sequence.
+<br/>_Value: true, false_
 
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
-listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400000}')
+listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400000,"hls_ignore_endlist":true}')
 ```
 
 ## inputstream.adaptive.server_certificate
