@@ -317,7 +317,7 @@ Allows you to configure or change manifest behaviors. The value must be a JSON d
 
 These are the supported config parameters:
 - `timeshift_bufferlimit`<br/>
-The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400000 secs). This is limited to avoid excessive memory consumption with very large TSB values.
+The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400 secs). This is limited to avoid excessive memory consumption with very large TSB values.
 <br/>_Value: an integer number_
 
 **HLS manifest parameters:**
@@ -336,7 +336,7 @@ Faulty live streaming services may provide malformed EXT-X-DISCONTINUITY-SEQUENC
 
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
-listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400000,"hls_ignore_endlist":true}')
+listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400,"hls_ignore_endlist":true}')
 ```
 
 ## inputstream.adaptive.server_certificate
