@@ -19,6 +19,13 @@ listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated o
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
+Play unencrypted video stream - STRM playlist file example
+```
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:mimetype=application/dash+xml
+https://www.videoservice.com/manifest.mpd
+```
 
 Play DRM encrypted video stream
 ```python
