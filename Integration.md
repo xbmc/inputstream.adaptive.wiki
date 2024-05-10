@@ -23,7 +23,7 @@ Play unencrypted video stream - STRM playlist file example
 ```
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:mimetype=application/xml+dash
 https://www.videoservice.com/manifest.mpd
 ```
 
