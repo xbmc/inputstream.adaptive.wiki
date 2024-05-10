@@ -11,7 +11,7 @@ Play unencrypted video stream
 listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
-listitem.setMimeType('application/xml+dash')
+listitem.setMimeType('application/dash+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
@@ -23,7 +23,7 @@ Play unencrypted video stream - STRM playlist file example
 ```
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:mimetype=application/xml+dash
+#KODIPROP:mimetype=application/dash+xml
 https://www.videoservice.com/manifest.mpd
 ```
 
@@ -32,7 +32,7 @@ Play DRM encrypted video stream
 listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
-listitem.setMimeType('application/xml+dash')
+listitem.setMimeType('application/dash+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
