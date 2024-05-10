@@ -10,6 +10,7 @@ Play unencrypted video stream
 ```python
 listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
 
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
 
@@ -23,6 +24,7 @@ Play DRM encrypted video stream
 ```python
 listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
 
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/xml+dash')
 listitem.setContentLookup(False)
 
