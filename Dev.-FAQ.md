@@ -8,6 +8,7 @@ Problems:
 Errors:
 * [Decrypt Sample returns failure!](#decrypt-sample-returns-failure)
 * [Unable to initialize MediaDrm](#unable-to-initialize-mediadrm)
+* [HTTP error 401](#http-error-401)
 * [HTTP error 403](#http-error-403)
 * [HTTP error 404](#http-error-404)
 * [HTTP error 400 - Provisioning server returned failure](#http-error-400---provisioning-server-returned-failure)
@@ -75,6 +76,18 @@ This error may occurs when the `inputstream.adaptive.license_key` property is co
 
 ### Unable to initialize MediaDrm
 This error occurs when the device used has an invalid or corrupted DRM library, could be the case when you use a custom firmware, or running the application on a virtual environment. In any case it is an external problem not related to the add-on.
+
+### HTTP error 401
+This error could be raised when a video service requires an appropriate _user-agent_ HTTP header.
+So make sure that you have set the user-agent string in to property:
+`inputstream.adaptive.manifest_headers` and if required also on `inputstream.adaptive.stream_headers` (see Integration page for details).
+
+But the root of the problem may be also influenced by the Kodi core, which makes an early request for the URL address, thus executing an HTTP HEAD request in order to determine the mimetype.
+So to avoid this, make sure you have add these properties:
+- If you are using an add-on:
+`listitem.setMimeType('application/dash+xml')` and `listitem.setContentLookup(False)`
+- If you are using a playlist file such as STRM/M3U8:
+`#KODIPROP:mimetype=application/dash+xml`
 
 ### HTTP error 403
 We know two common reasons that can lead to an HTTP error 403:
