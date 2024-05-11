@@ -75,7 +75,7 @@ Every time a new video is played, these files will be overwritten.
 ### How to get stacktrace log of a Kodi crash on linux
 To try determinate the cause of a crash, you need to use _gdb_ debugger to obtain the stacktrace log.
 1) Install gdb `sudo apt-get install gdb`
-2) Run Kodi with gdb `gdb "kodi executable path"`
+2) Run Kodi with gdb `gdb /my/executable/path/kodi.bin` (example `gdb /usr/lib/kodi/kodi.bin`)
 3) Make Kodi crash
 4) On gdb terminal, type `bt` to get the stacktrace log
 5) On gdb terminal, type `bt > stacktrace.txt` to save the stacktrace log
