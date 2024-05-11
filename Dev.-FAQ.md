@@ -4,6 +4,7 @@ Problems:
 * [Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings](#streams-language-names-displayed-with-wrongincomplete-descriptions-on-kodi-osd-settings)
 * [How to get downloaded manifests files](#how-to-get-downloaded-manifests-files)
 * [How to debug license data](#how-to-debug-license-data)
+* [How to get stacktrace of a Kodi crash on linux](#how-to-get-stacktrace-log-of-a-kodi-crash-on-linux)
 
 Errors:
 * [Decrypt Sample returns failure!](#decrypt-sample-returns-failure)
@@ -70,6 +71,14 @@ Some Widewine examples:
 * EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.response -> The license response
 
 Every time a new video is played, these files will be overwritten.
+
+### How to get stacktrace log of a Kodi crash on linux
+To try determinate the cause of a crash, you need to use _gdb_ debugger to obtain the stacktrace log.
+1) Install gdb `sudo apt-get install gdb`
+2) Run Kodi with gdb `gdb "kodi executable path"`
+3) Make Kodi crash
+4) On gdb terminal, type `bt` to get the stacktrace log
+5) On gdb terminal, type `bt > stacktrace.txt` to save the stacktrace log
 
 ### Decrypt Sample returns failure!
 This error may occurs when the `inputstream.adaptive.license_key` property is configured with wrong content, then may happen that the video plays for a few seconds before stopping with this error. We suggest you investigate the HTTP requests/responses of your video service provider, in order to understand the right license configuration.
