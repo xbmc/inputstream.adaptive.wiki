@@ -18,7 +18,7 @@
 
 **Development**
 - [[Contributing and code guidelines]]
-- [General development roadmap](https://github.com/xbmc/inputstream.adaptive/projects/1)
+- [General development roadmap](https://github.com/orgs/xbmc/projects/7)
 - [[Debugging and run tests]]
 - [[How to build]]
 - [[Stakeholders]]
