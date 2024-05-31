@@ -2,10 +2,11 @@
 - MP4 ***note 1**
 - TS ***note 2**
 - ADTS
-- WEBM
+- WEBM ***note 3**
 
 **note 1:** For MP4 container, embedded audio tracks are not supported.<br/>
-**note 2:** For TS container, only a single embedded audio track is supported.
+**note 2:** For TS container, only a single embedded audio track is supported.<br/>
+**note 3:** Encrypted contents should not works, due to incomplete implementation.
 
 # Video codecs
 
