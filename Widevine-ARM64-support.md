@@ -17,3 +17,4 @@ Note: these requirements may change over the time when new Widevine versions are
 References:<br/>
 https://github.com/xbmc/inputstream.adaptive/issues/1128<br/>
 https://github.com/xbmc/inputstream.adaptive/pull/1166
+https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/248
