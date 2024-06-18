@@ -2,8 +2,8 @@ To make the Widevine library work on a ARM64 / AARCH64 operative system there ar
 
 ### System requirements:
 - libnspr4 package must be installed.
-- glibc patch for `_dt_determine_tlsoffset`, this patch is required: https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/devel/glibc/patches/arm/glibc-tls-libwidevinecdm.so-since-4.10.2252.0-has-TLS-with.patch, without it there will be a SEGV when running `dlopen()`. Note that RPIOS already includes this patch in their libc6==2.31-13+rpt2+rpi1+deb11u5 package.
-- glibc patch for `GLIBC_ABI_DT_RELR` support (if using glibc >= 2.36), patch found here: https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/devel/glibc/patches/arm/glibc-HACK-Don-t-check-GLIBC_ABI_DT_RELR-support-for-Chrom.patch, you will have to check if it is already included in your operating system for example ubuntu (using glibc 2.35) and debian/rpios (using glibc 2.31) already include it.
+- glibc patch for `_dt_determine_tlsoffset`, this patch is required: https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/devel/glibc/patches/widevine-arm/glibc-tls-libwidevinecdm.so-since-4.10.2252.0-has-TLS-with.patch, without it there will be a SEGV when running `dlopen()`. Note that RPIOS already includes this patch in their libc6==2.31-13+rpt2+rpi1+deb11u5 package.
+- glibc patch for `GLIBC_ABI_DT_RELR` support (if using glibc >= 2.36), patch found here: https://github.com/LibreELEC/LibreELEC.tv/blob/master/packages/devel/glibc/patches/widevine-arm/glibc-HACK-Don-t-check-GLIBC_ABI_DT_RELR-support-for-Chrom.patch, you will have to check if it is already included in your operating system for example ubuntu (using glibc 2.35) and debian/rpios (using glibc 2.31) already include it.
 - LSE atomic symbols present in .dynsym, inside the Widevine .so file, there are references to two required symbols:
   ```
      $ readelf -Ws libwidevinecdm.so | grep -v GLIBC | grep -v WEAK | grep -v NOTYPE | grep UND
