@@ -115,7 +115,9 @@ If you are trying to play a LIVE content, its possible that the manifest updatin
 Your device may have some problem with the DRM library, could happens for example when using Android custom ROM's.
 
 ### License request - HTTP error 400
-We suggest you to verify the headers set to the `inputstream.adaptive.license_key` property, may be missing or URL encoded in an incorrect way.
+Possible known solutions:
+- Try to verify the headers set to the `inputstream.adaptive.license_key` property, may be missing or URL encoded in an incorrect way.
+- You are using an operating system other than Android, it is possible that you are using Widevine libraries that are too old, try updating them by using the InputStream Helper add-on.
 
 ### License request - HTTP error 500
 This error can occurs when is missing some headers in the license request. An example could be `Content-Type: application/octet-stream` or for missing user agent. See `inputstream.adaptive.license_key` property to know how set the license headers.
