@@ -15,6 +15,7 @@ Errors:
 * [HTTP error 400 - Provisioning server returned failure](#http-error-400---provisioning-server-returned-failure)
 * [License request - HTTP error 400](#license-request---http-error-400)
 * [License request - HTTP error 500](#license-request---http-error-500)
+* [Failed: Peer certificate cannot be authenticated with given CA certificates](#failed-peer-certificate-cannot-be-authenticated-with-given-ca-certificates)
 
 ### Streams language names displayed with wrong/incomplete descriptions on Kodi OSD settings
 Most video services usually provide streams with language code in ISO 639-1 format, well accepted in Kodi (example `es` Spanish).
@@ -121,3 +122,6 @@ Possible known solutions:
 
 ### License request - HTTP error 500
 This error can occurs when is missing some headers in the license request. An example could be `Content-Type: application/octet-stream` or for missing user agent. See `inputstream.adaptive.license_key` property to know how set the license headers.
+
+### Failed: Peer certificate cannot be authenticated with given CA certificates
+This error can occurs when service have a faulty or expired SSL CA certificate. You can try solve the problem by disabling verification of CA certificates by using `ssl_verify_peer` configuration of `inputstream.adaptive.config` property.
