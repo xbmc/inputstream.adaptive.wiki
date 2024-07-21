@@ -68,7 +68,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.license_data](#inputstreamadaptivelicense_data)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21]_
+* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21, removed on Kodi 22]_
 * [inputstream.adaptive.manifest_upd_params](#inputstreamadaptivemanifest_upd_params-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[see Kodi 20 deprecation, changes on Kodi 21]_
@@ -268,7 +268,7 @@ listitem.setProperty('inputstream.adaptive.manifest_headers', 'headername=value&
 NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
 
 ## inputstream.adaptive.manifest_update_parameter
-_WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, please use `manifest_upd_params` instead._
+_WARNING: PROPERTY DEPRECATED ON **Kodi v21** AND REMOVED ON **Kodi v22**, please use `manifest_upd_params` instead._
 
 This property force enable manifest updates for LIVE contents after each segment played, but usually it should be enabled automatically.
 In some cases could be used to solve HTTP error 404 when download the segments due to missing updates.
