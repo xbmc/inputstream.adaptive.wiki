@@ -42,6 +42,7 @@ sudo apt-get update
 sudo apt-get install kodi-inputstream-adaptive
 ```
 In this case, in order to obtain future updates you will have to upgrade the package.
+In case of missing updates, please contact the linux maintainer which is directly in charge of linux packages updates.
 
 #### Note for Kodi OS's (e.g. LibreElec):
 Typically the developers who are responsible for releasing these Kodi OS distributions are also responsible for releasing updates to add-on components like this one as well, so the releases are not managed by the Kodi team.
