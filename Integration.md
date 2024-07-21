@@ -15,7 +15,7 @@ listitem.setMimeType('application/dash+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
-listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21, removed on Kodi 22
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
@@ -36,7 +36,7 @@ listitem.setMimeType('application/dash+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
-listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21, removed on Kodi 22
 listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
 
 license_headers = {
@@ -60,7 +60,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 **Deprecation meaning:** When a property is marked as "_deprecated_" it means that a FEATURE could be REMOVED starting from the next Kodi version specified, and therefore changes are required in your add-on as soon as possible. To avoid playback problems, we recommend you to making the necessary changes to your add-on for the version of Kodi in which the property is marked as deprecated.
 
 * [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
-* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21_]
+* [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21, removed on Kodi 22_]
 * [inputstream.adaptive.license_type](#inputstreamadaptivelicense_type) [mandatory for DRM encrypted media]
 * [inputstream.adaptive.license_key](#inputstreamadaptivelicense_key) [mandatory for some DRM encrypted media]
 * [inputstream.adaptive.license_url](#inputstreamadaptivelicense_url-) [for PVR binary addons only] ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
@@ -114,6 +114,8 @@ listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd')
 ```
 
 WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, because the manifest type is now auto-detected. If you have experienced problems by removing this property by using proxy to manipulate manifests, more likely you miss to add the appropriate header in proxy manifest HTTP response, read "[How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)" page for more details. 
+
+WARNING: THIS PROPERTY HAS BEEN REMOVED ON **Kodi v22**
 
 ## inputstream.adaptive.license_type
 _[mandatory for DRM encrypted media]_
