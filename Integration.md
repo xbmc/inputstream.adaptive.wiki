@@ -76,7 +76,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 * [inputstream.adaptive.server_certificate](#inputstreamadaptiveserver_certificate)
 * [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
-* [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+* [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green) _[deprecated on Kodi 22]_
 * [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green)
@@ -332,6 +332,11 @@ These are the supported config parameters:
 The maximum timeshift buffer depth in seconds, the default value is 4 hours (14400 secs). This is limited to avoid excessive memory consumption with very large TSB values.
 <br/>_Value: an integer number_
 
+- `live_delay` <sup>from v.22</sup><br/>
+Intended for LIVE contents, set a delay from the live edge, this may be used to mitigate problems caused by a player that requests segments that do not exist yet (getting http 404 errors or causing audio buzzing). A reasonable value may be 2 to 4 times the segment duration, but not smaller than 16 seconds.<br/>
+<br/>Be aware that some manifest types already include the configuration of this property (e.g. DASH with `suggestedPresentationDelay`), so set this property will override the manifest value (if any).<br/>
+<br/>_Value: an integer number greater or equal than `16` (default), lower values are so ignored._
+
 **HLS manifest parameters:**
 
 - `hls_ignore_endlist` <sup>from v.21.4.6</sup><br/>
@@ -382,6 +387,8 @@ listitem.setProperty('inputstream.adaptive.play_timeshift_buffer', 'true')
 ```
 
 ## inputstream.adaptive.live_delay ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+_WARNING: PROPERTY DEPRECATED ON **Kodi v22**, please use `inputstream.adaptive.manifest_config` instead._
+
 Intended for LIVE contents, set a delay from the live edge, this may be used to mitigate problems caused by a player that requests segments that do not exist yet (getting http 404 errors or causing audio buzzing). A reasonable value may be 2 to 4 times the segment duration, but not smaller than 16 seconds.
 
 Be aware that some manifest types already include the configuration of this property (e.g. DASH with `suggestedPresentationDelay`), so set this property will override the manifest value (if any).
