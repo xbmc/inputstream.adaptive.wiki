@@ -89,7 +89,6 @@ This method provides a more in-depth configuration of DRM, such as certificates,
 - [inputstream.adaptive.license_flags](#inputstreamadaptivelicense_flags) - Optional, can be used to set some DRM configuration
 - [inputstream.adaptive.pre_init_data](#inputstreamadaptivepre_init_data-) ![](https://img.shields.io/badge/Kodi-19%20or%20above-green) - Optional, can be used to pre-initialize Widevine DRM
 
-
 ## inputstream.adaptive.license_type
 _[mandatory for DRM encrypted media]_
 
@@ -241,6 +240,82 @@ _WARNINGS:_
 - Do not enable this feature without a proxy server in an add-on, otherwise the DRM data will not be managed.
 - This feature is currently intended for non-Android systems. Can works also on Android system, but to keep in mind that it is not possible to maintain the same DRM session, this mismatch will result in the license data may not working.
 
+
+</p></details>
+
+<details>
+<summary><b>🔵 Advanced method - Full examples</b><sup> [click to expand]</sup></summary>
+<p>
+
+DASH + WIDEVINE: Play encrypted video stream from add-on, a common DRM configuration.
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/dash+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'mpd') # Deprecated on Kodi 21, removed on Kodi 22
+listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+
+license_headers = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
+    'Content-Type': 'application/octet-stream'
+}
+from urllib.parse import urlencode
+license_config = { # for Python < v3.7 you should use OrderedDict to keep order
+    'License server url': 'https://license.server.com/licenserequest/',
+    'Headers': urlencode(license_headers),
+    'Post data': 'R{SSM}',
+    'Response data': 'R'
+}
+listitem.setProperty('inputstream.adaptive.license_key', '|'.join(license_config.values()))
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+DASH + WIDEVINE: Play encrypted video stream from playlist file STRM / M3U8, a common DRM configuration.
+```
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https:\\www.licserver.com\data\example\|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36|R{SSM}|R
+#KODIPROP:mimetype=application/dash+xml
+https://www.videoservice.com/manifest.mpd
+```
+
+SMOOTHSTREAMING + PLAYREADY: Play encrypted video stream from add-on, a common DRM configuration.
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest')
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.ms-sstr+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'ism') # Deprecated on Kodi 21, removed on Kodi 22
+listitem.setProperty('inputstream.adaptive.license_type', 'com.microsoft.playready')
+# inputstream.adaptive.license_key is not set, usually the playready data is embedded with manifest
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+HLS + AES-128: Play encrypted video stream from add-on.
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/master_manifest.m3u8')
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.apple.mpegurl')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'hls') # Deprecated on Kodi 21, removed on Kodi 22
+# inputstream.adaptive.license_type is not set, since there is no DRM, AES-128 encryption only
+# inputstream.adaptive.license_key is not set, usually is not required, just to handle special use cases for the HLS key request
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
 
 </p></details>
 
