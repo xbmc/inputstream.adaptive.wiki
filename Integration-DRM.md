@@ -23,10 +23,10 @@ _[**] CLEARKEY LIMITATIONS:_ In the license response only a single JWK set is co
 There are two methods for configuring a DRM, we suggest using the simple method for playlist files (e.g. STRM), and the advanced method for the add-ons, but of course the choice will also depend on the needs of the video provider. Please note that despite a manifest can support more DRM's at same time, currently only a single DRM can be configured at a time, then the configuration must be set appropriately according to the use cases and type of operating system in use.
 
 <details>
-<summary><b>🔵 Simplest method "drm_legacy" (from v.21.5.0 / Kodi 21)</b><sup> [click to expand]</sup></summary>
+<summary><b>🔵 Simple method "drm_legacy" (from v.21.5.0 / Kodi 21)</b><sup> [click to expand]</sup></summary>
 <p>
 
-This is the simplest way to set up a DRM (for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...).
+The simple way to set up a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
 
 _NOTE: This property was added as a future easy replacement for `inputstream.adaptive.license_type` / `inputstream.adaptive.license_key`. In the future, the intention is to full replace license_type/license_key (and others) properties with a new more advanced property._
 
@@ -323,7 +323,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 </p></details>
 
-**DRM CLEARKEY NOTE:** Since this DRM has been implemented at later time of Kodi 21 can be configured only by using the "drm_legacy" property of the "simplest method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+**DRM CLEARKEY NOTE:** Since this DRM has been implemented at later time of Kodi 21 can be configured only by using the "drm_legacy" property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
 
 
 ---
