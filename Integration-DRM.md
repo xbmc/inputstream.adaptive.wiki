@@ -321,6 +321,8 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 </p></details>
 
+**DRM CLEARKEY NOTE:** Since this DRM has been implemented at later time of Kodi 21 can be configured only by using the "drm_legacy" property of the "simplest method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+
 
 ---
 
