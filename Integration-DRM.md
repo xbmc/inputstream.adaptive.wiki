@@ -7,10 +7,12 @@ These are the currently supported DRM KeySystems:
 
 | DRM Name                              | KeySystem      |
 | ------------------------------------- | -------------- |
-| Widevine                              | com.widevine.alpha |
+| Widevine *                            | com.widevine.alpha |
 | PlayReady (android only)              | com.microsoft.playready |
 | Wiseplay (android only)               | com.huawei.wiseplay |
 | ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
+
+[*] WIDEVINE LIBRARY REQUIREMENT: _For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on._
 
 NOTE: Currently only a single DRM can be configured at a time. Therefore manifests with multiple DRM support must be set appropriately according to the use cases and type of operating system.
 
