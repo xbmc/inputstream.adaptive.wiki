@@ -245,6 +245,8 @@ _WARNINGS:_
 </p></details>
 
 
+---
+
 
 <details>
 <summary><b>🔵 License URL too long - How to solve PVR binary API bug</b><sup> [click to expand]</sup></summary>
