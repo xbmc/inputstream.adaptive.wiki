@@ -10,15 +10,17 @@ These are the currently supported DRM KeySystems:
 | Widevine *                            | com.widevine.alpha |
 | PlayReady (android only)              | com.microsoft.playready |
 | Wiseplay (android only)               | com.huawei.wiseplay |
-| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
+| ClearKey (from v.21.5.0 / Kodi 21) ** | org.w3.clearkey |
 
-[*] WIDEVINE LIBRARY REQUIREMENT: _For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on._
+_[*] WIDEVINE LIBRARY REQUIREMENT:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
-NOTE: Currently only a single DRM can be configured at a time. Therefore manifests with multiple DRM support must be set appropriately according to the use cases and type of operating system.
+_[**] CLEARKEY LIMITATIONS:_ In the license response only a single JWK set is considered (multiple JWK sets will be ignored). Its not possible to force the use of ClearKey DRM with KeyId's as a replacement of other DRMs (but this support is already planned on the roadmap).
 
 ---
 
-There are two methods for configuring DRM:
+### How to configure the DRM
+
+There are two methods for configuring a DRM, we suggest using the simple method for playlist files (e.g. STRM), and the advanced method for the add-ons, but of course the choice will also depend on the needs of the video provider. Please note that despite a manifest can support more DRM's at same time, currently only a single DRM can be configured at a time, then the configuration must be set appropriately according to the use cases and type of operating system in use.
 
 <details>
 <summary><b>🔵 Simplest method "drm_legacy" (from v.21.5.0 / Kodi 21)</b><sup> [click to expand]</sup></summary>
