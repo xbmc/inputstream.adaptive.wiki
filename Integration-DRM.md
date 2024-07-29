@@ -253,7 +253,7 @@ _WARNINGS:_
 
 DASH + WIDEVINE: Play encrypted video stream from add-on, a common DRM configuration.
 ```python
-listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd', offscreen=True)
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/dash+xml')
@@ -291,7 +291,7 @@ https://www.videoservice.com/manifest.mpd
 
 SMOOTHSTREAMING + PLAYREADY: Play encrypted video stream from add-on, a common DRM configuration.
 ```python
-listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest')
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest', offscreen=True)
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/vnd.ms-sstr+xml')
@@ -307,7 +307,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 HLS + AES-128: Play encrypted video stream from add-on.
 ```python
-listitem = xbmcgui.ListItem(path='https://www.videoservice.com/master_manifest.m3u8')
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/master_manifest.m3u8', offscreen=True)
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/vnd.apple.mpegurl')
