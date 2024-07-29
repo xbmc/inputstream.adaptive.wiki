@@ -9,7 +9,7 @@ Here we provide examples for python add-ons but can also be adapted for binary a
 
 Play unencrypted video stream
 ```python
-listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd')
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd', offscreen=True)
 
 # These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
 listitem.setMimeType('application/dash+xml')
