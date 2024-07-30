@@ -3,7 +3,7 @@
 **inputstream.adaptive** is a binary Kodi add-on wich acts as a demuxer for segmented, multi-bitrate internet streams.
 
 ### Supported DRM
-* Google Widevine (on non-Android systems is required the installation of WV library, not included with this add-on)
+* Google Widevine (read [[Integration DRM]] for requirements)
 * Microsoft PlayReady (Android only)
 * Huawei WisePlay (Android only)
 * W3C Clear Key (from v.21.5.0 / Kodi 21)
