@@ -81,6 +81,17 @@ WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, because the manifest
 
 WARNING: THIS PROPERTY HAS BEEN REMOVED ON **Kodi v22**
 
+
+## inputstream.adaptive.manifest_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
+Specifies the HTTP parameters to be used to download the manifests.
+
+For protocols like HLS, the parameters will be applied to all manifest urls childrens.
+
+```python
+listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&paramname2=value2')
+```
+
+
 ## inputstream.adaptive.manifest_headers ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP headers to be used to download manifests.
 
