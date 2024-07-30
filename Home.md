@@ -6,6 +6,7 @@
 * Google Widevine (on non-Android systems is required the installation of WV library, not included with this add-on)
 * Microsoft PlayReady (Android only)
 * Huawei WisePlay (Android only)
+* W3C Clear Key (from v.21.5.0 / Kodi 21)
 
 _Using virtual machines to play DRM videos is not recommended and may cause problems, always use a physical device._
 
