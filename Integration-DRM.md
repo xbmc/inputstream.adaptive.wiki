@@ -330,10 +330,12 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 
 <details>
-<summary><b>🔵 License URL too long - How to solve PVR binary API bug</b><sup> [click to expand]</sup></summary>
+<summary><b>🔵 License URL too long - How to solve PVR binary API bug (Only for Kodi v20-v21)</b><sup> [click to expand]</sup></summary>
 <p>
 
-Currently there is a know Kodi PVR API interface bug, that truncate ISAdaptive properties values to max 1024 chars, then if the server license URL is too long will trucate the data set on the InputStream properties (e.g. `inputstream.adaptive.license_key`), and the video playback will fails.
+On all Kodi versions until v21, there is a know Kodi PVR API interface bug, that truncate ISAdaptive properties values to max 1024 chars, then if the server license URL is too long will trucate the data set on the InputStream properties (e.g. `inputstream.adaptive.license_key`), and the video playback will fails.
+
+**The PVR API bug has been fixed on Kodi v22.**
 
 To workaround this bug, has been added these two properties that can be used to split the URL on two parts of 1024 chars:
 - `inputstream.adaptive.license_url`
