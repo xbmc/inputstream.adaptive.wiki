@@ -338,8 +338,8 @@ On all Kodi versions until v21, there is a know Kodi PVR API interface bug, that
 **The PVR API bug has been fixed on Kodi v22.**
 
 To workaround this bug, has been added these two properties (that can be used only on Kodi 20/21) to split the URL on two parts of 1024 chars:
-- `inputstream.adaptive.license_url` [deprecated on Kodi 22]
-- `inputstream.adaptive.license_url_append` [deprecated on Kodi 22]
+- `inputstream.adaptive.license_url` _[deprecated on Kodi 22]_
+- `inputstream.adaptive.license_url_append` _[deprecated on Kodi 22]_
 
 How to do:
 1) Leave empty the field used to set the license URL (e.g. on `inputstream.adaptive.license_key` the _[license server URL]_ template field)
