@@ -1,4 +1,5 @@
 **User Documentation**
+- [[How to install and get updates]]
 - [[Settings]]
 - [[Setting: Stream selection type]]
 - [[User FAQ]]
