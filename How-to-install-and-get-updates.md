@@ -1,4 +1,4 @@
-# How to install and get updates
+## How to install and get updates
 inputstream.adaptive is an official Kodi binary add-on and therefore either already installed or available from Kodi repository under _VideoPlayer InputStream_ category. So, when it is installed from the official Kodi repository you will automatically receive new updates as soon as they are available, unless otherwise specified here.
 
 #### Note for Apple IOS / TvOS, Windows UWP app (store), X-Box:
@@ -18,3 +18,13 @@ In case of missing updates, please contact the linux maintainer which is directl
 #### Note for Kodi OS's (e.g. LibreElec):
 Typically the developers who are responsible for releasing these Kodi OS distributions are also responsible for releasing updates to add-on components like this one as well, so the releases are not managed by the Kodi team.
 In case the add-on is not available or there are missing updates, please first contact the developers of these distributions.
+
+## Widevine DRM requirements
+To play Widevine DRM-protected streaming videos _on operating systems other than Android_, the installation of the Widevine library is required, which is not supplied with this add-on.
+
+This library is usually installed automatically by "python" video add-ons, so no manual operations are required.
+
+In case you use PVR add-ons or playlist files (e.g. STRM/M3U8) and you dont use 'python' video add-ons, we recommend installing InputStream Helper add-on from Kodi repository. This add-on allows you to manage the installation and manual update of the Widevine library.
+
+#### Problems on ARM64 linux operative systems
+The use of Widevine on ARM64 linux operating systems may be complex, some patches to the operating system may be required in order to be able to load the library correctly. We suggest reading the [[Widevine ARM64 support]] page for more details.
