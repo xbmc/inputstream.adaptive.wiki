@@ -19,7 +19,7 @@ The most common protocols are supported, but due to the wide variety of manifest
 
 ***note 1:** _HLS manifest support is currently limited to multivariant (multi-bitrate) playlist only._<br/>
 ***note 2:** _HLS manifest with audio stream only, is supported from Kodi 21 and above._<br/>
-***note 3:** _DRM supported for HLS manifest is Widevine only._
+***note 3:** _HLS manifest with DRM PlayReady / Wiseplay are not supported._
 
 ### Supported encryptions
 * MPEG-DASH: AES-128 CTR (cenc mode), AES-128 CBC (cbcs mode) ***note 1**
