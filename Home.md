@@ -2,31 +2,31 @@
 
 **inputstream.adaptive** is a binary Kodi add-on wich acts as a demuxer for segmented, multi-bitrate internet streams.
 
-### Supported DRM
-* Google Widevine (read [[Integration DRM]] for requirements)
-* Microsoft PlayReady (Android only)
-* Huawei WisePlay (Android only)
-* W3C Clear Key (from v.21.5.0 / Kodi 21)
+_**How to start?**_
+1) [[Integration]] page to learn how to play a video stream
+2) [[Integration DRM]] page to learn how to configure a DRM protected video stream
 
-_Using virtual machines to play DRM videos is not recommended and may cause problems, always use a physical device._
+### Supported DRM's and manifest formats
 
-### Supported streaming protocols (VOD and LIVE contents)
-The most common protocols are supported, but due to the wide variety of manifest features, some specific manifests may not work correctly.
+The most common manifest formats are supported for both VOD and Live contents, but due to the wide variety of manifest features some manifests may not work or cause playback problems, see [Add‐on WIP status] page for some more details.
 
-* MPEG-DASH `.mpd`
-* HLS `.m3u8` ***note 1 - note 2 - note 3**
-* Microsoft Smooth Streaming `.ism`
+The following diagram shows a currently supported compatibility matrix:
 
-***note 1:** _HLS manifest support is currently limited to multivariant (multi-bitrate) playlist only._<br/>
-***note 2:** _HLS manifest with audio stream only, is supported from Kodi 21 and above._<br/>
-***note 3:** _HLS manifest with DRM PlayReady / Wiseplay are not supported._
+| DRM / Encryption type        | Operative System supported  | Manifest format supported  |
+| ---------------------------- | --------------------------- | -------------------------- |
+| Google Widevine "cenc"       | All (android from 4.4)      | DASH, HLS                  |
+| Google Widevine "cbcs" __*__ | All (android from 7.1)      | DASH, HLS                  |
+| W3C Clear Key "cenc" __**__  | All                         | DASH, HLS                  |
+| Microsoft PlayReady "cenc"   | Android only                | DASH, SmoothStreaming      |
+| Huawei WisePlay "cenc"       | Android only                | DASH                       |
 
-### Supported encryptions
-* MPEG-DASH: AES-128 CTR (cenc mode), AES-128 CBC (cbcs mode) ***note 1**
-* HLS: AES-128
-* Microsoft Smooth Streaming: AES-128
+__*__ _from v20.2.0 / Kodi 20_<br/>
+__**__ _from v.21.5.0 / Kodi 21_
 
-***note 1:** _CBCS mode is implemented on Kodi 20 and above._
+Notes:
+- HLS manifests with audio stream only (e.g. radio stations), is supported from Kodi 21.
+
+### 
 
 ### Kodi forum support
 In the InputStream section of the Kodi forum, you can ask for help and find solutions to problems that have already been solved:
