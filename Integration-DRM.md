@@ -2,6 +2,8 @@ To play DRM-protected content is required, in addition to the standard propertie
 
 In some circumstances the configuration of DRM can be complex, usually when a video provider customises the HTTP request/response of the license by using data wrappers (e.g. JSON, BASE64, ...).
 
+Please note that using virtual machines to play or test DRM videos is not recommended and may cause problems, always use a physical device.
+
 ### Supported DRM KeySystem's
 These are the currently supported DRM KeySystems:
 
