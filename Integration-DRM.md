@@ -16,7 +16,7 @@ These are the currently supported DRM KeySystems:
 
 _[*] WIDEVINE LIBRARY REQUIREMENT:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
-_[**] CLEARKEY LIMITATIONS:_ In the license response only a single JWK set is considered (multiple JWK sets will be ignored). Its not possible to force the use of ClearKey DRM with KeyId's as a replacement of other DRMs (but this support is already planned on the roadmap). Compatibility with Microsoft SmoothStreaming is currently not guaranteed, nor tested.
+_[**] CLEARKEY LIMITATIONS:_ The license request is made for each individual KID at a time, it is expected that in the license response there is only the requested JWK set, and not multiple JWK sets. Its not possible to force the use of ClearKey DRM with KeyId's as a replacement of other DRMs (but this support is already planned on the roadmap). Compatibility with Microsoft SmoothStreaming is currently not guaranteed, nor tested.
 
 ---
 
