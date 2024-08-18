@@ -12,11 +12,15 @@ These are the currently supported DRM KeySystems:
 | Widevine *                            | com.widevine.alpha |
 | PlayReady (android only)              | com.microsoft.playready |
 | Wiseplay (android only)               | com.huawei.wiseplay |
-| ClearKey (from v.21.5.0 / Kodi 21) ** | org.w3.clearkey |
+| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
 
 _[*] WIDEVINE LIBRARY REQUIREMENT:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
-_[**] CLEARKEY LIMITATIONS:_ The license request is made for each individual KID at a time, it is expected that in the license response there is only the requested JWK set, and not multiple JWK sets. Its not possible to force the use of ClearKey DRM with KeyId's as a replacement of other DRMs (but this support is already planned on the roadmap). Compatibility with Microsoft SmoothStreaming is currently not guaranteed, nor tested.
+### ClearKey DRM notes
+- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+- Only "cenc" encryption protection is supported, it can also be used to test streams protected with other "cenc" DRM's.
+- With the current implementation when the license request is a requirement, is made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
+- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
 
 ---
 
@@ -40,9 +44,8 @@ Template fields:
 The KeySystem of the DRM to be used, use the string as shown in the table on top.
 
 - **[License server URL or KeyId's]**<br/>
-Some DRM's, usually with Widevine, you need to specify the URL of the license server.<br/>
-With DRM ClearKey can be, optionally, possible to specify KeyId's for decryption in the following format:
-`kid1:key1,kid2:key2,kid3:key3,...`
+With Widevine DRM, you need to specify the URL of the license server.<br/>
+With ClearKey DRM, when the manifest does not provide them, or to override them, Key id's may optionally be specified for the decryption in the format: `kid1:key1,kid2:key2,kid3:key3,...`, or as alternative the license server URL (supported from v21.5.3).
 
 - **[License server headers]**<br/>
 Allow you to add custom HTTP headers for the license HTTP request. With some providers it may be necessary to avoid a server rejection of the HTTP request.<br/>
@@ -53,13 +56,14 @@ Example for Widevine:
 ```py
 # Flat string example
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://license.server.com/licenserequest|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36')
-# Constructed string example
+
+# Constructed string example (recommended)
 license_headers = {
     'Content-Type': 'application/octet-stream',
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
 }
 from urllib.parse import urlencode
-drm_config = {
+drm_config = {  # Keeping items in order
     'DRM KeySystem': 'com.widevine.alpha'
     'License server url': 'https://license.server.com/licenserequest',
     'License headers': urlencode(license_headers)
@@ -76,6 +80,8 @@ Example for ClearKey:
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey')
 # KeyId's provided by property:
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|000102030405060708090a0b0c0d0e0f:00112233445566778899aabbccddeeff')
+# License URL provided by property: (supported from v21.5.3)
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
 ```
 
 </p></details>
@@ -324,8 +330,6 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 </p></details>
-
-**DRM CLEARKEY NOTE:** Since this DRM has been implemented at later time of Kodi 21 can be configured only by using the "drm_legacy" property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
 
 
 ---
