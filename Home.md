@@ -8,7 +8,7 @@ _**How to start?**_
 
 ### Supported DRM's and manifest formats
 
-The most common manifest formats are supported for both VOD and Live contents, but due to the wide variety of manifest features some manifests may not work or cause playback problems, see [[Add‐on WIP status]] page for some more details.
+The most common manifest formats (DASH, HLS, SmoothStreaming) are supported for both VOD and Live contents, but due to the wide variety of manifest features some manifests may not work or cause playback problems, see [[Add‐on WIP status]] page for some more details.
 
 The following diagram shows a currently supported compatibility matrix:
 
