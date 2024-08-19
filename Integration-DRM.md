@@ -354,3 +354,42 @@ How to do:
 NOTE: On Kodi v20, has been introduced from ISA v20.3.15
 
 </p></details>
+
+
+
+<details>
+<summary><b>🔵 How to configure SmoothStreaming PlayReady manifest to use Widevine</b><sup> [click to expand]</sup></summary>
+<p>
+
+Some video services can use SmoothStreaming manifests protected with PlayReady DRM, and may also provide a Widevine server license URL.
+Then it is possible try to force use Widevine DRM to play the contents protected with PlayReady DRM.
+This is useful because currently the use of PlayReady is limited on android only, and some android devices may not support PlayReady.
+
+To force Widevine you need just to specify "com.widevine.alpha" (instead of "com.microsoft.playready") and set the license server URL, as follow:
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.ms-sstr+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'ism') # Deprecated on Kodi 21, removed on Kodi 22
+listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+listitem.setProperty('inputstream.adaptive.license_key', 'https://widevinelicenseserverurl')
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+#### If the video service require custom data to the Widevine PSSH:
+You can pass your custom data by using `inputstream.adaptive.license_data` property, the data must be encoded as base64.
+
+Two placeholders can be optionally used to inject data in to the custom data:
+- `{KID}` to inject the KID as bytes
+- `{UUID}` to inject the KID as UUID string
+
+The placeholders if used must be encoded as base64 together with the raw data, and not separately.
+
+Technically speaking the custom data will be added to `content_id` field of `WidevinePsshData` structure of Widevine PSSH. The `WidevinePsshData` generated will be add to a standard generated PSSH box.
+
+</p></details>
