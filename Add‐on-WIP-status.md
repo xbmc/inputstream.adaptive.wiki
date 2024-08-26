@@ -23,6 +23,7 @@ Status flags:
 | HLS with multi-track included audio | ❌ | --
 | HLS with Playready DRM | ❌ | --
 | WEBM encrypted | ❌ | Current Webm demuxer has not implemented the decryption support.
+| DRM with Key Rotation | ❌ | --
 
 For other details on the development, see the project roadmap:
 https://github.com/xbmc/inputstream.adaptive/projects/1
