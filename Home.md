@@ -26,6 +26,7 @@ __***__ _from v.22.1.3 / Kodi 22_
 
 Notes:
 - HLS manifests with audio stream only (e.g. radio stations), is supported from Kodi 21.
+- HLS "clear key" encryption supported: AES-128
 
 ### 
 
