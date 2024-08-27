@@ -25,4 +25,5 @@ Status flags:
 | WEBM encrypted | ❌ | Current Webm demuxer has not implemented the decryption support.
 | DRM with Key Rotation | ❌ | --
 | HLS SAMPLE-AES | ❌ | --
+| HLS SAMPLE-AES with MP4 | ❌ | --
 | HLS SAMPLE-AES with Key Rotation | ❌ | --
