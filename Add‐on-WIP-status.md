@@ -24,3 +24,5 @@ Status flags:
 | HLS with Playready DRM | ❌ | --
 | WEBM encrypted | ❌ | Current Webm demuxer has not implemented the decryption support.
 | DRM with Key Rotation | ❌ | --
+| HLS SAMPLE-AES | ❌ | --
+| HLS SAMPLE-AES with Key Rotation | ❌ | --
