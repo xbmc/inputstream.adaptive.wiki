@@ -16,12 +16,6 @@ These are the currently supported DRM KeySystems:
 
 _[*] WIDEVINE LIBRARY REQUIREMENT:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
-### ClearKey DRM notes
-- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
-- Only "cenc" encryption protection is supported, it can also be used to test streams protected with other "cenc" DRM's.
-- With the current implementation when the license request is a requirement, is made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
-- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
-
 ---
 
 ### How to configure the DRM
@@ -334,6 +328,8 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 
 ---
 
+### Other
+
 
 <details>
 <summary><b>🔵 License URL too long - How to solve PVR binary API bug (Only for Kodi v20-v21)</b><sup> [click to expand]</sup></summary>
@@ -391,5 +387,18 @@ Two placeholders can be optionally used to inject data in to the custom data:
 The placeholders if used must be encoded as base64 together with the raw data, and not separately.
 
 Technically speaking the custom data will be added to `content_id` field of `WidevinePsshData` structure of Widevine PSSH. The `WidevinePsshData` generated will be add to a standard generated PSSH box.
+
+</p></details>
+
+
+
+<details>
+<summary><b>🔵 ClearKey DRM remarks and limitations</b><sup> [click to expand]</sup></summary>
+<p>
+
+- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+- Only "cenc" encryption protection is supported, it can also be used to test streams protected with other "cenc" DRM's.
+- With the current implementation when the license request is a requirement, is made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
+- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
 
 </p></details>
