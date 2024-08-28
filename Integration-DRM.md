@@ -397,8 +397,9 @@ Technically speaking the custom data will be added to `content_id` field of `Wid
 <p>
 
 - This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
-- Only "cenc" encryption protection is supported, it can also be used to test streams protected with other "cenc" DRM's.
-- With the current implementation when the license request is a requirement, is made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
+- It can be used to test streams protected with other types of DRM's, by providing the appropriate kid / key's pairs.
+- Only "cenc" encryption protection is supported, so no "cbcs" encryption.
+- With the current implementation when the license request by URL is a requirement, requests will be made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
 - Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
 
 </p></details>
