@@ -98,6 +98,71 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 
 </details>
 
+<details>
+<summary><b>Build for Android by using linux (e.g. ubuntu)</b><sup> [click to expand]</sup></summary>
+<p>
+
+### Prerequisites
+
+- Install required packages as explained on docs, chapter: [Install the required packages](https://github.com/xbmc/xbmc/blob/master/docs/README.Android.md#2-install-the-required-packages)
+- Install SDK as explained on docs, chapter: [Prerequisites](https://github.com/xbmc/xbmc/blob/master/docs/README.Android.md#3-prerequisites)
+- Install NDK by taking in account for what kodi version you want to build. Each Kodi version use a different NDK version. This is specified on the file `docs/README.Android.md` of each xbmc repository branch, relative to each kodi version.
+
+### Compile
+1) Make a new folder in your home directory `mkdir <folder>` to use as main folder
+2) `cd <folder>`
+3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
+4) `git clone --branch Piers https://github.com/xbmc/inputstream.adaptive.git` ***1**
+5) Save the following bash (copy it in to a .sh file) in to the main `<folder>`, edit it to configure relative settings, then run it to build ISA:
+
+```bash
+#!/bin/sh
+# Before run this script, remember to install required SDK/NDK on your system based on Kodi version to be used.
+# Examples:
+# Kodi 22: NDK "26.2.11394342" API 24
+# Kodi 21: NDK "21.4.7075529"  API 21
+
+# -------------- Build configuration
+
+# set the android host architecture ("aarch64-linux-android" == armv8-64 / "arm-linux-androideabi" == armv7)
+HOST_ARCH="aarch64-linux-android"
+# set NDK version to be used
+NDK_VER="26.2.11394342"
+NDK_API=24
+# set the sdk path
+ANDROID_SDK_ROOT="${HOME}/android-tools/android-sdk-linux"
+# set the path to the xbmc (kodi) source code path
+KODI_SRC_PATH="${HOME}/dev/xbmc"
+# set the parent folder path that contains the InputStream Adaptive source code folder
+ISA_SRC_PARENT_PATH="${HOME}/dev"
+# set the build type ("Release" or "Debug")
+BUILD_TYPE="Debug"
+
+ADDON_ID="inputstream.adaptive"
+
+# -------------- Building flow
+
+cd $KODI_SRC_PATH/tools/depends
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>> SCRIPT MESSAGE - EVENT: BOOSTRAP"
+./bootstrap
+
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>> SCRIPT MESSAGE - EVENT: CONFIGURING TOOLCHAIN"
+CONFIGURE_EXTRA_OPTIONS="--with-ndk-api=${NDK_API} --with-sdk-path=${ANDROID_SDK_ROOT} --with-ndk-path=${ANDROID_SDK_ROOT}/ndk/${NDK_VER}"
+./configure --host=${HOST_ARCH} --prefix=$KODI_SRC_PATH/xbmc-depends $CONFIGURE_EXTRA_OPTIONS
+
+
+echo ">>>>>>>>>>>>>>>>>>>>>>>>>> SCRIPT MESSAGE - EVENT: BUILDING ADD-ON"
+cd $KODI_SRC_PATH
+make -j$(getconf _NPROCESSORS_ONLN) -C tools/depends/target/binary-addons ADDONS=$ADDON_ID ADDON_SRC_PREFIX=${HOME}/dev INSTALL_PREFIX=${KODI_SRC_PATH}/addons EXTRA_CMAKE_ARGS="-DCMAKE_BUILD_TYPE=${BUILD_TYPE}"
+
+# The builded files are on: $KODI_SRC_PATH/addons/$ADDON_ID
+```
+
+</details>
+
+
 ***
 #### Note
 
