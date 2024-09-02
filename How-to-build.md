@@ -113,7 +113,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 2) `cd <folder>`
 3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
 4) `git clone --branch Piers https://github.com/xbmc/inputstream.adaptive.git` ***1**
-5) Save the following bash (copy it in to a .sh file) in to the main `<folder>`, edit it to configure relative settings, then run it to build ISA:
+5) Save the following bash (copy it in to a file e.g. `build.sh`) in to the main `<folder>`, edit it to configure relative settings, then run it `./build.sh` to build ISA:
 
 ```bash
 #!/bin/sh
