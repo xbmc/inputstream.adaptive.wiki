@@ -16,7 +16,7 @@ Status flags:
 | VOD streaming | ✅ | Generally speaking we have mostly stable support.
 | ADS | ❗ | ADS breaks are not well supported, playback freezes or crashes may occurs.
 | DASH Live with UTCTiming | ❌ | `UTCTiming` tag is not supported, playback problems may occur, like bad buffering or playback freeze, due to bad timing on manifest updates.
-| DASH with multi-periods | ❗ | not well supported, playback problems may occurs.
+| DASH with multi-periods | ❗ | This support has been improved from Kodi 21, but ADS periods may cause problems.
 | DASH with `SubRepresentation` | ❌ | --
 | DASH with multiple `BaseURL` | ❗ | From Kodi v21, the first `BaseURL` is correctly used, other values are ignored.
 | HLS with DISCONTINUTIES | ❗ | not well supported, playback problems may occurs.
