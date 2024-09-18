@@ -102,9 +102,63 @@ Allows to provide custom data for the license request. The data must be ? encode
 
 </p></details>
 
-- [wrapper](#) - To wrap license POST request data
-- [unwrapper](#) - To unwrap the license response data
-- [unwrapper_params](#) - Configuration parameters for the unwrapper's used
+<details><summary><b>🟢 wrapper / unwrapper / unwrapper_params</b> - Widevine only. To wrap/unwrap the license data</summary><p><br>
+Widevine only.
+
+Some services use custom data for license server request/response, where the data are wrapped in other types of formats, such as Base64, JSON, XML, etc... but Widevine by default works only with raw binary data, so its needed to prepare the license data wrapped in a suitable way accepted by the server to make the license request, and after extract the raw data from the wrapped data of the server license response.
+
+There are two ways to manage a custom license:
+1) Use built-in wrappers/unwrappers
+2) Via proxy server. An add-on must implement a proxy server to translate the license request response (as explained on [[How-to-provide-custom-manifest-and-license]])
+
+The built-in method is the simplest, but may be not suitable if the custom license is too much complex.
+
+**`wrapper` parameter flags:**
+- `base64` To encode as base 64
+- `urlenc` To encode as URL
+
+Multiple flags are accepted and must be splitted by `,` char, the sequence order declares the way in which to wrap the data.
+
+**`unwrapper` parameter flags:**
+- `auto` Try auto-detect the wrapping types (single-use only)
+- `base64` To decode as base 64
+- `json` To parse JSON data, required `unwrapper_params`
+- `xml` To parse XML data, required `unwrapper_params`
+
+Multiple flags are accepted and must be splitted by `,` char, the sequence order declares the way in which to unwrap the data.
+
+**`unwrapper_params` parameters:**
+- _"path_data"_: Can be used to specify an absolute JSON or XML path to get the license data.
+- _"path_data_traverse"_: bool, If `True` the search with `path_data` will be performed by traversing all the data to find a specified key instead of an absolute path.
+- _"path_hdcp"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit.
+- _"path_hdcp_traverse"_: bool, If `True` the search with `path_hdcp` will be performed by traversing all the data to find a specified key instead of an absolute path.
+
+**Example to configure built-in wrappers/unwrappers for JSON/BASE64 wrapped license:**
+1) The service require that the license request is encoded as BASE64, the encoded data must be in JSON format. The Json is a dictionary `challenge_base64` that contains the challenge (widevine key request) raw data encoded as base 64.
+2) The license server give a response BASE64 encoded, where contains a JSON with nested dictionaries. The first dictionary is `licenseresponse` that contains `data` dictionary, with the license raw data response encoded as base 64.
+
+```py
+lic_req_data = json.dumps({"challenge_base64": "{CHA-B64}"}) # Prepared Json string, {CHA-B64} used to jniect the challenge as base64
+
+drm_configs = {
+    "com.widevine.alpha": {
+        "license": {
+            "server_url": "https://theserverurl.com",
+            "req_data": base64.b64encode(lic_req_data), # Here we encode as base64, just because its a requirement of the "req_data" parameter.
+            "wrapper": "base64", # Encode "req_data" data as base 64, before make the request
+            "unwrapper": "base64,json,base64", # From the response -> (1) decode as base 64 -> (2) parse JSON path -> (3) decode base 64 the value
+            "unwrapper_params": {"path_data": "licenseresponse/data"}
+        }
+    }
+}
+
+# Expected license response data that will be unwrapped by the configuration:
+response_data = "eyJsaWNlbnNlcmVzcG9uc2UiOiB7ImRhdGEiOiAiZEdocGN5QnBjeUJ5WVhjZ1pHRjBZUT09In19Cg=="
+```
+
+</p></details>
+
+
 - [keyids](#) - KID/Key pairs for clearkey's
 
 WIP
