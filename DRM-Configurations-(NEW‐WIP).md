@@ -18,13 +18,25 @@ The `inputstream.adaptive.drm` property allows you to configure ~each supported 
 
 The expected value is a json string, the base scheme is:
 ```json
-{ "Key system string" : {
-     "Parameter name" : <config value>,
-     "Parameter name 2" : <config value>,
-     ...
+{
+  "Key system string" : {
+    "Parameter name" : <config value>,
+    "Parameter name 2" : <config value>,
+    ...
   },
- ...
+  ...
 }
+```
+```py
+# Brief example for python, full examples on relative chapter
+drm_configs = {
+    "com.widevine.alpha": {
+        "license": {
+            "server_url": "https://theserverurl.com"
+        }
+    }
+}
+list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
 
 **Key system strings:**
