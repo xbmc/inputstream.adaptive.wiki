@@ -129,15 +129,15 @@ Multiple flags are accepted and must be splitted by `,` char, the sequence order
 
 **`unwrapper_params` parameters:**
 - _"path_data"_: Can be used to specify an absolute JSON or XML path to get the license data.
-- _"path_data_traverse"_: bool, If `True` the search with `path_data` will be performed by traversing all the data to find a specified key instead of an absolute path.
+- _"path_data_traverse"_: bool, If `True` the search with `path_data` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
 - _"path_hdcp"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit.
-- _"path_hdcp_traverse"_: bool, If `True` the search with `path_hdcp` will be performed by traversing all the data to find a specified key instead of an absolute path.
+- _"path_hdcp_traverse"_: bool, If `True` the search with `path_hdcp` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
 
 _We cannot provide examples for every use case, here we provide an example that can also be adapted for other use cases as they are similar._
 
 **Example to configure built-in wrappers/unwrappers for JSON/BASE64 wrapped license:**
 1) The service require that the license request is encoded as BASE64, the encoded data must be in JSON format. The Json is a dictionary `challenge_base64` that contains the challenge (widevine key request) raw data encoded as base 64.
-2) The license server give a response BASE64 encoded, where contains a JSON with nested dictionaries. The first dictionary is `licenseresponse` that contains `data` dictionary, with the license raw data response encoded as base 64.
+2) The license server give a response BASE64 encoded, where contains a JSON with nested dictionaries. The first dictionary is `licenseresponse` that contains a nested `data` dictionary, having the license raw data encoded as base 64.
 
 ```py
 lic_req_data = json.dumps({"challenge_base64": "{CHA-B64}"}) # Prepared Json string, {CHA-B64} used to jniect the challenge as base64
