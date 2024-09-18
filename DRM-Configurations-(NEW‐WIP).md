@@ -1,5 +1,5 @@
 ## How to configure DRM's by using the new DRM properties
-
+<code style="color : blu">text</code>
 A manifest can support more DRM's, but a device may support only some DRM's, moreover, this add-on also has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
 
 Currently it is mandatory to specify which DRM to use, using the relative Key system string, this is because ISA currently is unable to automate the choice of DRM for the device in use. The new automatic DRM selection system is on development roadmap and will be implemented in future.
@@ -45,29 +45,17 @@ Each DRM configuration must be set up by using a Key System string (see supporte
 **Parameter names:**
 Unless otherwise specified, each parameter is optional and can be applied to any type of DRM.
 
-- [priority](#parameter-priority) - The DRM priority over other DRM's
-- [license](#parameter-license) - To configure the license request
-- [init_data](#parameter-init_data) - To set custom initialization data
-- [pre_init_data](#parameter-pre_init_data) - Widevine only, for custom licensed manifests
-- [persistent_storage](#parameter-persistent_storage) - Enable the CDM persistent state
-- [secure_decoder](#parameter-secure_decoder) - Enable/disable secure decoder
-- [optional_key_req_params](#parameter-optional_key_req_params) - To set specific initialization CDM parameters
-
-**Mandatory parameters for DRM's:**
-- Widevine DRM: mandatory is the `license`/`server_url` parameter.
-- ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
-
-
-### Parameter: priority
+<details><summary><b>🔵 priority</b> - The DRM priority over others DRM's</summary><p><br>
 Allows this DRM to be given a higher priority than the others (if multiple).
 This can be useful when a manifest support more DRM's and the operating system in use supports all of them. So for example if a specific DRM provides higher resolutions, you can prioritize that DRM over the others.
-The value must be from 1 to "n" where 1 have the higher priority. Invalid values are 0, or the same value for multiple DRM configurations.
+
+The value can start from 1 to "n" where lower number have the higher priority. Invalid values are: 0 or a same value used on multiple DRM's.
 
 _DATA TYPE: int_<br>
 _EXAMPLE:_ `"priority": 1`
+</p></details>
 
-
-### Parameter: license
+<details><summary><b>🔵 license</b> - To configure the license request</summary><p><br>
 There are more parameters for the license, these are strictly dependent on the streaming services so we cannot provide guidelines for every use case, so we just provide generalities.
 
 _DATA TYPE: dict_<br>
@@ -129,19 +117,23 @@ Allows to provide custom data for the license request. The data must be ? encode
 WIP
 
 
+</p></details>
 
-
-### Parameter: init_data
-The value must be encoded as base64.
+<details><summary><b>🔵 init_data</b> - To set custom initialization data</summary><p><br>
 Allow to provide a custom initialization data (PSSH box) for the license request.
+
 The use case usually is for MPEG-DASH manifests that dont provide a `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme for a specific DRM. Therefore to ignore the missing manifest protection schemes you can provide the initialization data.
 
+The value must be encoded as base64.
+
 _DATA TYPE: str_<br>
-_EXAMPLE:_ `"init_data": "base64data"`
+_EXAMPLE:_ `"init_data": "base64 data"`
 
+</p></details>
 
-### Parameter: pre_init_data
+<details><summary><b>🔵 pre_init_data</b> - Widevine only, for custom licensed manifests</summary><p><br>
 Widevine DRM only.
+
 This is required for services that make use of _licensed manifests_ (custom manifests). Compared to the standard manifests (e.g. DASH) this encloses also the license data. To request these custom manifests usually you need to provide the DRM session id and the challenge (widevine key request).
 To obtain these two data, this parameter allows you to pre-initialize the DRM by opening a DRM session.
 To open a DRM session you need to provide a PSSH and KID, both values must be base 64 encoded and splitted by a pipe char `|`.
@@ -158,22 +150,28 @@ WARNING: This feature is currently intended for non-Android systems. Can works a
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"pre_init_data": "PSSH encoded base 64|KID encoded base 64"`
 
+</p></details>
 
-### Parameter: persistent_storage
+<details><summary><b>🔵 persistent_storage</b> - Enables the CDM persistent state</summary><p><br>
 Set to `True` to enable the CDM persistent state. This allow to store locally the session data or other type of state. To be enabled only if the streaming service requires it.
 
 _DATA TYPE: bool_<br>
 _EXAMPLE:_ `"persistent_storage": True`
+</p></details>
 
-### Parameter: secure_decoder
-Set to "True" or "False" to force enable or disable the secure decoder, every time this is set will override the user settings set on the add-on settings window. If you dont want override the add-on settings remove `secure_decoder` parameter and add it only when needed.
+<details><summary><b>🔵 secure_decoder</b> - To enable/disable secure decoder</summary><p><br>
+Set to `True` or `False` to "force" enable or disable the secure decoder, every time this is set will override the user settings set on the add-on settings window.
 
-Disable the secure decoder could be helpful for some android devices, where playback may result with black screen, usually due to faulty Widevine L1 certifications.
+NOTE: If you dont want override the add-on settings, remember to remove `secure_decoder` parameter and so add it only when needed.
+
+Disable the secure decoder could be helpful for some android devices where playback may result in a black screen, usually due to faulty Widevine L1 certifications.
 
 _DATA TYPE: bool_<br>
 _EXAMPLE:_ `"secure_decoder": True`
 
-### Parameter: optional_key_req_params
+</p></details>
+
+<details><summary><b>🔵 optional_key_req_params</b> - To set specific initialization CDM parameters</summary><p><br>
 This parameter is closely related to the type of CDM used, allows you to configure CDM initialization parameters usually used for the key request.
 
 PlayReady DRM:
@@ -181,3 +179,9 @@ PlayReady DRM:
 
 _DATA TYPE: dict_<br>
 _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
+
+</p></details>
+
+**Mandatory parameters for DRM's:**
+- Widevine DRM: mandatory is the `license`/`server_url` parameter.
+- ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
