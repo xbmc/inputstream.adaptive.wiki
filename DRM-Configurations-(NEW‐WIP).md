@@ -160,13 +160,16 @@ response_data = "eyJsaWNlbnNlcmVzcG9uc2UiOiB7ImRhdGEiOiAiZEdocGN5QnBjeUJ5WVhjZ1p
 
 </p></details>
 
+<details><summary><b>🟢 keyids</b> - ClearKey DRM only. Map of KID/Key pairs</summary><p><br>
+Allows to specify a map of unencrypted KID/Key pairs to decrypt stream CENC content, can be useful for diagnosing problems and testing integrations.
 
-- [keyids](#) - KID/Key pairs for clearkey's
+Both KID/Key values must be in hex format.
 
-WIP
-
+_DATA TYPE: dict_<br>
+_EXAMPLE:_ `"keyids": { "KID_1": "KEY_1", "KID_2": "KEY_2" }`
 
 </p></details>
+<br></p></details>
 
 <details><summary><b>🔵 init_data</b> - To set custom initialization data</summary><p><br>
 Allow to provide a custom initialization data (PSSH box) for the license request.
