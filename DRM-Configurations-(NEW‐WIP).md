@@ -16,20 +16,11 @@ _**WIP (from v.22.x.x / Kodi 22)**_
 
 The `inputstream.adaptive.drm` property allows you to configure ~each supported DRM in a manifest. (WIP)~ a single DRM in a manifest, and allow to configure special cases for other encryptions (e.g. HLS AES-128).
 
-The expected value is a json string, the base scheme is:
-```json
-{
-  "Key system string" : {
-    "Parameter name" : <config value>,
-    "Parameter name 2" : <config value>,
-    ...
-  },
-  ...
-}
-```
+The expected value is a json string, the base scheme is structured by a dict that provide a Key System string, the KS string can contains more optionals parameters, as in the following example:
 ```py
 # Brief example for python, full examples on relative chapter
 drm_configs = {
+    # This is Widevine DRM Key System
     "com.widevine.alpha": {
         "license": {
             "server_url": "https://theserverurl.com"
@@ -39,11 +30,9 @@ drm_configs = {
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
 
-**Key system strings:**
-Each DRM configuration must be set up by using a Key System string (see supported list above), except for the special cases such as HLS encryption (e.g. AES-128) which Key System string “none” can be used in order to configure these specific use cases.
+You can specify a DRM Key System (see supported list above), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
 
-**Parameter names:**
-Unless otherwise specified, each parameter is optional and can be applied to any type of DRM.
+To configure a DRM you can use following parameters, each parameter is optional unless otherwise specified:
 
 <details><summary><b>🔵 priority</b> - The DRM priority over others DRM's</summary><p><br>
 Allows this DRM to be given a higher priority than the others (if multiple).
@@ -56,30 +45,21 @@ _EXAMPLE:_ `"priority": 1`
 </p></details>
 
 <details><summary><b>🔵 license</b> - To configure the license request</summary><p><br>
-There are more parameters for the license, these are strictly dependent on the streaming services so we cannot provide guidelines for every use case, so we just provide generalities.
+The configuration for the license request is strictly dependent on the streaming services requirements so we cannot provide guidelines for every use case, so we just provide generalities.
 
 _DATA TYPE: dict_<br>
 
 The license dictionary support these parameters:
-- [server_certificate](#) - To set a license server certificate
-- [server_url](#) - The license server URL
-- [use_http_get_request](#) - Force HTTP GET for the license request
-- [req_headers](#) - To set the HTTP headers for the license request
-- [req_params](#) - To set the HTTP URL parameters for the license request
-- [req_data](#) - To customize the POST request data for the license request
-- [wrapper](#) - To wrap license POST request data
-- [unwrapper](#) - To unwrap the license response data
-- [unwrapper_params](#) - Configuration parameters for the unwrapper's used
-- [keyids](#) - KID/Key pairs for clearkey's
 
-### License parameter: server_certificate
+<details><summary><b>🟢 server_certificate</b> - To set a license server certificate</summary><p><br>
 Specifies a server certificate to be used to encrypt messages to the license server. Must be encoded as Base64.
 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"server_certificate": "base64 data"`
 
+</p></details>
 
-### License parameter: server_url
+<details><summary><b>🟢 server_url</b> - To set a license server URL</summary><p><br>
 Specifies the license server URL where make the license HTTP request.
 
 _For Widevine DRM:_ In the URL is possible optionally inject the DRM challenge (key request) by using following placeholders:
@@ -89,30 +69,43 @@ _For Widevine DRM:_ In the URL is possible optionally inject the DRM challenge (
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"server_url": "http://the-server-url.com/challenge/{CHA-B64U}"`
 
+</p></details>
 
-### License parameter: use_http_get_request
+<details><summary><b>🟢 use_http_get_request</b> - Force HTTP GET for the license request</summary><p><br>
 By enabling this parameter will force an HTTP GET request to request the license (by default the request is done with an HTTP POST request).
 
 _DATA TYPE: bool_<br>
 _EXAMPLE:_ `"use_http_get_request": True`
 
+</p></details>
 
-### License parameter: req_headers
+<details><summary><b>🟢 req_headers</b> - To set the HTTP headers for the license request</summary><p><br>
 Allows to add the HTTP headers to the license HTTP request, values of headers must be URL encoded.
 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"req_headers": "param1=valueUrlEncoded1&param2=valueUrlEncoded2"`
 
+</p></details>
 
-### License parameter: req_params
+<details><summary><b>🟢 req_params</b> - To set parameters to the license URL</summary><p><br>
 Allows to append to the license URL, some URL parameters.
 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"req_params": "/one/two/three-path"`
 
+</p></details>
 
-### License parameter: req_data
+<details><summary><b>🟢 req_data</b> - To customize the POST request data for the license request</summary><p><br>
 Allows to provide custom data for the license request. The data must be ? encoded.
+
+
+
+</p></details>
+
+- [wrapper](#) - To wrap license POST request data
+- [unwrapper](#) - To unwrap the license response data
+- [unwrapper_params](#) - Configuration parameters for the unwrapper's used
+- [keyids](#) - KID/Key pairs for clearkey's
 
 WIP
 
