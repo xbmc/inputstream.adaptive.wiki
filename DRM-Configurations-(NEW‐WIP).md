@@ -84,6 +84,51 @@ The license dictionary support these parameters:
 - [unwrapper_params](#) - Configuration parameters for the unwrapper's used
 - [keyids](#) - KID/Key pairs for clearkey's
 
+### License parameter: server_certificate
+Specifies a server certificate to be used to encrypt messages to the license server. Must be encoded as Base64.
+
+_DATA TYPE: str_<br>
+_EXAMPLE:_ `"server_certificate": "base64 data"`
+
+
+### License parameter: server_url
+Specifies the license server URL where make the license HTTP request.
+
+_For Widevine DRM:_ In the URL is possible optionally inject the DRM challenge (key request) by using following placeholders:
+- `{CHA-B64U}` To inject to the URL the DRM Challenge as base64, URL encoded
+- `{CHA-MD5}` To inject to the URL the DRM Challenge hashed as MD5
+
+_DATA TYPE: str_<br>
+_EXAMPLE:_ `"server_url": "http://the-server-url.com/challenge/{CHA-B64U}"`
+
+
+### License parameter: use_http_get_request
+By enabling this parameter will force an HTTP GET request to request the license (by default the request is done with an HTTP POST request).
+
+_DATA TYPE: bool_<br>
+_EXAMPLE:_ `"use_http_get_request": True`
+
+
+### License parameter: req_headers
+Allows to add the HTTP headers to the license HTTP request, values of headers must be URL encoded.
+
+_DATA TYPE: str_<br>
+_EXAMPLE:_ `"req_headers": "param1=valueUrlEncoded1&param2=valueUrlEncoded2"`
+
+
+### License parameter: req_params
+Allows to append to the license URL, some URL parameters.
+
+_DATA TYPE: str_<br>
+_EXAMPLE:_ `"req_params": "/one/two/three-path"`
+
+
+### License parameter: req_data
+Allows to provide custom data for the license request. The data must be ? encoded.
+
+WIP
+
+
 
 
 ### Parameter: init_data
