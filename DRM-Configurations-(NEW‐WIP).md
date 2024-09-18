@@ -68,8 +68,22 @@ _EXAMPLE:_ `"priority": 1`
 
 
 ### Parameter: license
+There are more parameters for the license, these are strictly dependent on the streaming services so we cannot provide guidelines for every use case, so we just provide generalities.
+
 _DATA TYPE: dict_<br>
-wip
+
+The license dictionary support these parameters:
+- [server_certificate](#) - To set a license server certificate
+- [server_url](#) - The license server URL
+- [use_http_get_request](#) - Force HTTP GET for the license request
+- [req_headers](#) - To set the HTTP headers for the license request
+- [req_params](#) - To set the HTTP URL parameters for the license request
+- [req_data](#) - To customize the POST request data for the license request
+- [wrapper](#) - To wrap license POST request data
+- [unwrapper](#) - To unwrap the license response data
+- [unwrapper_params](#) - Configuration parameters for the unwrapper's used
+- [keyids](#) - KID/Key pairs for clearkey's
+
 
 
 ### Parameter: init_data
