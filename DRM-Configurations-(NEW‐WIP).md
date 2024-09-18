@@ -133,6 +133,8 @@ Multiple flags are accepted and must be splitted by `,` char, the sequence order
 - _"path_hdcp"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit.
 - _"path_hdcp_traverse"_: bool, If `True` the search with `path_hdcp` will be performed by traversing all the data to find a specified key instead of an absolute path.
 
+_We cannot provide examples for every use case, here we provide an example that can also be adapted for other use cases as they are similar._
+
 **Example to configure built-in wrappers/unwrappers for JSON/BASE64 wrapped license:**
 1) The service require that the license request is encoded as BASE64, the encoded data must be in JSON format. The Json is a dictionary `challenge_base64` that contains the challenge (widevine key request) raw data encoded as base 64.
 2) The license server give a response BASE64 encoded, where contains a JSON with nested dictionaries. The first dictionary is `licenseresponse` that contains `data` dictionary, with the license raw data response encoded as base 64.
