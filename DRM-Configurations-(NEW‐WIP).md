@@ -5,8 +5,8 @@ A manifest can support more DRM's, but a device may support only some DRM's, mor
 Currently it is mandatory to specify which DRM to use, using the relative Key system string, this is because ISA currently is unable to automate the choice of DRM for the device in use. The new automatic DRM selection system is on development roadmap and will be implemented in future.
 
 There are two ways to configure the DRM:
-- `inputstream.adaptive.drm_legacy` To configure a single DRM
-- `inputstream.adaptive.drm` To configure a single or multiple DRM's
+- `inputstream.adaptive.drm_legacy` Simple method to configure a single DRM
+- `inputstream.adaptive.drm` Advanced method to configure a single or multiple DRM's
 
 ## How to configure `inputstream.adaptive.drm`
 
