@@ -67,9 +67,10 @@ If enabled, the license data will be saved to disk when playback starts, these f
 Filenames are composed as: CDM_identifier.type_of_data
 
 Some Widewine examples:
-* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.challenge -> The challenge data used
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.challenge -> The challenge (key request) obtained from CDM initialization
 * EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.init -> The initial (pssh) data used for the license request
-* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.response -> The license response
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.request -> The license request data _[Kodi v22 or above]_
+* EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED.response -> The license response data
 
 Every time a new video is played, these files will be overwritten.
 
