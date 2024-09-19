@@ -186,6 +186,8 @@ drm_configs = {
 response_data = "eyJsaWNlbnNlcmVzcG9uc2UiOiB7ImRhdGEiOiAiZEdocGN5QnBjeUJ5WVhjZ1pHRjBZUT09In19Cg=="
 ```
 
+To check if you are sending/receive the data correctly, you can enable the [ISA expert setting to save the license data](https://github.com/xbmc/inputstream.adaptive/wiki/Dev.-FAQ#how-to-debug-license-data) and so inspect the saved files. In short, the ".request" file should reflect the format required by your service provider, while ".response" file should show that it contains only the raw license data.
+
 </p></details>
 
 <details><summary><b>🟢 keyids</b> - ClearKey DRM only. Map of KID/Key pairs</summary><p><br>
