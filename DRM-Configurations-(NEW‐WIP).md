@@ -95,11 +95,39 @@ _EXAMPLE:_ `"req_params": "/one/two/three-path"`
 
 </p></details>
 
-<details><summary><b>🟢 req_data</b> - To customize the POST request data for the license request</summary><p><br>
-Allows to provide custom data for the license request. The data must be ? encoded.
+<details><summary><b>🟢 req_data</b> - To customize the data for the license request</summary><p><br>
+Allows to provide custom data for the license request. The data must be base 64 encoded.
 
+It is usually used when a license requet/response makes use of wrappers, so the data structure is customized with other types of formats by the service provider, such as JSON, BASE64, etc... (see `wrapper`/`unwrapper` parameters).
 
+You can construct the format of the required data structure as a string and use the following placeholders to inject specific data into the constructed string:
 
+- `{CHA-RAW}` Challenge (key request) data as is, raw
+- `{CHA-B64}` Challenge (key request) data base64 encoded
+- `{CHA-B64U}` Challenge (key request) data base64 and URL encoded
+- `{CHA-DEC}` Challenge (key request) data decimal converted (each char converted as integer concatenated by comma)
+- `{SID-RAW}` Session ID as is, raw
+- `{SID-B64}` Session ID base64 encoded
+- `{SID-B64U}` Session ID base64 and URL encoded
+- `{KID-UUID}` KeyID as UUID format
+- `{KID-HEX}` KeyID as HEX format
+- `{PSSH-B64}` Initialization PSSH data base64 encoded
+- `{PSSH-B64U}` Initialization PSSH data base64 and URL encoded
+
+_DATA TYPE: str_<br>
+_EXAMPLE:_ Example of provider customized license request data as JSON with injected challenge data and session ID
+```py
+lic_req_data = json.dumps({"movie_id": "123456", "challenge_base64": "{CHA-B64}", "SID": "{SID-B64}"})
+
+drm_configs = {
+    "...": {
+        "license": {
+            "req_data": base64.b64encode(lic_req_data),
+            ...
+        }
+    }
+}
+```
 </p></details>
 
 <details><summary><b>🟢 wrapper / unwrapper / unwrapper_params</b> - Widevine only. To wrap/unwrap the license data</summary><p><br>
@@ -146,7 +174,7 @@ drm_configs = {
     "com.widevine.alpha": {
         "license": {
             "server_url": "https://theserverurl.com",
-            "req_data": base64.b64encode(lic_req_data), # Here we encode as base64, just because its a requirement of the "req_data" parameter.
+            "req_data": base64.b64encode(lic_req_data), # Encoded as base64, because its a requirement of the "req_data" parameter.
             "wrapper": "base64", # Encode "req_data" data as base 64, before make the request
             "unwrapper": "base64,json,base64", # From the response -> (1) decode as base 64 -> (2) parse JSON path -> (3) decode base 64 the value
             "unwrapper_params": {"path_data": "licenseresponse/data"}
@@ -172,7 +200,7 @@ _EXAMPLE:_ `"keyids": { "KID_1": "KEY_1", "KID_2": "KEY_2" }`
 <br></p></details>
 
 <details><summary><b>🔵 init_data</b> - To set custom initialization data</summary><p><br>
-Allow to provide a custom initialization data (PSSH box) for the license request.
+Allow to provide a custom initialization data (PSSH box) to initialize the CDM.
 
 The use case usually is for MPEG-DASH manifests that dont provide a `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme for a specific DRM. Therefore to ignore the missing manifest protection schemes you can provide the initialization data.
 
