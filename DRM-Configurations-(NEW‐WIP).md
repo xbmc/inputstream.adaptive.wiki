@@ -16,7 +16,7 @@ _**WIP (from v.22.x.x / Kodi 22)**_
 
 The `inputstream.adaptive.drm` property allows you to configure ~each supported DRM in a manifest. (WIP)~ a single DRM in a manifest, and allow to configure special cases for other encryptions (e.g. HLS AES-128).
 
-The expected value is a json string, the base scheme is structured by a dict that provide a Key System string, the KS string can contains more optionals parameters, as in the following example:
+The expected value is a json converted as string. The base scheme is structured by a dictionary, where the key is a _Key System_ string, and the value is a dictionary with most of the time optionals parameters, as in the following example:
 ```py
 # Brief example for python, full examples on relative chapter
 drm_configs = {
@@ -32,7 +32,13 @@ list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 
 You can specify a DRM Key System (see supported list above), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
 
-To configure a DRM you can use following parameters, each parameter is optional unless otherwise specified:
+### Mandatory parameters for DRM's
+The following DRM's require some mandatory parameters:
+- Widevine DRM: mandatory is the `license`/`server_url` parameter.
+- ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
+
+### Configuration parameters
+To configure a DRM you can use following parameters, each parameter is optional unless otherwise specified
 
 <details><summary><b>🔵 priority</b> - The DRM priority over others DRM's</summary><p><br>
 Allows this DRM to be given a higher priority than the others (if multiple).
@@ -186,7 +192,7 @@ drm_configs = {
 response_data = "eyJsaWNlbnNlcmVzcG9uc2UiOiB7ImRhdGEiOiAiZEdocGN5QnBjeUJ5WVhjZ1pHRjBZUT09In19Cg=="
 ```
 
-To check if you are sending/receive the data correctly, you can enable the [ISA expert setting to save the license data](https://github.com/xbmc/inputstream.adaptive/wiki/Dev.-FAQ#how-to-debug-license-data) and so inspect the saved files. In short, the ".request" file should reflect the format required by your service provider, while ".response" file should show that it contains only the raw license data.
+To check if you are sending/receive the data correctly, you can enable the [ISA expert setting to save the license data](https://github.com/xbmc/inputstream.adaptive/wiki/Dev.-FAQ#how-to-debug-license-data) and so inspect the saved files. In short, the ".request" file should reflect the format required by your service provider, while ".response" file should show that it contains only the license data (raw) bytes.
 
 </p></details>
 
@@ -263,7 +269,3 @@ _DATA TYPE: dict_<br>
 _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 
 </p></details>
-
-**Mandatory parameters for DRM's:**
-- Widevine DRM: mandatory is the `license`/`server_url` parameter.
-- ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
