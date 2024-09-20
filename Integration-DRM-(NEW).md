@@ -337,11 +337,13 @@ _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 <summary><b>🟠<code>old properties</code> - Deprecated advanced method, compatible from Kodi v18 to v22</b> <sup>[click to expand]</sup></summary>
 <p>
 
+_Available from Kodi 18 to Kodi 22_
+
 This is the old advanced method that makes use of multiple properties which is now deprecated.
 
 **We recommend using this method only with older versions of Kodi so _from Kodi v18 to v21_.**<br>
 Starting with Kodi v22 we recommend the use of the new _"drm"_ property interface.<br>
-If instead you don't need of an advanced method, use the _"drm_legacy"_ property available from Kodi v21.
+If instead you don't need of an advanced method, you can use the _"drm_legacy"_ property that is available from Kodi v21.
 
 Open this [x]() page to learn how to use the old properties.
 
