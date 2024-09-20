@@ -11,7 +11,7 @@ _Widevine CDM note:_ For all operative systems other than Android is required th
 ## How to configure DRM's
 To configure the DRM's you can use one of these properties:
 <details>
-<summary><b>🟠<code>inputstream.adaptive.drm_legacy</code> - Simple method to configure a single DRM</b> <sup>[click to expand]</sup></summary>
+<summary><b>🟠<code>inputstream.adaptive.drm_legacy</code> - Simple method to configure a single DRM</b> [Kodi v21+] <sup>[click to expand]</sup></summary>
 <p>
 
 _Available from v.21.5.0 / Kodi 21_
@@ -69,7 +69,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https:/
 <br></p></details>
 
 <details>
-<summary><b>🟠<code>inputstream.adaptive.drm</code> - Advanced method to configure one or more DRM's</b> <sup>[click to expand]</sup></summary>
+<summary><b>🟠<code>inputstream.adaptive.drm</code> - Advanced method to configure one or more DRM's</b> [Kodi v22+] <sup>[click to expand]</sup></summary>
 <p>
 
 _Available from v.22.x.x / Kodi 22_
@@ -331,6 +331,22 @@ _DATA TYPE: dict_<br>
 _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 
 </p></details>
+<br></p></details>
+
+<details>
+<summary><b>🟠<code>old properties</code> - Deprecated advanced method, compatible from Kodi v18 to v22</b> <sup>[click to expand]</sup></summary>
+<p>
+
+This is the old advanced method that makes use of multiple properties which is now deprecated.
+
+**We recommend using this method only with older versions of Kodi so _from Kodi v18 to v21_.**<br>
+Starting with Kodi v22 we recommend the use of the new _"drm"_ property interface.<br>
+If instead you don't need of an advanced method, use the _"drm_legacy"_ property available from Kodi v21.
+
+Open this [x]() page to learn how to use the old properties.
+
+_The support of this old method will be removed in future versions of Kodi._
+
 <br></p></details>
 
 <br>
