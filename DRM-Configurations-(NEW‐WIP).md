@@ -8,6 +8,22 @@ There are two ways to configure the DRM:
 - `inputstream.adaptive.drm_legacy` Simple method to configure a single DRM
 - `inputstream.adaptive.drm` Advanced method to configure a single or multiple DRM's
 
+_Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
+
+## DRM Key System's
+List of supported DRM Key Systems, required to set a DRM configuration.
+
+| DRM Name                              | KeySystem      |
+| ------------------------------------- | -------------- |
+| Widevine *                            | com.widevine.alpha |
+| PlayReady (android only)              | com.microsoft.playready |
+| Wiseplay (android only)               | com.huawei.wiseplay |
+| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
+| _Special case, for encryptions without DRM_ | none |
+
+The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
+
+
 ## How to configure `inputstream.adaptive.drm`
 
 _**WIP (from v.22.x.x / Kodi 22)**_
