@@ -333,6 +333,7 @@ _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 </p></details>
 <br></p></details>
 
+<br>
 <details>
 <summary><b>🟠<code>inputstream.adaptive.drm</code> - Examples</b> <sup>[click to expand]</sup></summary>
 <p>
