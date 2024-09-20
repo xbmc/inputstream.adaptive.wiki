@@ -12,20 +12,20 @@ _Widevine CDM note:_ For all operative systems other than Android is required th
 ## DRM Key System's
 List of supported DRM Key Systems, required to set a DRM configuration.
 
-| DRM Name                              | KeySystem      |
-| ------------------------------------- | -------------- |
-| Widevine *                            | com.widevine.alpha |
+| DRM Name                              | Key System              |
+| ------------------------------------- | ----------------------- |
+| Widevine *                            | com.widevine.alpha      |
 | PlayReady (android only)              | com.microsoft.playready |
-| Wiseplay (android only)               | com.huawei.wiseplay |
-| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
-| _Special case, for encryptions without DRM_ | none |
+| Wiseplay (android only)               | com.huawei.wiseplay     |
+| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey         |
+| _Special case, for encryptions without DRM_ | none              |
 
 The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
 
 
 ## How to configure `inputstream.adaptive.drm_legacy`
-The simple way to set up a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
-it configure a single DRM, that will have the higher priority (over others DRM's, if any on the manifest).
+The simple way to configure a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
+it can configure a single DRM, that will have the higher priority (over others DRM's, if any on the manifest).
 
 The expected value is a string, which can be extended with 2 more optional pipes `|` as required:<br/>
 `[DRM KeySystem] | [License server URL or KeyId's] | [License server headers]`
@@ -82,7 +82,7 @@ _**WIP (from v.22.x.x / Kodi 22)**_
 
 **WIP NOTICE:** This new property is under development and does not yet support multiple DRM configurations, just a single one.
 
-The `inputstream.adaptive.drm` property allows you to configure ~each supported DRM in a manifest. (WIP)~ a single DRM in a manifest, and allow to configure special cases for other encryptions (e.g. HLS AES-128).
+The advanced method allows you to configure multiple DRM's at same time with more complex parameters. ~The choice of DRM for stream playback will be selected according to the DRM's supported by the manifest and the DRM's supported by the device in use. This can be adjusted by using priorities.~
 
 The expected value is a json converted as string. The base scheme is structured by a dictionary, where the key is a _Key System_ string, and the value is a dictionary with most of the time optionals parameters, as in the following example:
 ```py
