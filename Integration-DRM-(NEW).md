@@ -66,7 +66,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|0001020
 # License URL provided by property: (supported from v21.5.3)
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
 ```
-</p></details>
+<br></p></details>
 
 <details>
 <summary><b>🟠<code>inputstream.adaptive.drm</code> - Advanced method to configure one or more DRM's</b> <sup>[click to expand]</sup></summary>
@@ -331,7 +331,7 @@ _DATA TYPE: dict_<br>
 _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 
 </p></details>
-</p></details>
+<br></p></details>
 
 <details>
 <summary><b>🟠<code>inputstream.adaptive.drm</code> - Examples</b> <sup>[click to expand]</sup></summary>
