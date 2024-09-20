@@ -1,12 +1,11 @@
 ## How to configure DRM's by using the new DRM properties
-<code style="color : blu">text</code>
 A manifest can support more DRM's, but a device may support only some DRM's, moreover, this add-on also has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
 
 Currently it is mandatory to specify which DRM to use, using the relative Key system string, this is because ISA currently is unable to automate the choice of DRM for the device in use. The new automatic DRM selection system is on development roadmap and will be implemented in future.
 
 There are two ways to configure the DRM:
-- `inputstream.adaptive.drm_legacy` Simple method to configure a single DRM
-- `inputstream.adaptive.drm` Advanced method to configure a single or multiple DRM's
+- `inputstream.adaptive.drm_legacy` Simple method to configure a single DRM _[from v.21.5.0 / Kodi 21]_
+- `inputstream.adaptive.drm` Advanced method to configure a single or multiple DRM's _[from v.22.x.x / Kodi 22]_
 
 _Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
@@ -22,6 +21,59 @@ List of supported DRM Key Systems, required to set a DRM configuration.
 | _Special case, for encryptions without DRM_ | none |
 
 The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
+
+
+## How to configure `inputstream.adaptive.drm_legacy`
+The simple way to set up a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
+it configure a single DRM, that will have the higher priority (over others DRM's, if any on the manifest).
+
+The expected value is a string, which can be extended with 2 more optional pipes `|` as required:<br/>
+`[DRM KeySystem] | [License server URL or KeyId's] | [License server headers]`
+
+Template fields:
+- **[DRM Key System]**<br/>
+The _Key System_ of the DRM to configure, the supported Key System strings are shown in the table above.
+
+- **[License server URL or KeyId's]**<br/>
+Widevine DRM: its mandatory to specify the URL of the license server.<br/>
+ClearKey DRM: if the manifest does not embed the license server url, mandatory is specify the license server URL, or KID/KeyId's pairs for the decryption string must be composed as follow: `kid1:key1,kid2:key2,kid3:key3,...` where the values are in HEX format.
+
+- **[License server headers]**<br/>
+Allow you to add custom HTTP headers for the license HTTP request. With some providers it may be necessary to avoid a server rejection of the HTTP request.<br/>
+We suggest to URL encode the headers values. The headers string must follow the scheme: `param1=value1&param2=value2`
+
+Example for Widevine:
+
+```py
+# Flat string example
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://license.server.com/licenserequest|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36')
+
+# Constructed string example (recommended)
+license_headers = {
+    'Content-Type': 'application/octet-stream',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
+}
+from urllib.parse import urlencode
+drm_config = {  # Keeping items in order
+    'DRM KeySystem': 'com.widevine.alpha'
+    'License server url': 'https://license.server.com/licenserequest',
+    'License headers': urlencode(license_headers)
+}
+listitem.setProperty('inputstream.adaptive.drm_legacy', '|'.join(drm_config.values()))
+```
+Example for PlayReady:
+```py
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
+```
+Example for ClearKey:
+```py
+# KeyId's provided by manifest:
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey')
+# KeyId's provided by property:
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|000102030405060708090a0b0c0d0e0f:00112233445566778899aabbccddeeff')
+# License URL provided by property: (supported from v21.5.3)
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
+```
 
 
 ## How to configure `inputstream.adaptive.drm`
