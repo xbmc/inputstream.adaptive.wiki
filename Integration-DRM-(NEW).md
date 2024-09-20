@@ -368,7 +368,7 @@ List of supported DRM Key Systems, required to set a DRM configuration.
 | PlayReady (android only)              | com.microsoft.playready |
 | Wiseplay (android only)               | com.huawei.wiseplay     |
 | ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey         |
-| _Special case, for encryptions without DRM_ | none              |
+| _Special case, for encryptions without DRM_ (Kodi 22+) | none   |
 
 The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
 
