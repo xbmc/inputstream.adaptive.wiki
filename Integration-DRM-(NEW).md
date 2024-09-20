@@ -374,4 +374,76 @@ The special case `none` can be used to set some parameters to other encryption c
 
 
 ## Other
+<details>
+<summary><b>🟤 License URL too long - How to solve PVR binary API bug (Only for Kodi v20-v21)</b><sup> [click to expand]</sup></summary>
+<p>
+
+On all Kodi versions until v21, there is a know Kodi PVR API interface bug, that truncate ISAdaptive properties values to max 1024 chars, then if the server license URL is too long will trucate the data set on the InputStream properties (e.g. `inputstream.adaptive.license_key`), and the video playback will fails.
+
+**The PVR API bug has been fixed on Kodi v22.**
+
+To workaround this bug, has been added these two properties (that can be used only on Kodi 20/21) to split the URL on two parts of 1024 chars:
+- `inputstream.adaptive.license_url` _[deprecated on Kodi 22]_
+- `inputstream.adaptive.license_url_append` _[deprecated on Kodi 22]_
+
+How to do:
+1) Leave empty the field used to set the license URL (e.g. on `inputstream.adaptive.license_key` the _[license server URL]_ template field)
+2) Take care to split the license server url in two parts of 1024 chars, then use `license_url` to specify the first 1024 chars, and `license_url_append` to add the last part of remaining url chars.
+
+NOTE: On Kodi v20, has been introduced from ISA v20.3.15
+
+</p></details>
+
+
+<details>
+<summary><b>🟤 How to configure SmoothStreaming PlayReady manifest to use Widevine</b><sup> [click to expand]</sup></summary>
+<p>
+
+Some video services can use SmoothStreaming manifests protected with PlayReady DRM, and may also provide a Widevine server license URL.
+Then it is possible try to force use Widevine DRM to play the contents protected with PlayReady DRM.
+This is useful because currently the use of PlayReady is limited on android only, and some android devices may not support PlayReady.
+
+To force Widevine you need just to specify "com.widevine.alpha" (instead of "com.microsoft.playready") and set the license server URL, as follow:
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.ms-sstr+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.manifest_type', 'ism') # Deprecated on Kodi 21, removed on Kodi 22
+if Kodi < v21:
+  listitem.setProperty('inputstream.adaptive.license_type', 'com.widevine.alpha')
+  listitem.setProperty('inputstream.adaptive.license_key', 'https://widevinelicenseserverurl')
+if Kodi >= v21:
+  listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://widevinelicenseserverurl')
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+#### If the video service require custom data to the Widevine PSSH:
+You can pass your custom data by using `inputstream.adaptive.license_data` property, the data must be encoded as base64.
+
+Two placeholders can be optionally used to inject data in to the custom data:
+- `{KID}` to inject the KID as bytes
+- `{UUID}` to inject the KID as UUID string
+
+The placeholders if used must be encoded as base64 together with the raw data, and not separately.
+
+Technically speaking the custom data will be added to `content_id` field of `WidevinePsshData` structure of Widevine PSSH. The `WidevinePsshData` generated will be add to a standard generated PSSH box.
+
+</p></details>
+
+
+<details>
+<summary><b>🟤 ClearKey DRM remarks and limitations</b><sup> [click to expand]</sup></summary>
+<p>
+
+- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+- It can be used to test streams protected with other types of DRM's, by providing the appropriate kid / key's pairs.
+- Only "cenc" encryption protection is supported, so no "cbcs" encryption.
+- With the current implementation when the license request by URL is a requirement, requests will be made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
+- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
+
+</p></details>
 
