@@ -1,29 +1,21 @@
-## How to configure DRM's by using the new DRM properties
-A manifest can support more DRM's, but a device may support only some DRM's, moreover, this add-on also has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
+To play DRM-protected content is required, in addition to the standard properties described on [[Integration]] page, set a property to configure the DRM(s) to be used.
 
-Currently it is mandatory to specify which DRM to use, using the relative Key system string, this is because ISA currently is unable to automate the choice of DRM for the device in use. The new automatic DRM selection system is on development roadmap and will be implemented in future.
+Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or more DRM's, but a device may support only some DRM's, moreover this add-on has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
 
-There are two ways to configure the DRM:
-- `inputstream.adaptive.drm_legacy` Simple method to configure a single DRM _[from v.21.5.0 / Kodi 21]_
-- `inputstream.adaptive.drm` Advanced method to configure a single or multiple DRM's _[from v.22.x.x / Kodi 22]_
+You will have to configure the DRM, according to the needs of the service provider.
+
+The choice of DRM to be used (when a manifest support more DRM's) in the future will be made automatically so its not implemented yet, at today it is mandatory to specify which DRM to used, by taking in account the operative system used and add-on limitations.
 
 _Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
-## DRM Key System's
-List of supported DRM Key Systems, required to set a DRM configuration.
+## How to configure DRM's
+To configure the DRM's you can use one of these properties:
+<details>
+<summary><b>🟠<code>inputstream.adaptive.drm_legacy</code> - Simple method to configure a single DRM</b> <sup>[click to expand]</sup></summary>
+<p>
 
-| DRM Name                              | Key System              |
-| ------------------------------------- | ----------------------- |
-| Widevine                              | com.widevine.alpha      |
-| PlayReady (android only)              | com.microsoft.playready |
-| Wiseplay (android only)               | com.huawei.wiseplay     |
-| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey         |
-| _Special case, for encryptions without DRM_ | none              |
+_Available from v.21.5.0 / Kodi 21_
 
-The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
-
-
-## How to configure `inputstream.adaptive.drm_legacy`
 The simple way to configure a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
 it can configure a single DRM, that will have the higher priority (over others DRM's, if any on the manifest).
 
@@ -74,11 +66,13 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|0001020
 # License URL provided by property: (supported from v21.5.3)
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
 ```
+</p></details>
 
+<details>
+<summary><b>🟠<code>inputstream.adaptive.drm</code> - Advanced method to configure one or more DRM's</b> <sup>[click to expand]</sup></summary>
+<p>
 
-## How to configure `inputstream.adaptive.drm`
-
-_**WIP (from v.22.x.x / Kodi 22)**_
+_Available from v.22.x.x / Kodi 22_
 
 **WIP NOTICE:** This new property is under development and does not yet support multiple DRM configurations, just a single one.
 
@@ -337,3 +331,29 @@ _DATA TYPE: dict_<br>
 _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 
 </p></details>
+</p></details>
+
+<details>
+<summary><b>🟠<code>inputstream.adaptive.drm</code> - Examples</b> <sup>[click to expand]</sup></summary>
+<p>
+
+
+
+</p></details>
+
+## DRM Key System's
+List of supported DRM Key Systems, required to set a DRM configuration.
+
+| DRM Name                              | Key System              |
+| ------------------------------------- | ----------------------- |
+| Widevine                              | com.widevine.alpha      |
+| PlayReady (android only)              | com.microsoft.playready |
+| Wiseplay (android only)               | com.huawei.wiseplay     |
+| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey         |
+| _Special case, for encryptions without DRM_ | none              |
+
+The special case `none` can be used to set some parameters to other encryption cases for example HLS AES-128.
+
+
+## Other
+
