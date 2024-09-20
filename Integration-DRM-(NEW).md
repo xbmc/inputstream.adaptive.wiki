@@ -14,7 +14,7 @@ List of supported DRM Key Systems, required to set a DRM configuration.
 
 | DRM Name                              | Key System              |
 | ------------------------------------- | ----------------------- |
-| Widevine *                            | com.widevine.alpha      |
+| Widevine                              | com.widevine.alpha      |
 | PlayReady (android only)              | com.microsoft.playready |
 | Wiseplay (android only)               | com.huawei.wiseplay     |
 | ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey         |
