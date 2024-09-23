@@ -13,6 +13,7 @@
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
 - [[Set resolution limits for DRM streams]]
+- [[Custom DASH manifest tags]]
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
 - [[Widevine ARM64 support]]
