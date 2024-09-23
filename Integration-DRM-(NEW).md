@@ -1,10 +1,8 @@
-To play DRM-protected content is required, in addition to the standard properties described on [[Integration]] page, set a property to configure the DRM(s) to be used.
+To play DRM-protected content is required, in addition to the standard properties described on [[Integration]] page, configure the DRM(s) to be used.
 
-Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or more DRM's, but a device may support only some DRM's, moreover this add-on has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
+Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or more DRM's, but a device (operative system) may support only some DRM's, moreover this add-on has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
 
-You will have to configure the DRM, according to the needs of the service provider.
-
-The choice of DRM to be used (when a manifest support more DRM's) in the future will be made automatically so its not implemented yet, at today it is mandatory to specify which DRM to used, by taking in account the operative system used and add-on limitations.
+The choice of the DRM will have to be handled by the add-on or playlist that starts the playback, by taking into account the variables mentioned earlier. However an implementation to handle DRM choice automatically is planned in the development roadmap.
 
 _Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
