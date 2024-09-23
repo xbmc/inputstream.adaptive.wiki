@@ -334,7 +334,7 @@ _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 <br></p></details>
 
 <details>
-<summary><b>🟠<code>old properties</code> - Deprecated advanced method, compatible from Kodi v18 to v22</b> <sup>[click to expand]</sup></summary>
+<summary><b>🟠<code>old properties</code> - Deprecated advanced method</b> [from Kodi v18 to v22] <sup>[click to expand]</sup></summary>
 <p>
 
 _Available from Kodi 18 to Kodi 22_
