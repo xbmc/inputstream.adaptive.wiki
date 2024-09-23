@@ -12,7 +12,7 @@
 - [[How to provide custom manifest and license]]
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
-- [[Resolution limits for playable streams]]
+- [[Set resolution limits for DRM streams]]
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
 - [[Widevine ARM64 support]]
