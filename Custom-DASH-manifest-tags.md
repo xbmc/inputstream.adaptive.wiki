@@ -39,6 +39,8 @@ The `robustness_level` attribute can contains a string with value:
 - `HW_SECURE_CODECS_NOT_ALLOWED` to disable secure decoder _[Kodi v22 or above]_
 - Empty value (or remove the tag) to not affect the user setting
 
+Note: despite tag its added inside an AdaptationSet currently it does not matter on which stream, because it is applied to the whole `Period`.
+
 Example:
 ```xml
 ...
