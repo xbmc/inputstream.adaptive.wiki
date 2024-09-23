@@ -178,7 +178,7 @@ Specify how handle the data of HTTP license response:
 * `J`[license tokens] payload is wrapped with JSON format. You must specify the license tokens names to allow inputstream.adaptive searches for the  license key and optionally the HDCP limit. The tokens must be separated by `;`. The first token must be for the key license, the second one, optional, for the HDCP limit. The HDCP limit is the result of resolution width multiplied for its height. For example to limit until to 720p: 1280x720 the result will be 921600.
 * `JB`[license tokens] same meaning of _J[license tokens]_ but the value contained in the JSON path is encoded as base64.
 * `BJ`[license tokens] same meaning of _J[license tokens]_ but the JSON is encoded as base64 and the value contained in the JSON path is raw.
-* `HB` if the payload is after two return chars `\r\n\r\n` in binary raw format.
+* `HB` if the payload is after two return chars `\r\n\r\n` in binary raw format. _[removed on Kodi 22]_
 
 Most of time a license server return raw data `R`.
 
