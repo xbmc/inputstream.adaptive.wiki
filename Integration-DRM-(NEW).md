@@ -7,7 +7,7 @@ The choice of the DRM will have to be handled by the add-on or playlist that sta
 _Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
 ## How to configure DRM's
-To configure the DRM's you can use one of these properties:
+To configure the DRM's you can use one of these three methods:
 <details>
 <summary><b>🟠<code>old properties</code> - Deprecated advanced method</b> [from Kodi v18 to v22] <sup>[click to expand]</sup></summary>
 <p>
