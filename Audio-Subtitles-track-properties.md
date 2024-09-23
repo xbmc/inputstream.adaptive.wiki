@@ -1,4 +1,9 @@
-When we talk about audio/subtitles track properties, we are talking about track properties such as default track, impaired (description) track, forced track, original (language) track, ... which can be viewed also in Kodi audio/subtitles OSD settings while playing. Whenever possible these properties are automatically parsed/assigned from the manifest data. But there are particular situations that may need some fine tuning, so we provide some special tags but for DASH manifests only.
+When we talk about audio/subtitles track properties, we are talking about track properties such as _default track_, _impaired (description) track_, _forced track_, _original (language) track_, ... which can be viewed also in Kodi audio/subtitles OSD settings while playing. These determine how tracks will be selected when playback starts, based on the user settings set on Kodi.
+
+Here to follow the general track selection behavior of the Kodi framework.
+
+Whenever possible these properties are automatically parsed/assigned by using the manifest data. 
+But being that the specifications of the manifests (DASH, HLS, ...) may differ from what the Kodi framework require, there are situations where these properties are not assigned or are assigned incorrectly. For DASH manifest are supported some custom tags to do some fine tuning, see wiki [[Custom DASH manifest tags]] page.
 
 ## Meaning of "default" track property in Kodi
 The meaning of "default" on Kodi may differ from the specifications of manifest types (DASH, HLS, ...). Assigning these properties on Kodi tracks has the following meanings:
@@ -22,28 +27,3 @@ Consider the following example, we have a manifest with 2 subtitles tracks:
 - Subtitles track italian - (an author version 2)
 
 Both track are same language and differ only for the author. To allow Kodi to automatically select (prioritise) a preferred track, we have to set to default one of the two tracks. If not set, Kodi will select the first one in index order, without distinction.
-
-## Additional DASH tags to add or override stream properties
-For DASH manifests we provide the support to some tags that are not part of the DASH specification, to allows set or override manifest streams properties. These will have to be added to the manifest manually by using a proxy.
-
-### Audio tags
-Each property accept `true` or `false` value, and must be set in `AdaptationSet` tag:
-
-- `default`: Set the track as default (for cases above)
-- `original`: Set the track as original language
-- `impaired`: Set the track for impaired
-
-Example:
-
-`<AdaptationSet lang="fr" contentType="audio" mimeType="audio/mp4" impaired="false" original="true" default="false">`
-
-### Subtitles tags
-Each property accept `true` or `false` value, and must be set in `AdaptationSet` tag:
-
-- `default`: Set the track as default (for cases above)
-- `forced`: Set the track as forced subtitle
-- `impaired`: Set the track for impaired
-
-Example:
-
-`<AdaptationSet lang="fr" codecs="wvtt" contentType="text" mimeType="text/vtt" impaired="false" forced="true" default="false">`
