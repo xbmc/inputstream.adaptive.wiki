@@ -406,7 +406,10 @@ listitem.setMimeType('application/vnd.ms-sstr+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
+# Example configuration with drm_legacy property
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
+# Example configuration with drm property
+listitem.setProperty('inputstream.adaptive.drm', '{com.microsoft.playready: None}')
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
