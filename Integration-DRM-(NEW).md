@@ -433,6 +433,26 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 
+#### DASH + CLEARKEY: Play encrypted video stream from add-on by providing clear key's
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/dash+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+
+drm_cfg = {"org.w3.clearkey":
+    {"license":
+        {"keyids": { "KID_1": "KEY_1", "KID_2": "KEY_2" }}
+    }
+}
+listitem.setProperty('inputstream.adaptive.drm', json.dumps(drm_cfg))
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
 
 </p></details>
 
