@@ -422,7 +422,7 @@ listitem.setContentLookup(False)
 listitem.setProperty('inputstream', 'inputstream.adaptive')
 # Usually there is no need to set inputstream.adaptive.drm or inputstream.adaptive.drm_legacy
 # but, if you need to add custom headers or parameters to the HLS HTTP key request's
-# you can use the following configuration:
+# you can use the following configuration (the Key System is, none):
 encrypt_cfg = {"none":{"license": {"req_headers": "User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36", "req_params": "/example/param"}}}
 listitem.setProperty('inputstream.adaptive.drm', json.dumps(encrypt_cfg))
 
