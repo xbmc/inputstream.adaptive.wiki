@@ -356,6 +356,80 @@ _EXAMPLE:_ `"optional_key_req_params": {"custom_data": "the data"}`
 <p>
 
 
+#### DASH + WIDEVINE: Play encrypted video stream from add-on
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/dash+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+
+license_headers = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
+    'Content-Type': 'application/octet-stream'
+}
+
+# Example configuration with drm_legacy property
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://www.licenseserver.com/acquirelicense|' + urlencode(license_headers))
+
+# Example configuration with drm property
+drm_cfg = {"com.widevine.alpha":
+    {"license":
+        {"server_url": "https://www.licenseserver.com/acquirelicense",
+         "req_headers": urlencode(license_headers)}
+    }
+}
+listitem.setProperty('inputstream.adaptive.drm', json.dumps(drm_cfg))
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+#### DASH + WIDEVINE: Play encrypted video stream from playlist file STRM / M3U8
+```
+#KODIPROP:inputstream=inputstream.adaptive
+# Example configuration with drm_legacy property
+#KODIPROP:inputstream.adaptive.drm_legacy=com.widevine.alpha|https://www.licenseserver.com/acquirelicense|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36
+# Example configuration with drm property
+#KODIPROP:inputstream.adaptive.drm={"com.widevine.alpha":{"license": {"server_url": "https://www.licenseserver.com/acquirelicense","req_headers": "User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36"}}}
+#KODIPROP:mimetype=application/dash+xml
+https://www.videoservice.com/manifest.mpd
+```
+
+#### SMOOTHSTREAMING + PLAYREADY: Play encrypted video stream from add-on
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/tearsofsteel_4k.ism/manifest', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.ms-sstr+xml')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+#### HLS + AES-128: Play encrypted video stream from add-on
+```python
+listitem = xbmcgui.ListItem(path='https://www.videoservice.com/master_manifest.m3u8', offscreen=True)
+
+# These two lines are needed to prevent the HTTP HEAD request from Kodi core, used to determine the mimetype
+listitem.setMimeType('application/vnd.apple.mpegurl')
+listitem.setContentLookup(False)
+
+listitem.setProperty('inputstream', 'inputstream.adaptive')
+# Usually there is no need to set inputstream.adaptive.drm or inputstream.adaptive.drm_legacy
+# but, if you need to add custom headers or parameters to the HLS HTTP key request's
+# you can use the following configuration:
+encrypt_cfg = {"none":{"license": {"req_headers": "User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36", "req_params": "/example/param"}}}
+listitem.setProperty('inputstream.adaptive.drm', json.dumps(encrypt_cfg))
+
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
+
+
 
 </p></details>
 
