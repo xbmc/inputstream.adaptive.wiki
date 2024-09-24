@@ -144,7 +144,7 @@ _EXAMPLE:_ `"server_certificate": "base64 data"`
 </p></details>
 
 <details><summary><b>🟢 server_url</b> - To set a license server URL</summary><p><br>
-Specifies the license server URL where make the license HTTP request.
+Specifies the license server URL where make the license HTTP request. This parameter can also be used to override the license server url provided by the manifest data.
 
 _For Widevine DRM:_ In the URL is possible optionally inject the DRM challenge (key request) by using following placeholders:
 - `{CHA-B64U}` To inject to the URL the DRM Challenge as base64, URL encoded
