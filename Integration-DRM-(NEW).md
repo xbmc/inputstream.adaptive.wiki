@@ -186,11 +186,11 @@ It is usually used when a license requet/response makes use of wrappers, so the 
 
 You can construct the format of the required data structure as a string and use the following placeholders to inject specific data into the constructed string:
 
-- `{CHA-RAW}` Challenge (key request) data as is, raw
+- `{CHA-RAW}` Challenge (key request) data as is, raw bytes
 - `{CHA-B64}` Challenge (key request) data base64 encoded
 - `{CHA-B64U}` Challenge (key request) data base64 and URL encoded
 - `{CHA-DEC}` Challenge (key request) data decimal converted (each char converted as integer concatenated by comma)
-- `{SID-RAW}` Session ID as is, raw
+- `{SID-RAW}` Session ID as is, raw text
 - `{SID-B64}` Session ID base64 encoded
 - `{SID-B64U}` Session ID base64 and URL encoded
 - `{KID-UUID}` KeyID as UUID format
