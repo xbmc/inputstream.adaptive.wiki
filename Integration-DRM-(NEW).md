@@ -116,7 +116,7 @@ The following DRM's require some mandatory parameters:
 - ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
 
 ### Configuration parameters
-To configure a DRM you can use following parameters, each parameter is optional unless otherwise specified, or required by your service provider.
+To configure a DRM you can use following parameters, _each parameter is optional_ unless otherwise specified, or required by your service provider.
 
 <details><summary><b>🔵 priority</b> - The DRM priority over others DRM's</summary><p><br>
 Allows this DRM to be given a higher priority than the others (if multiple).
