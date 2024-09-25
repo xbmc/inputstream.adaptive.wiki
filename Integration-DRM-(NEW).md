@@ -164,7 +164,7 @@ _EXAMPLE:_ `"use_http_get_request": True`
 </p></details>
 
 <details><summary><b>🟢 req_headers</b> - To set the HTTP headers for the license request</summary><p><br>
-Allows to add the HTTP headers to the license HTTP request, values of headers must be URL encoded.
+Allows to add the HTTP headers to the license HTTP request, values of headers must be URL encoded (see also chapter "examples").
 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"req_headers": "param1=valueUrlEncoded1&param2=valueUrlEncoded2"`
