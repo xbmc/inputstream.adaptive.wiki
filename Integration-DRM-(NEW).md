@@ -409,7 +409,7 @@ listitem.setProperty('inputstream', 'inputstream.adaptive')
 # Example configuration with drm_legacy property
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
 # Example configuration with drm property
-listitem.setProperty('inputstream.adaptive.drm', '{com.microsoft.playready: None}')
+listitem.setProperty('inputstream.adaptive.drm', '{"com.microsoft.playready": {}}')
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
