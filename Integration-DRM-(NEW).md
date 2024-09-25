@@ -326,9 +326,9 @@ _EXAMPLE:_ `"persistent_storage": True`
 </p></details>
 
 <details><summary><b>🔵 secure_decoder</b> - To enable/disable secure decoder</summary><p><br>
-Set to `True` or `False` to "force" enable or disable the secure decoder, every time this is set will override the user settings set on the add-on settings window.
+Set to `True` or `False` to "force" enable or disable the secure decoder, every time this is set will override the user settings set on the ISA add-on settings window.
 
-NOTE: If you dont want override the add-on settings, remember to remove `secure_decoder` parameter and so add it only when needed.
+NOTE: If you dont want override the ISA add-on user settings, remember to remove `secure_decoder` parameter and so add it only when needed.
 
 Disable the secure decoder could be helpful for some android devices where playback may result in a black screen, usually due to faulty Widevine L1 certifications.
 
