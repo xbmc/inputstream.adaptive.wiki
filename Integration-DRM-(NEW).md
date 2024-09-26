@@ -536,7 +536,7 @@ Technically speaking the custom data will be added to `content_id` field of `Wid
 <summary><b>🟤 ClearKey DRM remarks and limitations</b><sup> [click to expand]</sup></summary>
 <p>
 
-- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
+- This DRM was implemented later time in Kodi v21 and can be configured from Kodi v21 by using the `inputstream.adaptive.drm_legacy` property, and from Kodi v22 also by using the `inputstream.adaptive.drm` property.  This choice was made because the deprecated "advanced method" (that make use of multiple properties) will be removed in near future. So we want to encourage the use of the new methods to limit future changes needed.
 - It can be used to test streams protected with other types of DRM's, by providing the appropriate kid / key's pairs.
 - Only "cenc" encryption protection is supported, so no "cbcs" encryption.
 - With the current implementation when the license request by URL is a requirement, requests will be made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
