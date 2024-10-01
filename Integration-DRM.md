@@ -19,7 +19,7 @@ This is the old advanced method that makes use of multiple properties. Has been 
 **Recommendations:** We suggest to use this old method with older versions of Kodi _until to v21_.<br>
 Starting with Kodi v22 we suggest the use of the new _"drm"_ property interface. If instead you don't need of an advanced method, you can use directly the _"drm_legacy"_ property starting from Kodi v21.
 
-Open this [x]() page to learn how to use the old properties.
+[Open "Integration DRM (old)" page to learn how to use the old properties.](https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM-%28old%29)
 
 _The support of this old method will be removed in future versions of Kodi._
 
