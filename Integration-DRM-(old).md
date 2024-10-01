@@ -1,89 +1,16 @@
-To play DRM-protected content is required, in addition to the standard properties described on [[Integration]] page, the setting of some properties to configure the DRM to be used.
+This method can be used to configure a DRM, it is _supported from Kodi v18 to v22_.
+It requires to setting multiple properties, but compared to new configuration methods this one has some more limited functionality.
 
-In some circumstances the configuration of DRM can be complex, usually when a video provider customises the HTTP request/response of the license by using data wrappers (e.g. JSON, BASE64, ...).
-
-Please note that using virtual machines to play or test DRM videos is not recommended and may cause problems, always use a physical device.
-
-### Supported DRM KeySystem's
-These are the currently supported DRM KeySystems:
-
-| DRM Name                              | KeySystem      |
-| ------------------------------------- | -------------- |
-| Widevine *                            | com.widevine.alpha |
-| PlayReady (android only)              | com.microsoft.playready |
-| Wiseplay (android only)               | com.huawei.wiseplay |
-| ClearKey (from v.21.5.0 / Kodi 21)    | org.w3.clearkey |
-
-_[*] WIDEVINE LIBRARY REQUIREMENT:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
+**NOTE: Has been deprecated from Kodi v22, and planned to remove it in future versions of Kodi.**
 
 ---
 
 ### How to configure the DRM
 
-There are two methods for configuring a DRM, we suggest using the simple method for playlist files (e.g. STRM), and the advanced method for the add-ons, but of course the choice will also depend on the needs of the video provider. Please note that despite a manifest can support more DRM's at same time, currently only a single DRM can be configured at a time, then the configuration must be set appropriately according to the use cases and type of operating system in use.
+Please note that despite a manifest can support more DRM's at same time, currently only a single DRM can be configured at a time, then the configuration must be set appropriately according to the use cases and type of operating system in use.
 
 <details>
-<summary><b>🔵 Simple method "drm_legacy" (from v.21.5.0 / Kodi 21)</b><sup> [click to expand]</sup></summary>
-<p>
-
-The simple way to set up a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
-
-_NOTE: This property was added as a future easy replacement for `inputstream.adaptive.license_type` / `inputstream.adaptive.license_key`. In the future, the intention is to full replace license_type/license_key (and others) properties with a new more advanced property._
-
-The expected value is a string, which can be extended with 2 more optional pipes `|` as required:<br/>
-`[DRM KeySystem] | [License server URL or KeyId's] | [License server headers]`
-
-Template fields:
-- **[DRM KeySystem]**<br/>
-The KeySystem of the DRM to be used, use the string as shown in the table on top.
-
-- **[License server URL or KeyId's]**<br/>
-With Widevine DRM, you need to specify the URL of the license server.<br/>
-With ClearKey DRM, when the manifest does not provide them, or to override them, Key id's may optionally be specified for the decryption in the format: `kid1:key1,kid2:key2,kid3:key3,...`, or as alternative the license server URL (supported from v21.5.3).
-
-- **[License server headers]**<br/>
-Allow you to add custom HTTP headers for the license HTTP request. With some providers it may be necessary to avoid a server rejection of the HTTP request.<br/>
-We suggest to URL encode the headers values. The headers string must follow the scheme: `param1=value1&param2=value2`
-
-Example for Widevine:
-
-```py
-# Flat string example
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://license.server.com/licenserequest|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F106.0.0.0+Safari%2F537.36')
-
-# Constructed string example (recommended)
-license_headers = {
-    'Content-Type': 'application/octet-stream',
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/109.0',
-}
-from urllib.parse import urlencode
-drm_config = {  # Keeping items in order
-    'DRM KeySystem': 'com.widevine.alpha'
-    'License server url': 'https://license.server.com/licenserequest',
-    'License headers': urlencode(license_headers)
-}
-listitem.setProperty('inputstream.adaptive.drm_legacy', '|'.join(drm_config.values()))
-```
-Example for PlayReady:
-```py
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
-```
-Example for ClearKey:
-```py
-# KeyId's provided by manifest:
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey')
-# KeyId's provided by property:
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|000102030405060708090a0b0c0d0e0f:00112233445566778899aabbccddeeff')
-# License URL provided by property: (supported from v21.5.3)
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
-```
-
-</p></details>
-
-
-
-<details>
-<summary><b>🔵 Advanced method</b><sup> [click to expand]</sup></summary>
+<summary><b>🔵 Advanced method (deprecated)</b><sup> [click to expand]</sup></summary>
 <p>
 
 This method provides a more in-depth configuration of DRM, such as certificates, wrappers and more. Currently, multiple properties must be used according to the provider's needs.
@@ -250,7 +177,7 @@ _WARNINGS:_
 </p></details>
 
 <details>
-<summary><b>🔵 Advanced method - Full examples</b><sup> [click to expand]</sup></summary>
+<summary><b>🔵 Advanced method (deprecated) - Full examples</b><sup> [click to expand]</sup></summary>
 <p>
 
 DASH + WIDEVINE: Play encrypted video stream from add-on, a common DRM configuration.
@@ -387,19 +314,5 @@ Two placeholders can be optionally used to inject data in to the custom data:
 The placeholders if used must be encoded as base64 together with the raw data, and not separately.
 
 Technically speaking the custom data will be added to `content_id` field of `WidevinePsshData` structure of Widevine PSSH. The `WidevinePsshData` generated will be add to a standard generated PSSH box.
-
-</p></details>
-
-
-
-<details>
-<summary><b>🔵 ClearKey DRM remarks and limitations</b><sup> [click to expand]</sup></summary>
-<p>
-
-- This DRM has been implemented at later time of Kodi 21 so can be configured only by using the `drm_legacy` property of the "simple method". This choice was made because the current "advanced method" will in future be deprecated and removed in favour of more advanced functionality. We want to encourage the use of the new methods to limit future changes needed.
-- It can be used to test streams protected with other types of DRM's, by providing the appropriate kid / key's pairs.
-- Only "cenc" encryption protection is supported, so no "cbcs" encryption.
-- With the current implementation when the license request by URL is a requirement, requests will be made for each individual KID at a time, it is expected that the server will answer with only the requested JWK set and not multiple (will be ignored).
-- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
 
 </p></details>
