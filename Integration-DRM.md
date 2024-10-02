@@ -433,7 +433,7 @@ xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 
-#### DASH + CLEARKEY: Play encrypted video stream from add-on by providing clear key's
+#### DASH + CLEARKEY: Play encrypted video stream from add-on by providing clear key's or license url
 ```python
 listitem = xbmcgui.ListItem(path='https://www.videoservice.com/manifest.mpd', offscreen=True)
 
@@ -442,12 +442,21 @@ listitem.setMimeType('application/dash+xml')
 listitem.setContentLookup(False)
 
 listitem.setProperty('inputstream', 'inputstream.adaptive')
-
+# To provide clear keys, use:
 drm_cfg = {"org.w3.clearkey":
     {"license":
         {"keyids": { "KID_1": "KEY_1", "KID_2": "KEY_2" }}
     }
 }
+# To set a license server url, use:
+drm_cfg = {"org.w3.clearkey":
+    {"license":
+        {"server_url": "https://www.licenseserver.com/AcquireLicense/"}
+    }
+}
+# If the manifest embed the license server url, you can leave empty:
+drm_cfg = {"org.w3.clearkey": {} }
+
 listitem.setProperty('inputstream.adaptive.drm', json.dumps(drm_cfg))
 
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
