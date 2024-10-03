@@ -206,7 +206,7 @@ lic_req_data = json.dumps({"movie_id": "123456", "challenge_base64": "{CHA-B64}"
 drm_configs = {
     "...": {
         "license": {
-            "req_data": base64.b64encode(lic_req_data),
+            "req_data": base64.b64encode(lic_req_data.encode("utf-8")),
             ...
         }
     }
@@ -258,7 +258,7 @@ drm_configs = {
     "com.widevine.alpha": {
         "license": {
             "server_url": "https://theserverurl.com",
-            "req_data": base64.b64encode(lic_req_data), # Encoded as base64, because its a requirement of the "req_data" parameter.
+            "req_data": base64.b64encode(lic_req_data.encode("utf-8")), # Encoded as base64, because its a requirement of the "req_data" parameter.
             "wrapper": "base64", # Encode "req_data" data as base 64, before make the request
             "unwrapper": "base64,json,base64", # From the response -> (1) decode as base 64 -> (2) parse JSON path -> (3) decode base 64 the value
             "unwrapper_params": {"path_data": "licenseresponse/data"}
