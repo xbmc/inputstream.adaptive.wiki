@@ -4,7 +4,8 @@ Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or m
 
 The choice of the DRM will have to be handled by the add-on or playlist that starts the playback, by taking into account the variables mentioned earlier. However an implementation to handle DRM choice automatically is planned in the development roadmap.
 
-_Widevine CDM note:_ For all operative systems other than Android is required the installation of Widevine library, not included with this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
+> [!NOTE]
+> The Widevine CDM library for operating systems other than Android must be installed separately because it is not included in this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
 ## How to configure DRM's
 To configure the DRM's you can use one of these three methods:
