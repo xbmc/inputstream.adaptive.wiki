@@ -1,8 +1,8 @@
 To play multi bitrate streams from an add-on you need to set a few ListItem properties in order to tell Kodi
 - that **inputstream.adaptive** should be selected for demuxing the stream
-- how to handle the decryption (if the stream is DRM protected)
+- how to handle the decryption (if the stream is encrypted with or without DRM)
 
-_TO KNOW HOW TO CONFIGURE AND PLAY DRM ENCRYPTED VIDEOS, GO TO [[Integration DRM]] PAGE._
+_TO LEARN HOW TO CONFIGURE AND PLAY ENCRYPTED VIDEOS, GO TO [[Integration DRM]] PAGE._
 
 # Examples for Kodi v19 and above
 Here we provide examples for python add-ons but can also be adapted for binary add-ons.
