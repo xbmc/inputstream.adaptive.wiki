@@ -29,7 +29,7 @@ https://www.videoservice.com/manifest.mpd
 ```
 
 > [!WARNING]
-> Never use pipe "|" char to inject HTTP headers along the manifest URL address,<br>
+> Never use pipe "|" char to inject HTTP headers along an URL address such as the manifest,<br>
 > e.g. `https://www.videoservice.com/manifest.mpd|header=value`<br>
 > although it may work in some cases, it is NOT supported and will lead to unexpected errors. To add HTTP headers, use the appropriate properties.
 
