@@ -28,7 +28,7 @@ Play unencrypted video stream - STRM playlist file example
 https://www.videoservice.com/manifest.mpd
 ```
 
-**PIPE ON URL's:** _Never use pipe "|" char to inject HTTP headers along the URL address (e.g. `https://www.videoservice.com/manifest.mpd|header=value`). Although in some cases this may work, it is NOT supported, and may lead to unexpected failures. To add HTTP headers use the appropriate properties._
+**PIPE ON URL's:** _**Never use pipe "|" char to inject HTTP headers** along the URL address (e.g. `https://www.videoservice.com/manifest.mpd|header=value`). Although in some cases this may work, it is NOT supported, and may lead to unexpected failures. To add HTTP headers use the appropriate properties._
 
 # Properties
 **Deprecation meaning:** When a property is marked as "_deprecated_" it means that a FEATURE could be REMOVED starting from the next Kodi version specified, and therefore changes are required in your add-on as soon as possible. To avoid playback problems, we recommend you to making the necessary changes to your add-on for the version of Kodi in which the property is marked as deprecated.
