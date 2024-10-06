@@ -31,13 +31,14 @@ https://www.videoservice.com/manifest.mpd
 > [!WARNING]
 > Never use pipe "|" char to inject HTTP headers along an URL address such as the manifest,<br>
 > e.g. `https://www.videoservice.com/manifest.mpd|header=value`<br>
-> although it may work in some cases, it is NOT supported and will lead to unexpected errors. To add HTTP headers, use the appropriate properties.
+> although it may work in some cases, it is NOT supported and will lead to unexpected errors. To add HTTP headers, use the appropriate properties such as `common_headers`, `manifest_headers`, `stream_headers`, and for license requests refer to DRM properties.
 
 # Properties
 **Deprecation meaning:** When a property is marked as "_deprecated_" it means that a FEATURE could be REMOVED starting from the next Kodi version specified, and therefore changes are required in your add-on as soon as possible. To avoid playback problems, we recommend you to making the necessary changes to your add-on for the version of Kodi in which the property is marked as deprecated.
 
 * [inputstreamaddon / inputstream](#inputstreamaddon--inputstream) [mandatory]
 * [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21, removed on Kodi 22_]
+* [inputstream.adaptive.common_headers](#inputstreamadaptivecommon_headers-) ![](https://img.shields.io/badge/Kodi-22%20or%20above-green)
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_upd_params](#inputstreamadaptivemanifest_upd_params-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
@@ -88,6 +89,17 @@ WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v21**, because the manifest
 WARNING: THIS PROPERTY HAS BEEN REMOVED ON **Kodi v22**
 
 
+## inputstream.adaptive.common_headers ![](https://img.shields.io/badge/Kodi-22%20or%20above-green)
+Specifies the HTTP headers to be used for any type of HTTP request.
+Although it is possible to use plaintext strings, to maintain string integrity _all values should be URL encoded_.
+
+```python
+listitem.setProperty('inputstream.adaptive.common_headers', 'headername=encoded_value&User-Agent=the_user_agent&cookie=the_cookies')
+```
+
+> [!note]
+> COOKIES: you can use "cookie" header to force set custom cookies, in this case the value must be always URL encoded.
+
 ## inputstream.adaptive.manifest_params ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 Specifies the HTTP parameters to be used to download the manifests.
 
@@ -99,15 +111,14 @@ listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&para
 
 
 ## inputstream.adaptive.manifest_headers ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-Specifies the HTTP headers to be used to download manifests.
-
-For protocols like HLS, the headers will be applied to all manifest urls childrens.
+Specifies the HTTP headers to be used for HTTP requests to download manifests.
 
 ```python
-listitem.setProperty('inputstream.adaptive.manifest_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.manifest_headers', 'headername=encoded_value&User-Agent=the_user_agent&cookie=the_cookies')
 ```
 
-NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
+> [!note]
+> COOKIES: you can use "cookie" header to force set custom cookies, in this case the value must be always URL encoded.
 
 ## inputstream.adaptive.manifest_update_parameter
 _WARNING: PROPERTY DEPRECATED ON **Kodi v21** AND REMOVED ON **Kodi v22**, please use `manifest_upd_params` instead._
@@ -150,21 +161,25 @@ listitem.setProperty('inputstream.adaptive.stream_params', 'paramname=value&para
 
 
 ## inputstream.adaptive.stream_headers
+This property has changed over time, read carefully about its use between different versions of Kodi.
+Although it is possible to use plaintext strings, to maintain string integrity _all values should be URL encoded_.
+
 **On Kodi v19 or below:**<br/>
-Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).
+Specifies the HTTP headers to be used to manifests and streams (audio/video/subtitles) HTTP requests.
 
 **On Kodi v20:**<br/>
-Specifies the HTTP headers to be used to download manifests and streams (audio/video/subtitles).<br/>
+Specifies the HTTP headers to be used to manifests and streams (audio/video/subtitles) HTTP requests.<br/>
 _NOTE: Use this property to set headers to the manifests is a deprecated behaviour_, use `inputstream.adaptive.manifest_headers` instead.
 
 **From Kodi v21 or above:**<br/>
-Specifies the HTTP headers to be used to download streams (audio/video/subtitles) _only_.
+Specifies the HTTP headers to be used to streams (audio/video/subtitles) HTTP requests _only_.
 
 ```python
-listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=value&User-Agent=the_user_agent&cookie=the_cookies')
+listitem.setProperty('inputstream.adaptive.stream_headers', 'headername=encoded_value&User-Agent=the_user_agent&cookie=the_cookies')
 ```
 
-NOTE: if you set "cookie" header, the value containing the cookies should be URL encoded.
+> [!note]
+> COOKIES: you can use "cookie" header to force set custom cookies, in this case the value must be always URL encoded.
 
 ## inputstream.adaptive.manifest_config ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 Allows you to configure or change manifest behaviors. The value must be a JSON dictionary.
