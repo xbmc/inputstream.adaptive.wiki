@@ -40,17 +40,18 @@ https://www.videoservice.com/manifest.mpd
 * [inputstream.adaptive.manifest_type](#inputstreamadaptivemanifest_type) [mandatory until Kodi 20, _deprecated on Kodi 21, removed on Kodi 22_]
 * [inputstream.adaptive.manifest_params](#inputstreamadaptivemanifest_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.manifest_headers](#inputstreamadaptivemanifest_headers-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
-* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21, removed on Kodi 22]_
 * [inputstream.adaptive.manifest_upd_params](#inputstreamadaptivemanifest_upd_params-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.stream_params](#inputstreamadaptivestream_params-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.stream_headers](#inputstreamadaptivestream_headers) _[see Kodi 20 deprecation, changes on Kodi 21]_
 * [inputstream.adaptive.manifest_config](#inputstreamadaptivemanifest_config-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
 * [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green) _[deprecated on Kodi 22]_
-* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.config](#inputstreamadaptiveconfig-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
+* _OLDER PROPERTIES:_
+* [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21, removed on Kodi 22]_
+* [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * ~inputstream.adaptive.internal_cookies~ [_moved to "inputstream.adaptive.config" property_] ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 
 ## inputstreamaddon / inputstream
