@@ -89,7 +89,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https:/
 <summary><b>🟠<code>inputstream.adaptive.drm</code> - Advanced method to configure one or more DRM's</b> [Kodi v22+] <sup>[click to expand]</sup></summary>
 <p>
 
-_Available from v.22.x.x / Kodi 22_
+_Available from v.22.1.5 / Kodi 22_
 
 **WIP NOTICE:** This new property is under development and does not yet support multiple DRM configurations, just a single one.
 
