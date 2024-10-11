@@ -21,7 +21,7 @@ Status flags:
 | DASH with multiple `BaseURL` | ❗ | From Kodi v21, the first `BaseURL` is correctly used, other values are ignored.
 | HLS with DISCONTINUTIES | ❗ | not well supported, playback problems may occurs.
 | HLS with multi-track included audio | ❌ | --
-| HLS with Playready DRM | ❌ | --
+| HLS with Playready DRM | ✅ | From Kodi v22
 | WEBM encrypted | ❌ | Current Webm demuxer has not implemented the decryption support.
 | DRM with Key Rotation | ❌ | --
 | HLS SAMPLE-AES | ❌ | --
