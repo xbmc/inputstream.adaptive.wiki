@@ -204,12 +204,12 @@ You can construct the format of the required data structure as a string and use 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ Example of provider customized license request data as JSON with injected challenge data and session ID
 ```py
-lic_req_data = json.dumps({"movie_id": "123456", "challenge_base64": "{CHA-B64}", "SID": "{SID-B64}"})
+lic_req_data = json.dumps({"movie_id": "123456", "challenge_base64": "{CHA-B64}", "SID": "{SID-B64}"}).encode("utf-8")
 
 drm_configs = {
     "...": {
         "license": {
-            "req_data": base64.b64encode(lic_req_data.encode("utf-8")),
+            "req_data": base64.b64encode(lic_req_data).decode("utf-8"),
             ...
         }
     }
@@ -255,13 +255,13 @@ _We cannot provide examples for every use case, here we provide an example that 
 2) The license server give a response BASE64 encoded, where contains a JSON with nested dictionaries. The first dictionary is `licenseresponse` that contains a nested `data` dictionary, having the license raw data encoded as base 64.
 
 ```py
-lic_req_data = json.dumps({"challenge_base64": "{CHA-B64}"}) # Prepared Json string, {CHA-B64} used to jniect the challenge as base64
+lic_req_data = json.dumps({"challenge_base64": "{CHA-B64}"}).encode("utf-8") # Prepared Json string, {CHA-B64} used to jniect the challenge as base64
 
 drm_configs = {
     "com.widevine.alpha": {
         "license": {
             "server_url": "https://theserverurl.com",
-            "req_data": base64.b64encode(lic_req_data.encode("utf-8")), # Encoded as base64, because its a requirement of the "req_data" parameter.
+            "req_data": base64.b64encode(lic_req_data).decode("utf-8"), # Encoded as base64, because its a requirement of the "req_data" parameter.
             "wrapper": "base64", # Encode "req_data" data as base 64, before make the request
             "unwrapper": "base64,json,base64", # From the response -> (1) decode as base 64 -> (2) parse JSON path -> (3) decode base 64 the value
             "unwrapper_params": {"path_data": "licenseresponse/data"}
