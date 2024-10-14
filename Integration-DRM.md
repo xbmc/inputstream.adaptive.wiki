@@ -157,6 +157,8 @@ _EXAMPLE:_ `"server_url": "http://the-server-url.com/challenge/{CHA-B64U}"`
 </p></details>
 
 <details><summary><b>🟢 use_http_get_request</b> - Force HTTP GET for the license request</summary><p><br>
+Widevine, Playready, Wiseplay only.
+
 By enabling this parameter will force an HTTP GET request to request the license (by default the request is done with an HTTP POST request).
 
 _DATA TYPE: bool_<br>
