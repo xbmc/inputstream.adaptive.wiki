@@ -19,7 +19,7 @@ Status flags:
 | DASH with multi-periods | ❗ | This support has been improved from Kodi 21, but ADS periods may cause problems.
 | DASH with `SubRepresentation` | ❌ | --
 | DASH with multiple `BaseURL` | ❗ | From Kodi v21, the first `BaseURL` is correctly used, other values are ignored.
-| HLS with DISCONTINUTIES | ❗ | not well supported, playback problems may occurs.
+| HLS with DISCONTINUTIES | ❗ | Has been improved from Kodi v21, but there may be use cases that are not well managed.
 | HLS with multi-track included audio | ❌ | --
 | HLS with Playready DRM | ✅ | From Kodi v22
 | WEBM encrypted | ❌ | Current Webm demuxer has not implemented the decryption support.
