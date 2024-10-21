@@ -25,7 +25,7 @@ Choose the operating system on which to build the add-on:
 9) At this point the add-on binary is builded inside `C:\<folder>\xbmc\addons` path, then:
 - You can zip the `inputstream.adaptive` to make it installable via Kodi add-on browser
 
-#### How to resolve the `expat` build `syntax error` errors
+#### How to resolve the `expat` build `syntax error` errors (Kodi versions <= v20)
 If you find many errors in the building of expat dependency, you are most likely using VisualStudio in a language other than English, or with more languages installed.
 
 Unfortunately, the use of several languages leads to the localisation of CMake output, this cause the failing of `check_c_compiler_flag` in expat/ConfigureChecks.cmake, that is the main cause of broken build.
