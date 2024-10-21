@@ -133,7 +133,7 @@ NDK_API=24
 ANDROID_SDK_ROOT="${HOME}/android-tools/android-sdk-linux"
 # set the path to the xbmc (kodi) source code path
 KODI_SRC_PATH="${HOME}/dev/xbmc"
-# set the parent folder path that contains the InputStream Adaptive source code folder
+# set the parent folder path that contains the InputStreamAdaptive source code folder (expected "inputstream.adaptive" folder name)
 ISA_SRC_PARENT_PATH="${HOME}/dev"
 # set the build type ("Release" or "Debug")
 BUILD_TYPE="Debug"
