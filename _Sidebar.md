@@ -10,7 +10,7 @@
 - [[Integration DRM (old)]]
 - [[Stream selection types properties]]
 - [[How to test a stream]]
-- [[Test stream samples add-on]]
+- [[Test stream samples addon]]
 - [[How to provide custom manifest and license]]
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
