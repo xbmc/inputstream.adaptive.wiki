@@ -7,14 +7,14 @@ each property is added with the prefix `#KODIPROP:` before the link, the content
 MPD example:
 ```
 #KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:mimetype=application/dash+xml
 https://the/url/to/file.mpd
 ```
 
 HLS example:
 ```
 #KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:mimetype=application/vnd.apple.mpegurl
 https://the/url/to/file.m3u8
 ```
 
