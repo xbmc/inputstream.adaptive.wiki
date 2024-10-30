@@ -18,6 +18,8 @@ HLS example:
 https://the/url/to/file.m3u8
 ```
 
+Then play the file as if it were any media file.
+
 We suggest reading the [[Integration]] page to see all available configuration properties.
 
 
