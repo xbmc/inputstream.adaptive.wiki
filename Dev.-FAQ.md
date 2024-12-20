@@ -91,7 +91,7 @@ This error occurs when the device used has an invalid or corrupted DRM library, 
 ### HTTP error 401
 This error could be raised when a video service requires an appropriate _user-agent_ HTTP header.
 So make sure that you have set the user-agent string in to property:
-`inputstream.adaptive.manifest_headers` and if required also on `inputstream.adaptive.stream_headers` (see Integration page for details).
+`inputstream.adaptive.manifest_headers` and/or on `inputstream.adaptive.stream_headers` or `inputstream.adaptive.common_headers` (see Integration page for more details).
 
 But the root of the problem may be also influenced by the Kodi core, which makes an early request for the URL address, thus executing an HTTP HEAD request in order to determine the mimetype.
 So to avoid this, make sure you have add these properties:
@@ -110,6 +110,10 @@ This anti-bot protection does not allow us to download files, there is currently
 There is currently no known solution. For more info see [[Verified Media Path (VMP)]] page.
 
 ### HTTP error 404
+In general, it could be that the provider requires an appropriate user-agent header set in HTTP requests,
+see [HTTP error 401](#http-error-401) case since the solution may be the same.
+
+**On Kodi <= v21 only:**
 This can usually happen when for some reason the add-on tries to download the wrong stream segments.
 If you are trying to play a LIVE content, its possible that the manifest updating is not working, in this use case you could try set `inputstream.adaptive.manifest_update_parameter` property, see [[Integration]] page. Otherwise it could be an add-on bug.
 
