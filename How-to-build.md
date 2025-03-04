@@ -1,9 +1,35 @@
 Here we provide guidelines on how to build for some common systems, in a similar way it will be possible to build on other systems or distributions.
 
-Choose the operating system on which to build the add-on:
+There are two ways to build the add-on:
+- **In-tree** build, the build is done by using kodi build system, by default, from remote (upstream) sources
+- **Out-of-tree** (OOT) build, the build is done by using your local sources
+
+Here are some guide examples:
 
 <details>
-<summary><b>Build on Windows (64 bit)</b><sup> [click to expand]</sup></summary>
+<summary><b>In-tree build - on Windows (64 bit)</b><sup> [click to expand]</sup></summary>
+<p>
+
+### Prerequisites
+- Install [Git for Windows](https://git-for-windows.github.io/)
+- Install [Visual Studio](https://visualstudio.microsoft.com/downloads/) (component needed "Desktop development with C++")
+- Install [CMake](http://www.cmake.org/)
+
+### Compile
+1) Make a new folder in your disk root e.g. `C:\<folder>` to use as main folder for Kodi sources
+2) Right click on the new folder, on the context menu select `Git Bash Here`, a terminal will be opened to this folder
+3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
+4) Open the subfolder `<folder>\tools\buildsteps\windows\x64\`
+5) Run `bootstrap-addons.bat`
+6) Run `make-addons.bat package inputstream.adaptive`
+7) Builded files are under the folder `<folder>\addons\inputstream.adaptive\`
+8) To clean build folders, run: `make-addons.bat clean`
+
+</p>
+</details>
+
+<details>
+<summary><b>OOT build - on Windows (64 bit)</b><sup> [click to expand]</sup></summary>
 <p>
 
 ### Prerequisites
@@ -36,7 +62,7 @@ After this you can build with success.
 </details>
 
 <details>
-<summary><b>Build on Raspbian for Raspberry Pi (instructions may be outdated)</b><sup> [click to expand]</sup></summary>
+<summary><b>OOT build - on Raspbian for Raspberry Pi (instructions may be outdated)</b><sup> [click to expand]</sup></summary>
 <p>
 
 ### Prerequisites
@@ -63,7 +89,7 @@ Open the terminal and execute these commands in sequence:
 </details>
 
 <details>
-<summary><b>Build on Linux - Ubuntu</b><sup> [click to expand]</sup></summary>
+<summary><b>OOT build - on Linux - Ubuntu</b><sup> [click to expand]</sup></summary>
 <p>
 
 ### Prerequisites
@@ -99,7 +125,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 </details>
 
 <details>
-<summary><b>Build for Android by using linux (e.g. ubuntu)</b><sup> [click to expand]</sup></summary>
+<summary><b>OOT build - for Android by using linux (e.g. ubuntu)</b><sup> [click to expand]</sup></summary>
 <p>
 
 ### Prerequisites
