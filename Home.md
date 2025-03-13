@@ -27,6 +27,7 @@ __***__ _from v.22.1.3 / Kodi 22_
 Notes:
 - HLS manifests with audio stream only (e.g. radio stations), is supported from Kodi 21.
 - HLS "clear key" encryption supported: AES-128
+- Limited number of streams: for each manifest type, streams are limited to a maximum of 256 as the total sum of video/audio/subtitles streams, exceeding this number the streams will be excluded from playback. This is a limit currently implied by Kodi VideoPlayer. Usually this could be a problem for services that provide many languages, many codecs and resolutions, etc.
 
 ### 
 
