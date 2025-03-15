@@ -6,7 +6,7 @@
 
 **note 1:** For MP4 container, embedded audio tracks are not supported.<br/>
 **note 2:** For TS container, only a single embedded audio track is supported.<br/>
-**note 3:** Encrypted contents should not works, due to incomplete implementation.
+**note 3:** Encrypted contents with DRM (Widevine, ClearKey, etc) dont works, due to incomplete implementation.
 
 # Video codecs
 
