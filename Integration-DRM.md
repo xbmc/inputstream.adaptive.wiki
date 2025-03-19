@@ -2,7 +2,9 @@ To play DRM-protected content is required, in addition to the standard propertie
 
 Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or more DRM's, but a device (operative system) may support only some DRM's, moreover this add-on has some limitations based on the operative system used, see also matrix scheme of supported DRM's on the [wiki main page](https://github.com/xbmc/inputstream.adaptive/wiki).
 
-The choice of the DRM will have to be handled by the add-on or playlist that starts the playback, by taking into account the variables mentioned earlier. However an implementation to handle DRM choice automatically is planned in the development roadmap.
+**Until Kodi v21** the choice of the DRM will have to be handled "manually" by the add-on or playlist that starts the playback, by taking into account the variables mentioned earlier (matrix scheme, etc), and so by configuring it by using "old properties" method, or the `inputstream.adaptive.drm_legacy`.
+
+**Starting with Kodi v22** the choice of DRM will be handled automatically by ISA thanks also to the new `inputstream.adaptive.drm` property, and then you will have to provide DRM configurations only if requested.
 
 > [!NOTE]
 > The Widevine CDM library for operating systems other than Android must be installed separately because it is not included in this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
