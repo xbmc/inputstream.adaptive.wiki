@@ -44,8 +44,9 @@ Template fields:
 The _Key System_ of the DRM to configure, the supported Key System strings are shown in the table above.
 
 - **[License server URL or KeyId's]**<br/>
-Widevine DRM: its mandatory to specify the URL of the license server.<br/>
-ClearKey DRM: if the manifest does not embed the license server url, mandatory is specify the license server URL, or KID/KeyId's pairs for the decryption string must be composed as follow: `kid1:key1,kid2:key2,kid3:key3,...` where the values are in HEX format.
+Widevine DRM: mandatory, specify the URL of the license server.<br/>
+ClearKey DRM: mandatory only when the manifest does not embed the license server url, so you can specify the license server URL, or KID/KeyId's pairs for the decryption, for the last one the string must be composed as follow: `kid1:key1,kid2:key2,kid3:key3,...` where the values are in HEX format.<br/>
+PlayReady DRM: optional, specify a different license server url (usually its embedded with the manifest)
 
 - **[License server headers]**<br/>
 Allow you to add custom HTTP headers for the license HTTP request. With some providers it may be necessary to avoid a server rejection of the HTTP request.<br/>
@@ -72,7 +73,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', '|'.join(drm_config.valu
 ```
 Example for PlayReady:
 ```py
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready')
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready|https:\\licenseserverurl')
 ```
 Example for ClearKey:
 ```py
