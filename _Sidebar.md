@@ -14,7 +14,7 @@
 - [[How to provide custom manifest and license]]
 - [[Supported containers and codecs]]
 - [[Verified Media Path (VMP)]]
-- [[Set resolution limits for DRM streams]]
+- [[HDCP resolution limit]]
 - [[Custom DASH manifest tags]]
 - [[Audio Subtitles track properties]]
 - [[Dev. FAQ]]
