@@ -4,6 +4,9 @@ When it does not meet certain criteria the DRM key status will have “output-re
 Unfortunately, currently ISA cannot properly handle the restricted state in a good way to have an automatic fallback to a playable video quality, therefore this may result in inability to play the stream or in a black screen.
 
 However, we provide some workarounds:
+- [Force limit manifest resolutions](#force-limit-manifest-resolutions)
+- [License response with custom header](#license-response-with-custom-header)
+- [JSON license response with HDCP data](#json-license-response-with-hdcp-data)
 
 ## Force limit manifest resolutions
 _Requirement: Kodi 22 and above_
@@ -29,7 +32,8 @@ example: `X-Limit-Video: max=1280x720`
 _Requirement: Widevine DRM only_
 
 Some providers may provide HDCP data in their JSON license response,
-two data values are supported, the resolution value and the HDCP version.
+two data values are supported, the _resolution limit value_ and the _HDCP version_.
+They can be used either individually or simultaneously.
 
 **Note to Kodi v22:**
 To enable this support you need to set the `check_hdcp` of `inputstream.adaptive.config` property,
@@ -37,12 +41,55 @@ note that by enabling this method, all DRM sessions will be initialized even if 
 this may result in slowdowns when starting playback and more license requests may be made.
 
 ### Resolution limit JSON path
---TODO--
-path_hdcp_res
-path_hdcp_res_traverse
+To set the resolution limit from JSON data, you need to set the JSON path where read the data by using `inputstream.adaptive.drm` property.
+The parameters to be used are `path_hdcp_ver` and optionally `path_hdcp_ver_traverse`, both are child parameters of `license` parameter, see [[Integration-DRM]] for more details, about wrapper/unwrapper.
+
+Here a short example, assuming the video service return the following JSON:
+```json
+{
+  "video_id": "...",
+  "widevine_license": { "data": "...",
+                        "max_res": "1280x720"
+  }
+}
+```
+On this example the value set is as string `"1280x720"`, but are supported wide formats as:
+- string: "1280x720" (width x height)
+- string or number: "921600" (result of multiplication of width x height, 921600 stands for "1280x720")
+
+The path can be set as absolute or relative way,
+if absolute, the path will be "widevine_license/max_res", so this is how the configuration should be done:
+```py
+drm_configs = {
+    # This is Widevine DRM Key System
+    "com.widevine.alpha": {
+        "license": {
+            ... (other params),
+            "unwrapper_params": { "path_data": "widevine_license/data",
+                                  "path_hdcp_res": "widevine_license/max_res" }
+        }
+    }
+}
+list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+```
+if relative, the path will be "max_res", this will perform a search on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
+```py
+drm_configs = {
+    # This is Widevine DRM Key System
+    "com.widevine.alpha": {
+        "license": {
+            ... (other params),
+            "unwrapper_params": { "path_data": "widevine_license/data",
+                                  "path_hdcp_res": "max_res" }
+                                  "path_hdcp_res_traverse": true }
+        }
+    }
+}
+list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+```
 
 ### HDCP version JSON path (support limited to DASH MPD manifest only)
-When using this JSON value, it is mandatory to provide the HDCP versions to each `Representation` tag in the MPD manifest, this will allow matching between the HDCP versions of the manifest and the license one, thus limiting unsupported resolutions. If the manifest does not provide the HDCP values, the license value will be unused.
+When using the HDCP version in JSON license, it is mandatory that also the MPD manifest provide the HDCP version on each `Representation` tag, this will allow matching between the HDCP versions of the manifest and the license one, thus limiting unsupported resolutions. If the manifest does not provide the HDCP values, the license value will be unused.
 
 How to use it:
 1) Ensure that the MPD manifest provide the HDCP version values to each `Representation` tag.
@@ -67,6 +114,10 @@ Here a short example, assuming the video service return the following JSON:
   }
 }
 ```
+On this JSON example the hdcp value is a string of "HDCP_V2.2" but are supported more formats as:
+- string: any string that contains numeric values e.g. "HDCP_V1", "HDCP_V2.2", "HDCP_V2_2", ...
+- number: any number e.g. 1.4, 2.1 or equivalent integer 14, 21
+
 The path can be set as absolute or relative way,
 if absolute, the path will be "widevine_license/hdcp", so this is how the configuration should be done:
 ```py
