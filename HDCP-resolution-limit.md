@@ -3,7 +3,7 @@ When it does not meet certain criteria the DRM key status will have “output-re
 
 Unfortunately, currently ISA cannot properly handle the restricted state in a good way to have an automatic fallback to a playable video quality, therefore this may result in inability to play the stream or in a black screen.
 
-However, we provide some workarounds:
+Since we do not have a suitable solution yet, the idea is to avoid trying to play non-playable streams, to do this, streams can be removed with one of these workarounds:
 - [Force limit manifest resolutions](#force-limit-manifest-resolutions)
 - [License response with custom header](#license-response-with-custom-header)
 - [JSON license response with HDCP data](#json-license-response-with-hdcp-data)
