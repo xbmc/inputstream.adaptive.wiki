@@ -57,7 +57,7 @@ On this example the value set is as string `"1280x720"`, but are supported wide 
 - string: "1280x720" (width x height)
 - string or number: "921600" (result of multiplication of width x height, 921600 stands for "1280x720")
 
-The path can be set as absolute or relative way,
+The path can be set as absolute or by name,
 if absolute, the path will be "widevine_license/max_res", so this is how the configuration should be done:
 ```py
 drm_configs = {
@@ -72,7 +72,7 @@ drm_configs = {
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
-if relative, the path will be "max_res", this will perform a search on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
+by name, the path will be "max_res", a search will be performed on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
 ```py
 drm_configs = {
     # This is Widevine DRM Key System
@@ -118,7 +118,7 @@ On this JSON example the hdcp value is a string of "HDCP_V2.2" but are supported
 - string: any string that contains numeric values e.g. "HDCP_V1", "HDCP_V2.2", "HDCP_V2_2", ...
 - number: any number e.g. 1.4, 2.1 or equivalent integer 14, 21
 
-The path can be set as absolute or relative way,
+The path can be set as absolute or by name,
 if absolute, the path will be "widevine_license/hdcp", so this is how the configuration should be done:
 ```py
 drm_configs = {
@@ -133,7 +133,7 @@ drm_configs = {
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
-if relative, the path will be "hdcp", this will perform a search on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
+by name, the path will be "hdcp", a search will be performed on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
 ```py
 drm_configs = {
     # This is Widevine DRM Key System
