@@ -248,8 +248,10 @@ Multiple flags are accepted and must be splitted by `,` char, the sequence order
 **`unwrapper_params` parameters:**
 - _"path_data"_: Can be used to specify an absolute JSON or XML path to get the license data.
 - _"path_data_traverse"_: bool, If `True` the search with `path_data` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
-- _"path_hdcp"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit.
-- _"path_hdcp_traverse"_: bool, If `True` the search with `path_hdcp` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
+- _"path_hdcp_res"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit. Read [[HDCP resolution limit]] page for details.
+- _"path_hdcp_res_traverse"_: bool, If `True` the search with `path_hdcp_res` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
+- _"path_hdcp_ver"_: Can be used to specify the absolute JSON path to get the HDCP resolution limit. Read [[HDCP resolution limit]] page for details.
+- _"path_hdcp_ver_traverse"_: bool, If `True` the search with `path_hdcp_ver` will be performed by traversing all the dict's to find a specified key instead of an absolute path.
 
 _We cannot provide examples for every use case, here we provide an example that can also be adapted for other use cases as they are similar._
 
