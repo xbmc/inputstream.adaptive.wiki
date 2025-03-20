@@ -81,7 +81,7 @@ drm_configs = {
             ... (other params),
             "unwrapper_params": { "path_data": "widevine_license/data",
                                   "path_hdcp_res": "max_res" }
-                                  "path_hdcp_res_traverse": true }
+                                  "path_hdcp_res_traverse": True }
         }
     }
 }
@@ -142,7 +142,7 @@ drm_configs = {
             ... (other params),
             "unwrapper_params": { "path_data": "widevine_license/data",
                                   "path_hdcp_ver": "hdcp",
-                                  "path_hdcp_ver_traverse": true }
+                                  "path_hdcp_ver_traverse": True }
         }
     }
 }
