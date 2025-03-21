@@ -39,8 +39,8 @@ They can be used either individually or simultaneously.
 The `Ignore HDCP status` setting if enabled, will disable this feature.
 
 **Note to Kodi >= v22:**
-To enable this support you need to set the `check_hdcp` of `inputstream.adaptive.config` property,
-note that by enabling this method, all DRM sessions will be initialized even if they are not used,
+To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` value,
+note that by enabling this, all DRM sessions will be initialized even if they are not used,
 this may result in slowdowns when starting playback and more license requests may be made.
 
 ### Resolution limit JSON path
