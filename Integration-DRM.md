@@ -96,6 +96,8 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey')
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|000102030405060708090a0b0c0d0e0f:00112233445566778899aabbccddeeff')
 # License URL provided by property: (supported from v21.5.3)
 listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https://www.licenseserver.com/AcquireLicense/')
+# License URI "data" scheme provided by property: (supported from v22.2.0)
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|data:application/json;base64,CK_LICENSE_AS_BASE64')
 ```
 <br></p></details>
 
