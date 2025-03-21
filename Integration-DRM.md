@@ -86,7 +86,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', '|'.join(drm_config.valu
 ```
 Example for PlayReady:
 ```py
-listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready|https:\\licenseserverurl')
+listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.microsoft.playready|https://www.licenseserver.com/AcquireLicense/')
 ```
 Example for ClearKey:
 ```py
