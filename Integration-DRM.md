@@ -16,7 +16,8 @@ The way in which configuration is required has changed slightly from older versi
 
 ### Mandatory DRM requirements
 The following DRMs require some mandatory configurations:
-- Widevine DRM: its mandatory set the license server url.
+- Widevine / Wiseplay DRM: its mandatory set the license server url.
+- PlayReady DRM: if the manifest does not embed the license server url, then its mandatory set the license server url.
 - ClearKey DRM: if the manifest does not embed the license server url, then its mandatory set the license server url or the keyids.
 
 ### Methods to configure the DRM
