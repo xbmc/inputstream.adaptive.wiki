@@ -10,7 +10,16 @@ Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or m
 > The Widevine CDM library for operating systems other than Android must be installed separately because it is not included in this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
 
 ## How to configure DRM's
-To configure the DRM's you can use one of these three methods:
+The way in which configuration is required has changed slightly from older versions of Kodi, as follows:
+- **Until to Kodi v21:** it is always mandatory to use one of the following methods to set which DRM to use.
+- **From Kodi v22 and above:** Only if the DRM have mandatory requirements, you need to set one of the following methods to configure the DRM, otherwise, you do not need to configure the DRM because the video will still play.
+
+### Mandatory DRM requirements
+The following DRMs require some mandatory configurations:
+- Widevine DRM: its mandatory set the license server url.
+- ClearKey DRM: if the manifest does not embed the license server url, then its mandatory set the license server url or the keyids.
+
+### Methods to configure the DRM
 <details>
 <summary><b>🟠<code>old properties</code> - Deprecated advanced method</b> [from Kodi v18 to v22] <sup>[click to expand]</sup></summary>
 <p>
@@ -113,11 +122,6 @@ list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
 
 You can specify a DRM Key System (see supported list above), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
-
-### Mandatory parameters for DRM's
-The following DRM's require some mandatory parameters:
-- Widevine DRM: mandatory is the `license`/`server_url` parameter.
-- ClearKey DRM: if the manifest does not embed the license server url, mandatory is the `license`/`server_url` or `license`/`keyids` parameter.
 
 ### Configuration parameters
 To configure a DRM you can use following parameters, _each parameter is optional_ unless otherwise specified, or required by your service provider.
