@@ -283,7 +283,11 @@ _Value: `true` / `false` (default)_
 Determines whether curl verifies the authenticity of the peer's CA certificates. If set to "false" CA certificates are not loaded and verification will be skipped. This can be useful with services having faulty or expired SSL CA certificate.<br/><br/>
 _Value: `true` (default) / `false`_
 
+- `resolution_limit` <sup>from v.22.2.0</sup><br/>
+Limits the video resolutions available in the manifest, the value set is inclusive. This can be useful when some FULLHD or 4K resolutions are not playable due to HDCP limit. Refer to [[HDCP resolution limit]] page for more details.<br/><br/>
+_Value: The resolution format "width x height" in pixels, example: `"1280x720"`_
+
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
-listitem.setProperty('inputstream.adaptive.config', '{"internal_cookies":true}')
+listitem.setProperty('inputstream.adaptive.config', '{"internal_cookies": True, "resolution_limit": "1280x720"}')
 ```
