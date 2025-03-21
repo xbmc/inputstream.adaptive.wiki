@@ -120,7 +120,7 @@ drm_configs = {
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 ```
 
-You can specify a DRM Key System (see supported list above), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
+You can specify a DRM Key System string (example "com.widevine.alpha", see the complete KS list at the end of the page), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
 
 ### Configuration parameters
 To configure a DRM you can use following parameters, _each parameter is optional_ unless otherwise specified, or required by your service provider.
