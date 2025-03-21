@@ -104,9 +104,7 @@ listitem.setProperty('inputstream.adaptive.drm_legacy', 'org.w3.clearkey|https:/
 
 _Available from v.22.1.5 / Kodi 22_
 
-**WIP NOTICE:** This new property is under development and does not yet support multiple DRM configurations, just a single one.
-
-The advanced method allows you to configure multiple DRM's at same time with more complex parameters. ~The choice of DRM for stream playback will be selected according to the DRM's supported by the manifest and the DRM's supported by the device in use. This can be adjusted by using priorities.~
+The advanced method allows you to configure one or multiple DRM's at same time with more complex parameters. Setting multiple DRMs makes sense when a manifest incorporates support for multiple DRMs that will allow ISA to select the most appropriate DRM based for example on the operating system in use and other parameters. In case you want to alter the automatic DRM selection, you can make use of the “priority” parameter.
 
 The expected value is a json converted as string. The base scheme is structured by a dictionary, where the key is a _Key System_ string, and the value is a dictionary with most of the time optionals parameters, as in the following example:
 ```py
