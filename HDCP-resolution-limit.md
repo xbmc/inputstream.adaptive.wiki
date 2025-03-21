@@ -35,7 +35,10 @@ Some providers may provide HDCP data in their JSON license response,
 two data values are supported, the _resolution limit value_ and the _HDCP version_.
 They can be used either individually or simultaneously.
 
-**Note to Kodi v22:**
+**Note to Kodi <= v21:**
+The `Ignore HDCP status` setting if enabled, will disable this feature.
+
+**Note to Kodi >= v22:**
 To enable this support you need to set the `check_hdcp` of `inputstream.adaptive.config` property,
 note that by enabling this method, all DRM sessions will be initialized even if they are not used,
 this may result in slowdowns when starting playback and more license requests may be made.
