@@ -55,9 +55,10 @@ Template fields:
 The _Key System_ of the DRM to configure, the supported Key System strings are shown in the table above.
 
 - **[License server URL or KeyId's]**<br/>
-Widevine DRM: mandatory, specify the URL of the license server.<br/>
-ClearKey DRM: mandatory only when the manifest does not embed the license server url, so you can specify the license server URL, or KID/KeyId's pairs for the decryption, for the last one the string must be composed as follow: `kid1:key1,kid2:key2,kid3:key3,...` where the values are in HEX format.<br/>
-PlayReady DRM: optional, specify a different license server url (usually its embedded with the manifest)
+Supported string values:
+  - **URL**: it can also override the one embedded in the manifest, if any
+  - **KID/KeyId's pairs**: _Only ClearKey DRM_, with following format: `kid1:key1,kid2:key2,...` where the values are in HEX format.
+  - **URI "data" scheme**: _Only ClearKey DRM_, example `data:application/json;base64,CK_LICENSE_AS_BASE64`
 
 - **[License server headers]**<br/>
 Allow you to add custom HTTP headers for the license HTTP request. With some providers it may be necessary to avoid a server rejection of the HTTP request.<br/>
