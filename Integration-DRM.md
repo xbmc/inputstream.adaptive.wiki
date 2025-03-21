@@ -317,6 +317,8 @@ _EXAMPLE:_ `"init_data": "base64 data"`
 <details><summary><b>🔵 pre_init_data</b> - Widevine only, for custom licensed manifests</summary><p><br>
 Widevine DRM only.
 
+NOTE: To use this feature, its mandatory set to Widevine DRM configuration `priority` parameter to 1.
+
 This is required for services that make use of _licensed manifests_ (custom manifests). Compared to the standard manifests (e.g. DASH) this encloses also the license data. To request these custom manifests usually you need to provide the DRM session id and the challenge (widevine key request).
 To obtain these two data, this parameter allows you to pre-initialize the DRM by opening a DRM session.
 To open a DRM session you need to provide a PSSH and KID, both values must be base 64 encoded and splitted by a pipe char `|`.
