@@ -1,4 +1,4 @@
-To make the Widevine library work on a ARM64 / AARCH64 operative system there are some requirements, without them the Widevine library cannot be loaded properly and crashes may occur. Some Linux systems may already include them, but this needs to be checked.
+To make the Widevine library work on a ARM64 / AARCH64 linux operative system there are some requirements, without them the Widevine library cannot be loaded properly and crashes may occur. Some Linux systems may already include them, but this needs to be checked.
 
 ### System requirements:
 - libnspr4 package must be installed.
