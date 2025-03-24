@@ -7,7 +7,7 @@ It requires to setting multiple properties, but compared to new configuration me
 
 ### How to configure the DRM
 
-Please note that despite a manifest can support more DRM's at same time, currently only a single DRM can be configured at a time, then the configuration must be set appropriately according to the use cases and type of operating system in use.
+Please note that despite a manifest can support more DRM's at same time, this method can configure only a single DRM, then the configuration must be set appropriately according to the use cases and type of operating system in use.
 
 <details>
 <summary><b>🔵 Advanced method (deprecated)</b><sup> [click to expand]</sup></summary>
