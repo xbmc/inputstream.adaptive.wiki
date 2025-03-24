@@ -304,11 +304,16 @@ _EXAMPLE:_ `"keyids": { "KID_1": "KEY_1", "KID_2": "KEY_2" }`
 <br></p></details>
 
 <details><summary><b>🔵 init_data</b> - To set custom initialization data</summary><p><br>
-Allow to provide a custom initialization data (PSSH box) to initialize the CDM.
+Allow to provide a initialization data (PSSH box) to initialize the CDM sessions, in case the manifest provides one, this will replace it.
 
-The use case usually is for MPEG-DASH manifests that dont provide a `ContentProtection` tag with `schemeIdUri` attribute to identify a content protection scheme for a specific DRM. Therefore to ignore the missing manifest protection schemes you can provide the initialization data.
+Accepted values are: a standard PSSH box or else a Widevine PSSH, encoded as base64.
 
-The value must be encoded as base64.
+For the Widevine PSSH case, two placeholders can be optionally used to inject data in to the custom data:
+- `{KID}` to inject the KID as bytes
+- `{UUID}` to inject the KID as UUID string
+
+The placeholders if used must be encoded as base64 together with the raw data, and not separately.
+Technically speaking the Widevine PSSH data will be added to `content_id` field of `WidevinePsshData` structure. The `WidevinePsshData` generated will be enclosed into a standard PSSH box.
 
 _DATA TYPE: str_<br>
 _EXAMPLE:_ `"init_data": "base64 data"`
@@ -544,20 +549,29 @@ if Kodi < v21:
   listitem.setProperty('inputstream.adaptive.license_key', 'https://widevinelicenseserverurl')
 if Kodi >= v21:
   listitem.setProperty('inputstream.adaptive.drm_legacy', 'com.widevine.alpha|https://widevinelicenseserverurl')
+
 xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
 ```
 
 #### If the video service require custom data to the Widevine PSSH:
-You can pass your custom data by using `inputstream.adaptive.license_data` property, the data must be encoded as base64.
+- **On Kodi <= v21:** Set your custom data by using `inputstream.adaptive.license_data` property.
+- **On Kodi >= v22:** Set your custom data by using `init_data` parameter from `inputstream.adaptive.drm` property.
 
-Two placeholders can be optionally used to inject data in to the custom data:
-- `{KID}` to inject the KID as bytes
-- `{UUID}` to inject the KID as UUID string
+```python
+# Example for Kodi >= v22
+drm_config = {
+  "com.widevine.alpha": {
+      "license": {
+          "server_url": "https://theserverurl.com"
+      },
+      "init_data": base64.b64encode(b'CUSTOMDATA').decode('utf-8')
+  }
+}
+listitem.setProperty('inputstream.adaptive.drm', json.dumps(drm_config))
+xbmcplugin.setResolvedUrl(pluginhandle, True, listitem=listitem)
+```
 
-The placeholders if used must be encoded as base64 together with the raw data, and not separately.
-
-Technically speaking the custom data will be added to `content_id` field of `WidevinePsshData` structure of Widevine PSSH. The `WidevinePsshData` generated will be add to a standard generated PSSH box.
-
+Read properties/parameters guide for more details.
 </p></details>
 
 
