@@ -527,12 +527,14 @@ NOTE: On Kodi v20, has been introduced from ISA v20.3.15
 
 
 <details>
-<summary><b>🟤 How to configure SmoothStreaming PlayReady manifest to use Widevine</b><sup> [click to expand]</sup></summary>
+<summary><b>🟤 How to configure a PlayReady manifest to use Widevine</b><sup> [click to expand]</sup></summary>
 <p>
 
-Some video services can use SmoothStreaming manifests protected with PlayReady DRM, and may also provide a Widevine server license URL.
+Some video services can use manifests (often SmoothStreaming) protected with PlayReady DRM and provide also a Widevine server license URL.
 Then it is possible try to force use Widevine DRM to play the contents protected with PlayReady DRM.
 This is useful because currently the use of PlayReady is limited on android only, and some android devices may not support PlayReady.
+
+_NOTE: Works only when the manifest provides a single DRM encryption scheme and there is set only one DRM configuration (when using the `inputstream.adaptive.drm` property)._
 
 To force Widevine you need just to specify "com.widevine.alpha" (instead of "com.microsoft.playready") and set the license server URL, as follow:
 ```python
