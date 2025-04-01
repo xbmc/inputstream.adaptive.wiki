@@ -362,8 +362,8 @@ _EXAMPLE:_ `"secure_decoder": True`
 
 </p></details>
 
-<details><summary><b>🔵 force_single_session</b> - To enforce usage of a single DRM session</summary><p><br>
-Depending on the DRM-backend capabilities it may be needed to execute one or more requests towards the backend in order to get all the keys needed for the playback, this is the case of multi-key playback. One of the multi-key setup is with audio and video tracks being encrypted with different keys. In this case the player creates two DRM sessions by default, one for audio and one for video. To disable this behaviour you can enforce the usage of a single DRM session if DRM-backend is certain to return all the keys in one request. Disabling it can save time by avoiding multiple license requests, but it may lead to playback problems such as corrupted/pixellated videos.
+<details><summary><b>🔵 force_single_session</b> - To enforce the usage of a single DRM session</summary><p><br>
+Depending on the DRM-backend capabilities it may be needed to execute one or more requests towards the backend in order to get all the keys needed for the playback, this is the case of multi-key playback. One of the multi-key setup is with audio and video tracks being encrypted with different keys. In this case the player creates two DRM sessions by default, one for audio and one for video. To disable this behaviour (when possible) you can enforce the usage of a single DRM session if DRM-backend is certain to return all the keys in one request. Disabling it can save time by avoiding multiple license requests, but it may lead to playback problems such as corrupted/pixellated videos.
 
 _DATA TYPE: bool_<br>
 _EXAMPLE:_ `"force_single_session": True`
