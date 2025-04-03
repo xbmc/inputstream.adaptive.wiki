@@ -145,7 +145,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 #!/bin/sh
 # Before run this script, remember to install required SDK/NDK on your system based on Kodi version to be used.
 # Examples:
-# Kodi 22: NDK "26.2.11394342" API 24
+# Kodi 22: NDK "27.2.12479018" API 24
 # Kodi 21: NDK "21.4.7075529"  API 21
 
 # -------------- Build configuration
@@ -153,7 +153,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 # set the android host architecture ("aarch64-linux-android" == armv8-64 / "arm-linux-androideabi" == armv7)
 HOST_ARCH="aarch64-linux-android"
 # set NDK version to be used
-NDK_VER="26.2.11394342"
+NDK_VER="27.2.12479018"
 NDK_API=24
 # set the sdk path
 ANDROID_SDK_ROOT="${HOME}/android-tools/android-sdk-linux"
