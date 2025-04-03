@@ -244,6 +244,7 @@ The built-in method is the simplest, but may be not suitable if the custom licen
 **`wrapper` parameter flags:**
 - `base64` To encode as base 64
 - `urlenc` To encode as URL
+- `none` To keep data as it is raw (explicit way, as if the parameter was not set)
 
 Multiple flags are accepted and must be splitted by `,` char, the sequence order declares the way in which to wrap the data.
 
@@ -252,6 +253,7 @@ Multiple flags are accepted and must be splitted by `,` char, the sequence order
 - `base64` To decode as base 64
 - `json` To parse JSON data, required `unwrapper_params`
 - `xml` To parse XML data, required `unwrapper_params`
+- `none` To keep data as it is raw (explicit way, as if the parameter was not set)
 
 Multiple flags are accepted and must be splitted by `,` char, the sequence order declares the way in which to unwrap the data.
 
