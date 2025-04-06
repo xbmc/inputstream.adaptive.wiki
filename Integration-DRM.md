@@ -48,7 +48,7 @@ _Available from v.21.5.0 / Kodi 21_
 The simple way to configure a DRM can be used for cases where the provider does not require advanced configurations such as wrappers, certificate, etc...
 it can configure a single DRM, that will have the higher priority (over others DRM's, if any on the manifest).
 
-**DRM sessions, Kodi v22 breaking-change:** unlike the old properties and `drm_legacy` on Kodi v21 that forced the DRM with a single session, `drm_legacy` on Kodi v22 will no longer force a single DRM session, this is to prevent old standing playback problems. If you want force again the single session you have to make use of `inputstream.adaptive.drm` property where `force_single_session` parameter allow you to change this behavior.
+> **DRM sessions, Kodi v22 breaking-change:** unlike the old properties and `drm_legacy` on Kodi v21 that forced the DRM with a single session, `drm_legacy` on Kodi v22 will no longer force a single DRM session, this is to prevent old standing playback problems. If you want force again the single session you have to make use of `inputstream.adaptive.drm` property where `force_single_session` parameter allow you to change this behavior.
 
 The expected value is a string, which can be extended with 2 more optional pipes `|` as required:<br/>
 `[DRM KeySystem] | [License server URL or KeyId's] | [License server headers]`
@@ -127,7 +127,7 @@ list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
 
 You can specify a DRM Key System string (example "com.widevine.alpha", see the complete KS list at the end of the page), or "none" value. The "none" value is reserved for special cases such as HLS encryption (e.g. AES-128) which can be used in order to configure these specific use cases (see chapter examples).
 
-**DRM sessions note:** unlike the old properties that forced the DRM with a single session, `drm` property will not force a single DRM session by default, this is to prevent old standing playback problems. If you want change this behavior you have to make use of the `force_single_session` parameter.
+> **DRM sessions note:** unlike the old properties that forced the DRM with a single session, `drm` property will not force a single DRM session by default, this is to prevent old standing playback problems. If you want change this behavior you can make use of the `force_single_session` parameter.
 
 ### Configuration parameters
 To configure a DRM you can use following parameters, _each parameter is optional_ unless otherwise specified, or required by your service provider.
