@@ -600,7 +600,7 @@ Read properties/parameters guide for more details.
 - Only "cenc" encryption protection is supported, so no "cbcs" encryption.
 - The format for the license request and response meets the W3C standard https://www.w3.org/TR/encrypted-media/#clear-key-request-format
 - Streams using DRM Key Rotation feature cant be supported.
-- Compatibility with Microsoft SmoothStreaming manifest is currently not implemented.
+- Compatibility with Microsoft SmoothStreaming manifest has been implemented from Kodi v22.
 
 </p></details>
 
