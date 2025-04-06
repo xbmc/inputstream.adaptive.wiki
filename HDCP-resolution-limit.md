@@ -39,9 +39,7 @@ They can be used either individually or simultaneously.
 The `Ignore HDCP status` setting if enabled, will disable this feature.
 
 **Note to Kodi >= v22:**
-To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` value,
-note that by enabling this, all DRM sessions will be initialized even if they are not used,
-this may result in slowdowns when starting playback and more license requests may be made.
+To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` value.
 
 ### Resolution limit JSON path
 To set the resolution limit from JSON data, you need to set the JSON path where read the data by using `inputstream.adaptive.drm` property.
