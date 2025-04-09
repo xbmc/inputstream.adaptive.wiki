@@ -20,10 +20,9 @@ Here are some guide examples:
 2) Right click on the new folder, on the context menu select `Git Bash Here`, a terminal will be opened to this folder
 3) `git clone --branch master https://github.com/xbmc/xbmc.git` ***1**
 4) Open the subfolder `<folder>\tools\buildsteps\windows\x64\`
-5) Run `bootstrap-addons.bat`
-6) Run `make-addons.bat package inputstream.adaptive`
-7) Builded files are under the folder `<folder>\addons\inputstream.adaptive\`
-8) To clean build folders, run: `make-addons.bat clean`
+5) Run `make-addons.bat package inputstream.adaptive`
+6) Builded files are under the folder `<folder>\addons\inputstream.adaptive\`
+7) To clean build folders, run: `make-addons.bat clean`
 
 </p>
 </details>
