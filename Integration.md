@@ -208,6 +208,12 @@ Faulty live streaming services may provide malformed EXT-X-MEDIA-SEQUENCE values
 Faulty live streaming services may provide malformed EXT-X-DISCONTINUITY-SEQUENCE values on manifest updates. Enabling this parameter will attempt to correct the value by checking whether a segment PTS falls within an existing period, if found will use that sequence number to correct the EXT-X-DISCONTINUITY-SEQUENCE value. In order to work the manifest must provide the EXT-X-PROGRAM-DATE-TIME tag. This can help improve playback, but some side effects can still occur such as segments played multiple times, playback freezes, periods switched before the end of their playback, due to the impossibility of determining the right sequence.
 <br/>_Value: true, false_
 
+**DASH manifest parameters:**
+
+- `dash_utctiming` <sup>from v.22.2.2</sup><br/>
+Allows you to add an UTC timing when a manifest does not provide it, to synchronize the clock used for segments in live streams, important when using SegmentTemplate without a defined timeline. The value to set consists of a pair of strings, whose key refers to the UTCTiming scheme name, and the value is based on the UTCTiming scheme used. For a list of UTCTiming schemes see DASH documentation.
+<br/>_Value: Dictionary. Example: `{"urn:mpeg:dash:utc:http-xsdate:2014": "https://time.example.com/"}}`_
+
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
 listitem.setProperty('inputstream.adaptive.manifest_config', '{"timeshift_bufferlimit":14400,"hls_ignore_endlist":true}')
