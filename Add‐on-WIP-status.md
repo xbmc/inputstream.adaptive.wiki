@@ -16,7 +16,7 @@ Status flags:
 | Widevine CDM Secure path decoder for audio | ❌ | On Widevine CDM (non-android) the Secure path decoder on audio media is not implemented, currently will be refused all audio streams that require it. From Kodi v22 you can see in the log the streams that are disabled due to this feature lack.
 | VOD streaming | ✅ | Generally speaking we have mostly stable support.
 | ADS | ❗ | ADS breaks are not well supported, playback freezes or crashes may occurs.
-| DASH Live with UTCTiming | ❌ | `UTCTiming` tag is not supported, playback problems may occur, like bad buffering or playback freeze, due to bad timing on manifest updates.
+| DASH Live with UTCTiming | ✅ | `UTCTiming` tag is supported from Kodi v22. Older versions may sometimes experience buffering or freezing issues.
 | DASH with multi-periods | ❗ | This support has been improved from Kodi 21, but ADS periods may cause problems.
 | DASH with `SubRepresentation` | ❌ | --
 | DASH with multiple `BaseURL` | ❗ | From Kodi v21, the first `BaseURL` is correctly used, other values are ignored.
