@@ -28,4 +28,5 @@ Status flags:
 | HLS SAMPLE-AES | ❌ | --
 | HLS SAMPLE-AES with MP4 | ❌ | --
 | HLS SAMPLE-AES with Key Rotation | ❌ | --
+| HLS Low-Latency | ❌ | --
 | LIVE to VOD manifest transition | ❌ | This has been somewhat implemented for HLS manifest only, but never tested, there is no guarantee it will work.
