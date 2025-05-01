@@ -31,7 +31,7 @@ https://www.videoservice.com/manifest.mpd
 > [!WARNING]
 > Never use pipe "|" char to inject HTTP headers along an URL address such as the manifest,<br>
 > e.g. `https://www.videoservice.com/manifest.mpd|header=value`<br>
-> although it may work in some cases, it is NOT supported and will lead to unexpected errors. To add HTTP headers, use the appropriate properties such as `common_headers`, `manifest_headers`, `stream_headers`, and for license requests refer to DRM properties.
+> although it may work in some cases, it is NOT supported and will lead to unexpected errors. To add HTTP headers, use the appropriate properties such as `common_headers`, `manifest_headers`, `stream_headers`, and for license requests refer to DRM properties. From Kodi v22 you can use `common_headers` To apply the same headers to all use cases without distinction in a simple way.
 
 # Properties
 **Deprecation meaning:** When a property is marked as "_deprecated_" it means that a FEATURE could be REMOVED starting from the next Kodi version specified, and therefore changes are required in your add-on as soon as possible. To avoid playback problems, we recommend you to making the necessary changes to your add-on for the version of Kodi in which the property is marked as deprecated.
