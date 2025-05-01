@@ -212,7 +212,7 @@ Faulty live streaming services may provide malformed EXT-X-DISCONTINUITY-SEQUENC
 
 - `dash_utctiming` <sup>from v.22.2.2</sup><br/>
 Allows you to add an UTC timing when a manifest does not provide it, to synchronize the clock used for segments in live streams, important when using SegmentTemplate without a defined timeline. The value to set consists of a pair of strings, whose key refers to the UTCTiming scheme name, and the value is based on the UTCTiming scheme used. For a list of UTCTiming schemes see DASH documentation.
-<br/>_Value: Dictionary. Example: `{"urn:mpeg:dash:utc:http-xsdate:2014": "https://time.example.com/"}}`_
+<br/>_Value: Dictionary. Example: `{"urn:mpeg:dash:utc:http-xsdate:2014": "https://time.example.com/"}`_
 
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
