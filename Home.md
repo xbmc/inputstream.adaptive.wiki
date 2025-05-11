@@ -17,12 +17,13 @@ The following diagram shows a currently supported compatibility matrix:
 | Google Widevine "cenc"       | All (android from 4.4)      | DASH, HLS                  |
 | Google Widevine "cbcs" __*__ | All (android from 7.1)      | DASH, HLS                  |
 | W3C Clear Key "cenc" __**__  | All                         | DASH, HLS                  |
+| W3C Clear Key "cbcs" __***__  | All                         | DASH, HLS                  |
 | Microsoft PlayReady "cenc"   | Android only                | DASH, HLS __***__, SmoothStreaming |
 | Huawei WisePlay "cenc"       | Android only                | DASH                       |
 
 __*__ _from v20.2.0 / Kodi 20_<br/>
 __**__ _from v.21.5.0 / Kodi 21_<br/>
-__***__ _from v.22.1.3 / Kodi 22_
+__***__ _from Kodi 22_
 
 Notes:
 - HLS manifests with audio stream only (e.g. radio stations), is supported from Kodi 21.
