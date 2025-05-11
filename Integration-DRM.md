@@ -597,7 +597,7 @@ Read properties/parameters guide for more details.
 
 - This DRM was implemented later time in Kodi v21 and can be configured from Kodi v21 by using the `inputstream.adaptive.drm_legacy` property, and from Kodi v22 also by using the `inputstream.adaptive.drm` property. This choice was made because the deprecated old DRM properties will be removed in near future. So we want to encourage the use of the new methods to limit future changes needed.
 - It can be used to test streams protected with other types of DRM's, by providing the appropriate kid / key's pairs.
-- Only "cenc" encryption protection is supported, so no "cbcs" encryption.
+- CBCS encryption is supported from Kodi v22.
 - The format for the license request and response meets the W3C standard https://www.w3.org/TR/encrypted-media/#clear-key-request-format
 - Streams using DRM Key Rotation feature cant be supported.
 - Compatibility with Microsoft SmoothStreaming manifest (to override DRM) has been implemented from Kodi v22.
