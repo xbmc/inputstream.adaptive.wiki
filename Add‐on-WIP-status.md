@@ -30,3 +30,4 @@ Status flags:
 | HLS SAMPLE-AES with Key Rotation | ❌ | --
 | HLS Low-Latency | ❌ | --
 | LIVE to VOD manifest transition | ❌ | This has been somewhat implemented for HLS manifest only, but never tested, there is no guarantee it will work.
+| Video "pause" feature on Live streams | ❌ | Not implemented, it cause side effects e.g. video stop (the "pause" on VP cannot be disabled due to Kodi API limitations)
