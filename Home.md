@@ -14,8 +14,8 @@ The following diagram shows a currently supported compatibility matrix:
 
 | DRM / Encryption type        | Operative System supported  | Manifest format supported  |
 | ---------------------------- | --------------------------- | -------------------------- |
-| Google Widevine "cenc"       | All (android from 4.4)      | DASH, HLS                  |
-| Google Widevine "cbcs" __*__ | All (android from 7.1)      | DASH, HLS                  |
+| Google Widevine "cenc"       | All (android from 4.4) __****__ | DASH, HLS                  |
+| Google Widevine "cbcs" __*__ | All (android from 7.1) __****__ | DASH, HLS                  |
 | W3C Clear Key "cenc" __**__  | All                         | DASH, HLS                  |
 | W3C Clear Key "cbcs" __***__  | All                         | DASH, HLS                  |
 | Microsoft PlayReady "cenc"   | Android only                | DASH, HLS __***__, SmoothStreaming |
@@ -23,7 +23,8 @@ The following diagram shows a currently supported compatibility matrix:
 
 __*__ _from v20.2.0 / Kodi 20_<br/>
 __**__ _from v.21.5.0 / Kodi 21_<br/>
-__***__ _from Kodi 22_
+__***__ _from Kodi 22_<br/>
+__****__ _webOS support from Kodi 22 (only L3, no secure decoder)_
 
 Notes:
 - HLS manifests with audio stream only (e.g. radio stations), is supported from Kodi 21.
