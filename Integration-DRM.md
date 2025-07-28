@@ -7,7 +7,7 @@ Let's start by saying that a manifest (e.g. DASH, HLS, ...) can support one or m
 **Starting with Kodi v22** the choice of DRM will be handled automatically by ISA thanks also to the new `inputstream.adaptive.drm` property, and then you will have to provide DRM configurations only if requested.
 
 > [!NOTE]
-> The Widevine CDM library for operating systems other than Android must be installed separately because it is not included in this add-on. To handle the library installation automatically we suggest to use InputStream Helper add-on.
+> _The Widevine CDM library is not included in this add-on and must be installed separately_ for operating systems other than Android and webOS. To simplify this process, we recommend using (and/or integrate in your add-on) _InputStream Helper add-on_, which automatically handles the installation and updates of the library. On Android and webOS, the library is already provided by the operating system itself. In any case, InputStream Helper is designed to handle all operating systems appropriately.
 
 ## How to configure DRM's
 The way in which configuration is required has changed slightly from older versions of Kodi, as follows:
