@@ -31,6 +31,7 @@ Notes:
 - HLS "clear key" encryption supported: AES-128
 - Limited number of streams: for each manifest type, streams are limited to a maximum of 256 as the total sum of video/audio/subtitles streams, exceeding this number the streams will be excluded from playback. This is a limit currently implied by Kodi VideoPlayer. Usually this could be a problem for services that provide many languages, many codecs and resolutions, etc.
 - Audio streams that require Widevine CDM (non-android) with Secure path decoder cannot be played, because there is no Secure path decoder implementation for audio media. From Kodi v22 you can see in the log the streams that are disabled due to this feature lack.
+- Linux distributions that use DRM PRIME can produce a black screen, this happens on videos that use DRM with secure decoder. This problem can be identified on kodi log by errors as `error <general>: CBaseRenderer::GetShaderFormat - unsupported format 178` or `Error: EGL_BAD_ALLOC`. Since Kodi have a partial support to DRM PRIME, there are no solutions. See also https://github.com/xbmc/xbmc/issues/27066.
 
 ### 
 
