@@ -27,3 +27,12 @@ then open with Visual Studio the project file `inputstream.adaptive.sln`
 4) On `Output` window tab (usually placed below screen) you can see the log result of all tests
 
 NOTE: Every time you modify the source code, before build `RUN_TESTS`, you must build `inputstream.adaptive_test` project to update the test build.
+
+## How to run InputStream Adaptive tests on Linux
+
+The tests helps to check the right execution of specified parts of source code, for example the parsing of MPD/HSL manifest data. All tests are contained inside `src\test\` folder.
+
+To run all tests and get the log output:
+1) Build the add-on
+2) Open sub-folder `\build\inputstream.adaptive-prefix\src\inputstream.adaptive-build`
+3) run `make CTEST_OUTPUT_ON_FAILURE=1 GTEST_COLOR=1 test`
