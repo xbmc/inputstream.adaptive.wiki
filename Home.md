@@ -24,7 +24,7 @@ The following diagram shows a currently supported compatibility matrix:
 __*__ _from v20.2.0 / Kodi 20_<br/>
 __**__ _from v.21.5.0 / Kodi 21_<br/>
 __***__ _from Kodi 22_<br/>
-__****__ _webOS support from Kodi 22 (only L3, no secure decoder)_
+__****__ _webOS support from Kodi 22 (for L1 is required webOS v8 or above)_
 
 **Common issues / limitations:**
 - HLS manifests with audio stream only (e.g. radio stations), is supported starting from Kodi 21.
