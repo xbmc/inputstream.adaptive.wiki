@@ -299,5 +299,5 @@ _Value: as string `"default"` (default) / `"license"`_
 
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
-listitem.setProperty('inputstream.adaptive.config', '{"internal_cookies": True, "resolution_limit": "1280x720"}')
+listitem.setProperty('inputstream.adaptive.config', '{"internal_cookies": true, "resolution_limit": "1280x720"}')
 ```
