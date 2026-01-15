@@ -194,6 +194,10 @@ Intended for LIVE contents, set a delay from the live edge, this may be used to 
 <br/>Be aware that some manifest types already include the configuration of this property (e.g. DASH with `suggestedPresentationDelay`), so set this property will override the manifest value (if any).<br/>
 <br/>_Value: an integer number greater or equal than `16` (default), lower values are so ignored._
 
+- `ignore_fmp4_defaultkid` <sup>from v.22.3.7</sup><br/>
+This is a workaround to fix an unresolved DRM bug with FMP4 streams, where the default KID in the manifest differs from the one provided by the MP4 initialization segment, which this last one is not provided by the license. Setting this parameter to "true" will force the use of the default KID provided by the manifest.
+<br/>_Value: true, false_
+
 **HLS manifest parameters:**
 
 - `hls_ignore_endlist` <sup>from v.21.4.6</sup><br/>
