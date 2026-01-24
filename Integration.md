@@ -195,7 +195,7 @@ Intended for LIVE contents, set a delay from the live edge, this may be used to 
 <br/>_Value: an integer number greater or equal than `16` (default), lower values are so ignored._
 
 - `ignore_fmp4_defaultkid` <sup>from v.22.3.7</sup><br/>
-This is a workaround to fix an unresolved DRM bug with FMP4 streams, where the default KID in the manifest differs from the one provided by the MP4 initialization segment, which this last one is not provided by the license. Setting this parameter to "true" will force the use of the default KID provided by the manifest.
+This is a workaround to fix an unresolved DRM bug with FMP4 streams, where the default KID in the manifest differs from the one provided by the MP4 initialization segment, which this last one is not provided by the license. Setting this parameter to "true" will force the use of the default KID provided by the manifest (more info on PR https://github.com/xbmc/inputstream.adaptive/pull/1981).
 <br/>_Value: true, false_
 
 **HLS manifest parameters:**
