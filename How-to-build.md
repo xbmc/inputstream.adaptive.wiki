@@ -144,7 +144,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 #!/bin/sh
 # Before run this script, remember to install required SDK/NDK on your system based on Kodi version to be used.
 # Examples:
-# Kodi 22: NDK "27.2.12479018" API 24
+# Kodi 22: NDK "28.2.13676358" API 24
 # Kodi 21: NDK "21.4.7075529"  API 21
 
 # -------------- Build configuration
