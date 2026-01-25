@@ -152,7 +152,7 @@ https://github.com/xbmc/xbmc/blob/master/docs/README.Linux.md#5-build-binary-add
 # set the android host architecture ("aarch64-linux-android" == armv8-64 / "arm-linux-androideabi" == armv7)
 HOST_ARCH="aarch64-linux-android"
 # set NDK version to be used
-NDK_VER="27.2.12479018"
+NDK_VER="28.2.13676358"
 NDK_API=24
 # set the sdk path
 ANDROID_SDK_ROOT="${HOME}/android-tools/android-sdk-linux"
