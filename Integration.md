@@ -298,7 +298,7 @@ Limits the video resolutions available in the manifest, the value set is inclusi
 _Value: The resolution format "width x height" in pixels, example: `"1280x720"`_
 
 - `check_hdcp` <sup>from v.22.2.0</sup><br/>
-Determines whether HDCP check should be enabled. Supported value is `"license"` this will enable HDCP check on JSON license response. Refer to [[HDCP resolution limit]] page for more details.<br/><br/>
+Determines whether HDCP resolution check should be enabled. Supported value is `"license"` this will enable HDCP check on license response. Refer to [[HDCP resolution limit]] page for more details.<br/><br/>
 _Value: as string `"default"` (default) / `"license"`_
 
 Following example use string, but with python its recommended to use `json.dumps`.
