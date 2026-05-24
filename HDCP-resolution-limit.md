@@ -19,6 +19,9 @@ _Requirement: Widevine DRM only_
 
 You can use the custom HTTP header `X-Limit-Video` in the HTTP license response to limit the video resolutions.
 
+**Note to Kodi >= v22:**
+To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` parameter.
+
 To add this header in the HTTP license response, you will have to implement a proxy in your add-on to intercept the ISAdaptive HTTP license request, then your addon will make the request to get the license data and will have to edit the response on the fly to add the header (an example in page [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)).
 
 **The header name:** X-Limit-Video<br/>
@@ -39,7 +42,7 @@ They can be used either individually or simultaneously.
 The `Ignore HDCP status` setting if enabled, will disable this feature.
 
 **Note to Kodi >= v22:**
-To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` value.
+To enable this feature you need to set `inputstream.adaptive.config` property with `check_hdcp` parameter.
 
 ### Resolution limit JSON path
 To set the resolution limit from JSON data, you need to set the JSON path where read the data by using `inputstream.adaptive.drm` property.
@@ -72,6 +75,7 @@ drm_configs = {
     }
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+list_item.setProperty('inputstream.adaptive.config', '{"check_hdcp": "license"}') # Kodi >= v22
 ```
 by name, the path will be "max_res", a search will be performed on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
 ```py
@@ -87,6 +91,7 @@ drm_configs = {
     }
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+list_item.setProperty('inputstream.adaptive.config', '{"check_hdcp": "license"}') # Kodi >= v22
 ```
 
 ### HDCP version JSON path (support limited to DASH MPD manifest only)
@@ -133,6 +138,7 @@ drm_configs = {
     }
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+list_item.setProperty('inputstream.adaptive.config', '{"check_hdcp": "license"}') # Kodi >= v22
 ```
 by name, the path will be "hdcp", a search will be performed on all the keys in the JSON until the specified one is found, this is useful if the path is variable. This is how the configuration should be done:
 ```py
@@ -148,4 +154,5 @@ drm_configs = {
     }
 }
 list_item.setProperty('inputstream.adaptive.drm', json.dumps(drm_configs))
+list_item.setProperty('inputstream.adaptive.config', '{"check_hdcp": "license"}') # Kodi >= v22
 ```
