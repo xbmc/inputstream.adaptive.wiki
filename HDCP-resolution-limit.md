@@ -22,7 +22,8 @@ You can use the custom HTTP header `X-Limit-Video` in the HTTP license response 
 **Note to Kodi >= v22:**
 To enable this feature you need to use `inputstream.adaptive.config` property and set `check_hdcp` parameter to `license`.
 
-**IMPORTANT: The use of `check_hdcp` to `license` will cause to initialize all streams with relative DRM info, and can potentially initialize many DRM sessions. In addition, this feature has the drawback that it does not support the use of DRM info that come from the media initialization segment, In some cases, this may make it impossible to play the stream.
+> [!WARNING]
+> The use of `check_hdcp` to `license` will force to initialize all streams with relative DRM info before the playback, and can potentially initialize many DRM sessions and cause a slowdown on lowend devices. In addition, this feature has the drawback that it does not support the use of DRM info that come from the media initialization segment, In some cases, this may make it impossible to play the stream.
 
 To add this header in the HTTP license response, you will have to implement a proxy in your add-on to intercept the ISAdaptive HTTP license request, then your addon will make the request to get the license data and will have to edit the response on the fly to add the header (an example in page [How to provide custom manifest and license](https://github.com/xbmc/inputstream.adaptive/wiki/How-to-provide-custom-manifest-and-license)).
 
@@ -45,6 +46,9 @@ The `Ignore HDCP status` setting if enabled, will disable this feature.
 
 **Note to Kodi >= v22:**
 To enable this feature you need to use `inputstream.adaptive.config` property and set `check_hdcp` parameter to `license`.
+
+> [!WARNING]
+> The use of `check_hdcp` to `license` will force to initialize all streams with relative DRM info before the playback, and can potentially initialize many DRM sessions and cause a slowdown on lowend devices. In addition, this feature has the drawback that it does not support the use of DRM info that come from the media initialization segment, In some cases, this may make it impossible to play the stream.
 
 ### Resolution limit JSON path
 To set the resolution limit from JSON data, you need to set the JSON path where read the data by using `inputstream.adaptive.drm` property.
