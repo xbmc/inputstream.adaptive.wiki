@@ -47,10 +47,10 @@ https://www.videoservice.com/manifest.mpd
 * [inputstream.adaptive.manifest_config](#inputstreamadaptivemanifest_config-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * [inputstream.adaptive.play_timeshift_buffer](#inputstreamadaptiveplay_timeshift_buffer)
 * [inputstream.adaptive.live_delay](#inputstreamadaptivelive_delay-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green) _[deprecated on Kodi 22]_
-* [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language)
 * [inputstream.adaptive.stream_selection_type](#inputstreamadaptivestream_selection_type-) ![](https://img.shields.io/badge/Kodi-20%20or%20above-green)
 * [inputstream.adaptive.config](#inputstreamadaptiveconfig-) ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
 * _OLDER PROPERTIES:_
+* [inputstream.adaptive.original_audio_language](#inputstreamadaptiveoriginal_audio_language) _[deprecated on Kodi 22]_
 * [inputstream.adaptive.manifest_update_parameter](#inputstreamadaptivemanifest_update_parameter) _[deprecated on Kodi 21, removed on Kodi 22]_
 * [inputstream.adaptive.max_bandwidth](#inputstreamadaptivemax_bandwidth) _[deprecated on Kodi 20, removed on Kodi 21]_
 * ~inputstream.adaptive.internal_cookies~ [_moved to "inputstream.adaptive.config" property_] ![](https://img.shields.io/badge/Kodi-21%20or%20above-green)
@@ -259,6 +259,8 @@ _WARNING: THIS PROPERTY HAS BEEN DEPRECATED ON **Kodi v20** and is replaced by a
 _WARNING: THIS PROPERTY HAS BEEN REMOVED FROM **Kodi v21**._
 
 ## inputstream.adaptive.original_audio_language
+_WARNING: PROPERTY DEPRECATED ON **Kodi v22**, please use `inputstream.adaptive.config` instead._
+
 Allow to set the Kodi flag "original audio language", to the audio streams that match the specified language code.
 
 Should be set the language code with ISO 639-1 standard (Kodi support this standard only).
@@ -300,6 +302,27 @@ _Value: The resolution format "width x height" in pixels, example: `"1280x720"`_
 - `check_hdcp` <sup>from v.22.2.0</sup><br/>
 Determines whether HDCP resolution check should be enabled. Supported value is `"license"` this will enable HDCP check on license response. Refer to [[HDCP resolution limit]] page for more details.<br/><br/>
 _Value: as string `"default"` (default) / `"license"`_
+
+- `media_audio_langcode_default` <sup>from v.22.3.14</sup><br/>
+Allows you to override the "default" media flag provided by the manifest, so the "default" flag will be set for the audio track using the specified language code. The language code that should used is IETF RFC 5646 (BCP-47), example `fr`.<br/><br/>
+_Value: as string_
+
+- `media_audio_langcode_original` <sup>from v.22.3.14</sup><br/>
+Allows you to override the "original" media flag provided by the manifest, so the "original" flag will be set for the audio track using the specified language code. The language code that should used is IETF RFC 5646 (BCP-47), example `fr`.<br/><br/>
+_Value: as string_
+
+- `media_audio_stereo_pref` <sup>from v.22.3.14</sup><br/>
+Will be applied as condition to `media_audio_langcode_default` and `media_audio_langcode_original` parameter. Allows you to prefer stereo track as default instead of multi-channels. (Note some manifest that dont provide correct metadata e.g. HLS this may not works).<br/><br/>
+_Value: `true` (default) / `false`_
+
+- `media_audio_type_pref` <sup>from v.22.3.14</sup><br/>
+Will be applied as condition to `media_audio_langcode_default` and `media_audio_langcode_original` parameter. Allows you to prefer set as "default" the "original" or "impaired" tracks.<br/><br/>
+_Value: as string `"original"` / `"impaired"` / `"default"` (default)_
+
+- `media_subtitle_langcode_default` <sup>from v.22.3.14</sup><br/>
+Allows you to override the "default" media flag provided by the manifest, so the "default" flag will be set for the subtitle track using the specified language code. The language code that should used is IETF RFC 5646 (BCP-47), example `fr`.<br/><br/>
+_Value: as string_
+
 
 Following example use string, but with python its recommended to use `json.dumps`.
 ```python
