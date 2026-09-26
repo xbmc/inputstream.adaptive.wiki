@@ -212,6 +212,10 @@ Faulty live streaming services may provide malformed EXT-X-MEDIA-SEQUENCE values
 Faulty live streaming services may provide malformed EXT-X-DISCONTINUITY-SEQUENCE values on manifest updates. Enabling this parameter will attempt to correct the value by checking whether a segment PTS falls within an existing period, if found will use that sequence number to correct the EXT-X-DISCONTINUITY-SEQUENCE value. In order to work the manifest must provide the EXT-X-PROGRAM-DATE-TIME tag. This can help improve playback, but some side effects can still occur such as segments played multiple times, playback freezes, periods switched before the end of their playback, due to the impossibility of determining the right sequence.
 <br/>_Value: true, false_
 
+- `hls_add_orphans_renditions` <sup>from v.22.3.22</sup><br/>
+In the case of EXT-X-MEDIA with an orphaned GROUP-ID that means not linked to any EXT-X-STREAM-INF variant, they are ignored by default. To include them in video playback, set to true this configuration.
+<br/>_Value: true, false_
+
 **DASH manifest parameters:**
 
 - `dash_utctiming` <sup>from v.22.2.2</sup><br/>
