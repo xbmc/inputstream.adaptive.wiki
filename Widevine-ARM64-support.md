@@ -1,3 +1,11 @@
+_**UPDATE 26/09/2026:**_
+
+Now there is an official Widevine ARM64 library so following workaround is not needed anymore
+
+see also: https://github.com/xbmc/inputstream.adaptive/pull/2106
+
+-----------------------
+
 To make the Widevine library work on a ARM64 / AARCH64 linux operative system there are some requirements, without them the Widevine library cannot be loaded properly and crashes may occur. Some Linux systems may already include them, but this needs to be checked.
 
 ### System requirements:
